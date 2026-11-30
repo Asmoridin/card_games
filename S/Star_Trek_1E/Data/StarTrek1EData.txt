@@ -1,6 +1,7 @@
 "Crimson Forcefield";Tactic;;Blaze of Glory/BaH!;892,3710;;10;0
 "God";Dilemma;Planet;The Motion Pictures/Homefront;1252,3493,7250;;4;4
 "Pup";Dilemma;Space;Deep Space 9;1917;;4;0
+"Subspace Seaweed";Dilemma;Space;Deep Space 9;2189;;4;0
 '45 Dom Perignon;Equipment;;Holodeck Adventures;504;;4;0
 ... in the Engine Room;Trouble;;The Trouble with Tribbles;475;;4;0
 ... in the Transporters;Trouble;;The Trouble with Tribbles;476;;4;0
@@ -2226,6 +2227,7 @@ Strafing Run;Tactic;;Blaze of Glory/BaH!;2168,3729;;10;0
 Strange Bedfellows;Dilemma;Dual;Rules of Acquisition;2169;;4;4
 Strategema;Incident;;All Good Things/Referee Reprints;2170,3108,4816,8428,8469;;4;0
 Strategic Diversion;Mission;Planet;Premiere;2171,6271,6634,6997,7919,8283;;2;2
+Strict Dress Code;Dilemma;Space;First Contact;2172,4800;;4;0
 Strike Three;Interrupt;;The Dominion;2173;;4;1
 Study "Hole in Space";Mission;Space;Premiere;2174,6272,6635,6998,7920,8284;;2;2
 Study Badlands;Mission;Space;Deep Space 9/Homefront IV;364,4284;;5;4 # have 4 HF4
@@ -2237,11 +2239,15 @@ Study Lonka Pulsar;Mission;Space;Premiere;2178,6273,6636,6999,7921,8285;;2;1
 Study Nebula;Mission;Space;Premiere/Reflections;2179,3605,6274,6637,7000,7922,8286;;2;0 # needs errata
 Study Plasma Storm;Mission;Space;Deep Space 9;365;;4;0
 Study Plasma Streamer;Mission;Space;Premiere/Trouble with Tribbles Starter Decks;2180,6275,6638,7001,7159,7923;;2;2
+Study Protonebula;Mission;Space;Holodeck Adventures;2181;;2;0
 Study Pulsar;Mission;Space;Starter Deck II;366,7059;;4;2
 Study Rare Phenomenon;Mission;Space;Homefront IV;4285;;2;2
 Study Stellar Collision;Mission;Space;Premiere/Trouble with Tribbles Starter Decks;2182,6276,6639,7002,7160,7924,8288;;2;2
 Stupid Cave Mission;Dilemma;Planet;Star Trek 60: The Diamond Anniversary Collection;8540;;4;0
+Subcommander Tal;Personnel;Romulan;Mirror, Mirror;2183;;2;0
+Subjugate Planet;Objective;;The Dominion;2184;;4;;0
 Subsection Q, Paragraph 10;Q Interrupt;;Q Continuum;2185;;4;4
+Subspace Fracture;Dilemma;Dual;Voyager;2186;;4;0
 Subspace Interference;Interrupt;;Premiere;2187,6277,6640,7003,7925,8289;;4;0 # needs errata
 Subspace Schism;Interrupt;;Premiere;2188,6278,6641,7004,7926,8290;;4;0 # needs errata
 Subspace Shock Wave;Dilemma;Space;The Motion Pictures/Homefront;2190,3502,7296;;4;0 # Need errata
@@ -2572,13 +2578,8 @@ Zetal;Personnel;Klingon;Blaze of Glory;472;;4;0
 Zibalian Transport;Ship;Non-Aligned;Premiere;473,6035,6398,6761,7683,8047;;4;0
 Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 
-# Done through card 2170
-#2171
-#2173-2180
-#2182
-#2185
-#2187-2188
-#2190-2193
+# Done through card 2190
+#2191-2193
 #2196
 #2200-2201
 #2205-2206
@@ -2751,8 +2752,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #4790
 #4794
 #4796
-#4798-4799
-#4801-4806
+#4798-4806
 #4808
 #4810-4818
 #4820-4822
