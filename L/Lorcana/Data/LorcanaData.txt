@@ -201,12 +201,12 @@ Beast - Thick-Skinned;Character;Steel;Storyborn/Hero/Prince;Beauty and the Beast
 Beast - Tragic Hero;Character;Steel;Floodborn/Hero/Prince;Beauty and the Beast;Rise of the Floodborn (Legendary);0
 Beast - Wolfsbane;Character;Emerald;Dreamborn/Hero/Prince;Beauty and the Beast;The First Chapter (Legendary);0
 Beast - Wounded;Character;Ruby;Storyborn/Hero/Prince;Beauty and the Beast;Ursula's Return (Uncommon);0
+Beast's Castle - Overrun by the Vine;Location;Ruby;;Beauty and the Beast;Attack of the Vine! (Rare);0
+Beast's Castle - Winter Gardens;Location;Ruby;;Beauty and the Beast;Winterspell (Common);3
+Beast's Mirror;Item;Steel;;Beauty and the Beast;The First Chapter (Common)/Fabled (Common);1
+Befuddle;Action;Amethyst;;The Sword in the Stone;The First Chapter (Uncommon);0
+Begone!;Action;Amethyst;;The Sword in the Stone;Whispers in the Well (Common);0
 # franchises done through here
-Beast's Castle - Overrun by the Vine;Location;Ruby;;;Attack of the Vine! (Rare);0
-Beast's Castle - Winter Gardens;Location;Ruby;;;Winterspell (Common);3
-Beast's Mirror;Item;Steel;;;The First Chapter (Common)/Fabled (Common);1
-Befuddle;Action;Amethyst;;;The First Chapter (Uncommon);0
-Begone!;Action;Amethyst;;;Whispers in the Well (Common);0
 Belle & Beast - Certain as the Sun;Character;Ruby/Sapphire;Storyborn/Team/Hero/Prince/Princess;;Attack of the Vine! (Super Rare);0
 Belle - Accomplished Mystic;Character;Amethyst;Floodborn/Hero/Princess/Sorcerer;;Ursula's Return (Super Rare)/Fabled (Super Rare);0
 Belle - Always Reading;Character;Sapphire;Storyborn/Hero/Princess;;Attack of the Vine! (Common);1
@@ -1895,19 +1895,19 @@ Pouncing Practice;Action;Sapphire;;The Lion King;Reign of Jafar (Uncommon);0
 Power Surge;Action;Sapphire;;Monsters, Inc.;Attack of the Vine! (Uncommon);0
 Powerline - Megastar;Character;Amber;Storyborn;A Goofy Movie;Hyperia City (Legendary);0
 Powerline - Musical Superstar;Character;Ruby;Storyborn;A Goofy Movie;Fabled (Rare);1
+Powerline - Taking the Stage;Character;Ruby;Storyborn;A Goofy Movie;Fabled (Common);3
+Powerline - World's Greatest Rock Star;Character;Ruby;Floodborn;A Goofy Movie;Fabled (Super Rare);2
+Powhatan's Staff;Item;Amber;;Pocahontas;Attack of the Vine! (Uncommon);0
+Prepare to Board!;Action;Emerald;;Peter Pan;Azurite Sea (Common);0
+Prepare Your Bot;Action;Sapphire;;Big Hero 6;Azurite Sea (Uncommon);2
+Preston Whitmore - Expedition Financier;Character;Ruby;Storyborn/Ally;Atlantis: The Lost Empire;Wilds Unknown (Common);0
+Pride Lands - Jungle Oasis;Location;Amber;;The Lion King;Shimmering Skies (Rare);0
+Pride Lands - Pride Rock;Location;Amber;;The Lion King;Into the Inklands (Rare);0
+Prince Achmed - Rival Suitor;Character;Steel;Storyborn/Prince;Aladdin;Reign of Jafar (Common);0
+Prince Charming - Heir to the Throne;Character;Sapphire;Dreamborn/Hero/Prince;Cinderella;Rise of the Floodborn (Rare);0
+Prince Charming - Protector of the Realm;Character;Steel;Dreamborn/Hero/Prince;Cinderella;Whispers in the Well (Legendary);0
+Prince Charming - Searching for Answers;Character;Sapphire;Storyborn/Hero/Prince;Cinderella;Wilds Unknown (Common);0
 # Traits done through here
-Powerline - Taking the Stage;Character;Ruby;;;Fabled (Common);3
-Powerline - World's Greatest Rock Star;Character;Ruby;;;Fabled (Super Rare);2
-Powhatan's Staff;Item;Amber;;;Attack of the Vine! (Uncommon);0
-Prepare to Board!;Action;Emerald;;;Azurite Sea (Common);0
-Prepare Your Bot;Action;Sapphire;;;Azurite Sea (Uncommon);2
-Preston Whitmore - Expedition Financier;Character;Ruby;Storyborn/Ally;;Wilds Unknown (Common);0
-Pride Lands - Jungle Oasis;Location;Amber;;;Shimmering Skies (Rare);0
-Pride Lands - Pride Rock;Location;Amber;;;Into the Inklands (Rare);0
-Prince Achmed - Rival Suitor;Character;Steel;;;Reign of Jafar (Common);0
-Prince Charming - Heir to the Throne;Character;Sapphire;;;Rise of the Floodborn (Rare);0
-Prince Charming - Protector of the Realm;Character;Steel;;;Whispers in the Well (Legendary);0
-Prince Charming - Searching for Answers;Character;Sapphire;Storyborn/Hero/Prince;;Wilds Unknown (Common);0
 Prince Eric - Dashing and Brave;Character;Steel;;;The First Chapter (Common)/Fabled (Common);3
 Prince Eric - Expert Helmsman;Character;Ruby;;;Into the Inklands (Super Rare);0
 Prince Eric - Noble Swordsman;Character;Amber;Dreamborn/Hero/Prince;;Wilds Unknown (Common);0
@@ -2686,3 +2686,6 @@ Zipper - Flying Ranger;Character;Steel;;;Reign of Jafar (Uncommon);0
 Zipper - Tiny Helper;Character;Sapphire;Storyborn/Ally;;Wilds Unknown (Uncommon);1
 Zootopia - Police Headquarters;Location;Steel;;;Whispers in the Well (Uncommon);0
 Zootopia - Tundratown;Location;Amber;;;Winterspell (Common);0
+# Working on Into the Inkdark
+# 49
+# Feral Unicorns - Dangerous Pests;Character;Amethyst;Storyborn;Onward;Into the Inkdark (Common);0
