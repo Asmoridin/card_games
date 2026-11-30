@@ -641,7 +641,7 @@ Doctor Evazan, Wanted On Twelve Systems;SHD-185-R;Ground Unit;Underworld;Y/B;1
 Doctor Hemlock, Emotion Has No Place Here;HMW-003-C;Leader;Imperial/Official;U/B;0
 Doctor Pershing, Dedicated to Research;ASH-072-U;Ground Unit;New Republic;U;0
 Doctor Pershing, Experimenting With Life;SHD-028-R;Ground Unit;Imperial;U/B;2
-Dogfight;JTL-123-U;Event;Tactic;G;3
+Dogfight;JTL-123-U/IC27-094-U;Event;Tactic;G;3
 Dogged Pursuers;LAW-198-C;Ground Unit;Underworld/Bounty Hunter;R;0
 Dogmatic Shock Squad;SEC-036-C;Ground Unit;Republic/Clone/Trooper;U/B;3
 Domesticated Loth-Cat;ASH-068-U;Ground Unit;Creature;U;0
@@ -1164,17 +1164,17 @@ Jango Fett, Wily Mercenary;LAW-087-U;Ground Unit;Underworld/Bounty Hunter;Y/U/B;
 Jar Jar Binks, Bombad General;HMW-005-C;Leader;Gungan;U/W;0
 Jar Jar Binks, Foolish Gungan;TWI-202-U;Ground Unit;Gungan;Y/W;1
 Jar Jar Binks, Mesa Propose…;SEC-111-U;Ground Unit;Naboo/Republic/Gungan/Official;G;3
-# Done through here
-Jarek Yeager, Coordinating with the Resistance;JTL-109-U;Ground Unit;G;1
+Jarek Yeager, Coordinating with the Resistance;JTL-109-U;Ground Unit;Resistance/Pilot;G;1
 Jaunty Light Freighter;LAW-147-C;Space Unit;Vehicle/Transport;G/W;0
-Jawa Scavenger;SOR-205-C;Ground Unit;Y;3 # 2 foil, 1 hyperspace
+Jawa Scavenger;SOR-205-C;Ground Unit;Fringe/Jawa;Y;3 # 2 foil, 1 hyperspace
 Jaxxon, I Can Hear You Breathing!;HMW-219-R;Ground Unit;Underworld;Y;1
-Jedha Agitator;SOR-158-C;Ground Unit;R;3 # 1 hyperspace
-Jedha City;SOR-028-R;Base;Y;1
-Jedi Consular;LOF-094-C;Ground Unit;G/W;2
+Jedha Agitator;SOR-158-C;Ground Unit;Rebel;R;3 # 1 hyperspace
+Jedha City;SOR-028-R;Base;Jedha;Y;1
+Jedi Consular;LOF-094-C;Ground Unit;Force/Jedi;G/W;2
 Jedi General;TS26-55-R;Ground Unit;Force/Republic/Jedi;G;1
-Jedi Guardian;LOF-049-C;Ground Unit;U/W;3
-Jedi Holocron;LOF-051-R;Upgrade;U/W;0
+Jedi Guardian;LOF-049-C;Ground Unit;Force/Jedi;U/W;3
+Jedi Holocron;LOF-051-R;Upgrade;Jedi/Item;U/W;0
+# Done through here
 Jedi In Hiding;LOF-159-C;Event;R;3
 Jedi Interceptor;HMW-256-C;Space Unit;Jedi/Republic/Vehicle/Fighter;W;0
 Jedi Knight;LOF-145-C/IC27-118-C;Ground Unit;Force/Jedi;R/W;3
@@ -1448,7 +1448,7 @@ Moff Gideon, Indomitable Warload;ASH-008-C;Leader;Imperial/Official;G/B;0
 Moff Gideon, Remnant Commander;ASH-097-U;Ground Unit;Imperial/Official;G/B;0
 Moff Jerjerrod, We Shall Redouble Our Efforts;ASH-094-S;Ground Unit;Imperial/Official;G/B;0
 Moisture Farmer;SHD-055-C;Ground Unit;U;3 # 2 foil
-Moment of Glory;SHD-130-C;Event;G;3 # 1 foil
+Moment of Glory;SHD-130-C/IC27-096-C;Event;Tactic;G;3 # 1 foil
 Moment of Peace;SOR-073-C;Event;U;3 # 1 hyperspace
 Mon Cal Cruiser;HMW-232-U;Space Unit;Rebel/Vehicle/Capital Ship;Y;0
 Mon Mothma, Clinging to Hope;SEC-103-R;Ground Unit;G/W;2
@@ -1826,7 +1826,7 @@ Resourceful Pursuers;SHD-218-C;Ground Unit;Y;3 # 1 foil
 Restock;SOR-252-C;Event;N;3
 Restore Freedom;SEC-257-R;Event;W;0
 Restored ARC-170;SOR-044-C;Space Unit;U/W;3
-Resupply Carrier;JTL-119-C;Space Unit;G;3
+Resupply Carrier;JTL-119-C/IC27-092-C;Space Unit;Imperial/Vehicle/Capital Ship;G;3
 Resupply;SOR-126-C/TWI-127-C;Event;G;3 # 1 foil
 Retaliation;SEC-077-C;Event;U;3 # 1 foil
 Retrofitted Airspeeder;JTL-259-U;Ground Unit;N;1
@@ -2025,7 +2025,7 @@ Spare the Target;SHD-206-U;Event;Y/W;3
 Spark of Hope;SHD-105-U;Event;G/W;3
 Spark of Rebellion;SOR-200-R;Event;W/Y;1
 SpecForce Soldier;SOR-140-C;Ground Unit;R/W;3 # 1 hyperspace
-Special Forces TIE Fighter;JTL-135-C;Space Unit;R/B;3 # 1 foil
+Special Forces TIE Fighter;JTL-135-C/IC27-100-C;Space Unit;First Order/Vehicle/Fighter;R/B;3 # 1 foil
 Special Modifications;SEC-227-R;Upgrade;Y;3 # 1 foil
 Spice Mines;SHD-024-C;Base;R;1 # 1 hyperspace
 Squad Support;TWI-122-U;Upgrade;G;3 # 1 hyperspace
@@ -2116,7 +2116,7 @@ Tala Durith, I Can Get You Inside;SEC-203-R;Ground Unit;Y/W;1
 Talzin's Assassin;LOF-035-C;Ground Unit;U/B;3 # 1 foil
 Talzin's Shuttle, Mysterious Arrival;HMW-040-U;Space Unit;Night/Vehicle/Transport;R/U;0
 Tam Ryvora, Searching for Purpose;JTL-035-R;Ground Unit;U/B;0
-Tandem Assault;JTL-124-C;Event;G;3 # 1 hyperspace
+Tandem Assault;JTL-124-C/IC27-095-U;Event;Tactic;G;3 # 1 hyperspace
 Tantive IV, Carrying Hope;LAW-109-U;Space Unit;Rebel/Vehicle/Capital Ship;U/W;0
 Tantive IV, Fleeing the Empire;JTL-252-U;Space Unit;W;3 # 1 foil
 Taramyn Barcona, Eyes Front!;LAW-040-U;Ground Unit;Rebel/Trooper;U/G;1
@@ -2444,7 +2444,6 @@ Zuckuss, Bounty Hunter for Hire;SHD-190-U;Ground Unit;Y/B;3
 Zuckuss, Dangerous;LAW-064-R;Ground Unit;Underworld/Bounty Hunter;G/Y/B;1
 Zuckuss, The Findsman;LOF-204-L;Ground Unit;Y;0
 Zygerrian Starhopper;JTL-183-C;Space Unit;Y/B;3 # 1 foil
-** END **
 Darth Vader, No One to Stop Us;IC27-001-S;Leader;Force/Imperial/Sith;U/B;0
 # IC27-002 missing
 # IC27-003 missing
@@ -2528,21 +2527,16 @@ Qui-Gon Jinn, Unwavering Belief;IC27-079-U;Ground Unit;Force/Jedi/Republic;G/W;0
 # IC27-089 missing
 # IC27-090 missing
 # IC27-091 missing
-# IC27-092 missing
-# IC27-094 missing
-# IC27-095 missing
-# IC27-096 missing
+
 Commander Pyre, Golden Menace;IC27-098-U;Ground Unit;First Order/Trooper;R/B;0
 Eighth Brother, Ill-Fated Escape;IC27-099-U;Ground Unit;Force/Imperial/Inquisitor;R/B;0
-# IC27-100 missing
-# IC27-101 missing
-# IC27-102 missing
+General Hux, Fire Ventral Cannons!;IC27-101-R;Ground Unit;First Order/Official;R/B;0
+Third Sister, Reckless;IC27-102-R;Ground Unit;Force/Imperial/Inquisitor;R/B;0
 Grand Inquisitor, How The Mighty Will Fall;IC27-103-R;Ground Unit;Force/Imperial/Inquisitor;R/B;0
 The Inquisitor's TIE, Would Rather Win;IC27-104-R;Space Unit;Imperial/Vehicle/Fighter/Inquisitor;R/B;0
-# IC27-106 missing
-# IC27-107 missing
-# IC27-109 missing
-
+Kylo Ren, Relentless;IC27-106-L;Ground Unit;Force/First Order;R/B;0
+Aurra Sing, Getting Even;IC27-107-R;Ground Unit;Underworld/Bounty Hunter;R/B;0
+Supreme Leader Snoke, Darkness Rising;IC27-109-L;Ground Unit;Force/First Order/Official;R/B;0
 Supremacy, Destroy the Resistance;IC27-110-L;Space Unit;First Order/Vehicle/Capital Ship;R/B;0
 Ezra Bridger, Down With the Freedom;IC27-113-R;Ground Unit;Force/Jedi/Rebel/Spectre;R/W;0
 Cassian Andor, Blending In;IC27-114-U;Ground Unit;Rebel;R/W;0
@@ -2582,3 +2576,4 @@ Cunning Ploy;IC27-168-U;Event;Trick;Y;0
 Razor Crest, Stay Off the Ice;IC27-172-U;Space Unit;Mandalorian/Vehicle/Transport;Y;0
 Morgan Elsbeth, Tales Based On Truths;IC27-179-R;Ground Unit;Force/Imperial/Night;B;0
 Jar Jar Binks, Bumbling Representative;IC27-187-R;Ground Unit;Republic/Gungan/Official;W;0
+** END **
