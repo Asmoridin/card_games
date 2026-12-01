@@ -68,7 +68,8 @@ LEGACY_SETS = ["Limited Edition Alpha", "Limited Edition Beta", "Unlimited Editi
     'PRM - Magic: The Gathering | Teenage Mutant Ninja Turtles', 'Marvel Source Material',
     'Magic: The Gathering | Teenage Mutant Ninja Turtles Commander',
     'Magic: The Gathering | Marvel Super Heroes Commander', 'Innistrad: Double Feature',
-    'Magic: The Gathering | Marvel Super Heroes Jumpstart',
+    'Magic: The Gathering | Marvel Super Heroes Jumpstart', 'Reality Fracture Commander',
+    'Magic: The Gathering | Star Trek Commander',
     ]
 
 NON_SETS = ['Unglued', "Unhinged", "Unstable", "Unsanctioned", 'Vanguard']
