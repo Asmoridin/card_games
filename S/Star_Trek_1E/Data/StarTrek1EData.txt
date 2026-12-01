@@ -450,7 +450,7 @@ Colonel Kira;Personnel;Bajoran;All Good Things;853,8411,8452;;2;0
 Colonel Worf;Personnel;Klingon;The Motion Pictures;854,7228;;2;0
 Colony Preparations;Mission;Planet;Deep Space 9;94;;4;0
 Colony;Facility;Neutral;Q Continuum;855;;4;0
-Columbus;Ship;Federation;The Trouble with Tribbles;95;;4;0
+Columbus;Ship;Federation;The Trouble with Tribbles;95;;4;4
 Combat Training;Mission;Planet;Voyager;856;;2;1
 Combat Vessel;Ship;Non-Aligned;Premiere;96,5981,6344,6707,7629;;4;0
 Comm Officer Uhura;Personnel;Federation;Mirror, Mirror;857,4842;;2;1
@@ -561,7 +561,7 @@ Defend Border;Objective;;Star Trek 60: The Diamond Anniversary Collection;8566;;
 Defend Homeworld;Objective;;The Trouble with Tribbles/Referee Reprints;935,3088;;4;0 # needs errata
 Defense System Upgrade;Event;;Blaze of Glory;936;;4;0
 Defiant Dedication Plaque;Event;;Deep Space 9/Virtual Promos/Homefront VI;938,3698,4691;;4;0
-Defiant;Ship;Federation;Mirror, Mirror/Borderless Promos;937,4870,5605;;2;0
+Defiant;Ship;Federation;Mirror, Mirror/Borderless Promos;937,4870,5605;;2;1 # have 1 MM
 Dejar;Personnel;Cardassian;The Dominion;939;;2;0
 Dejaren;Dilemma;Dual;Holodeck Adventures;940;;4;0
 Deliver Message;Mission;Planet;Rules of Acquisition/Homefront;941,3516;;3;3
@@ -884,7 +884,7 @@ Frozen in Place;Dilemma;Planet;Star Trek 60: The Diamond Anniversary Collection;
 Full Phaser Spread;Tactic;;Blaze of Glory/BaH!;1239,3713;;10;0
 Full Planet Scan;Interrupt;;Premiere;1240,6125,6488,6851,7773,8137;;4;0 # needs errata
 Furel;Personnel;Bajoran;Blaze of Glory;982;;2;0
-Future Enterprise;Ship;Federation;Alternate Universe/Reflections/Virtual Promos;983,3531,3695;;2;0
+Future Enterprise;Ship;Federation;Alternate Universe/Reflections/Virtual Promos;983,3531,3695;;3;2 # have 2 AU
 Gaila;Personnel;Ferengi;Rules of Acquisition/Virtual Promos;984,7428;;2;0
 Gal Gath'thong;Ship;Romulan;The Trouble with Tribbles/Borderless Promos;985,5598;;2;0
 Galathon;Personnel;Romulan;Premiere;161,5990,6353,6716,7638;;4;1
@@ -958,7 +958,7 @@ Guinan;Personnel;Federation;Fajo Collection;1275;;2;1
 Gul Madred;Personnel;Cardassian;Blaze of Glory/Homefront III;1276,4114,7518;;3;2 # have 2 HF3
 Gunrunning;Mission;Space;Rules of Acquisition;1277;;2;2
 Gurat'urak;Personnel;Dominion;The Dominion;176;;4;0
-H.M.S. Bounty;Ship;Federation;The Motion Pictures/Virtual Promos;4662, 7251, 1278;1;2;0
+H.M.S. Bounty;Ship;Federation;The Motion Pictures/Virtual Promos;4662, 7251, 1278;1;4;3 # have 3 VP
 H.M.S. Bounty;Ship;Klingon;The Motion Pictures/Virtual Promos;1,7183,4259;4662;2;0
 Haakona;Ship;Romulan;Premiere;2,5966,6329,6692,7613;;2;1
 Habit of Disappearing;Event;;Through the Looking Glass;4907;;4;4
@@ -1085,8 +1085,8 @@ I.K.S. Qu'Vat;Ship;Klingon;Premiere;1353,6142,6505,6868,7790,8154;;2;0
 I.K.S. T'Ong;Ship;Klingon;Q Continuum;1356;;2;0
 I.K.S. Vorn;Ship;Klingon;Premiere/Trouble with Tribbles Starter Decks;1358,6143,6506,6869,7139,7791,8155;;2;0
 I.P. Scanner;Equipment;;Alternate Universe;1359;;4;4
-I.S.S. Constitution;Ship;Federation;Mirror, Mirror;193,4871;;4;0
-I.S.S. Enterprise;Ship;Federation;Mirror, Mirror;1360,4872;;2;0
+I.S.S. Constitution;Ship;Federation;Mirror, Mirror;193,4871;;4;4
+I.S.S. Enterprise;Ship;Federation;Mirror, Mirror;1360,4872;;2;2
 Ian Andrew Troi;Personnel;Federation;Alternate Universe;1361;;2;2
 Icheb;Personnel;Federation;The Borg;1363,8523;1362,8524;2;0 # needs errata
 Icheb;Personnel;Non-Aligned;The Borg;1362,8524;1363,8523;2;0
@@ -1618,6 +1618,8 @@ Mr. Scott (The Cage);Personnel;Federation;The Cage;5552;;3;3
 Mr. Scott (The Motion Pictures);Personnel;Federation;The Motion Pictures;1753,7283;;3;0 # needs errata
 Mr. Scott;Personnel;Federation;The Trouble with Tribbles;1752;;2;1
 Mr. Sisko (Crossover);Personnel;Federation;Crossover;4778;;4;4
+Mr. Sisko's Interceptor;Ship;Federation;Crossover;4791;4950;4;4
+Mr. Sisko's Interceptor;Ship;Non-Aligned;Crossover;4950;4791;2;0
 Mr. Sisko;Personnel;Non-Aligned;Mirror, Mirror;1754,4867;;2;0
 Mr. Spock;Personnel;Federation;The Trouble with Tribbles/Virtual Promos;1755,4574;;2;0
 Mr. Tricorder;Equipment;;Homefront III;4101;;4;4
@@ -1929,7 +1931,7 @@ Ready Room Door;Doorway;;First Contact/Voyager/Homefront III;1959,1960,4098;;10;
 Reap All the Glory;Objective;;Crossover;4771;;4;4
 Reassimilate Lost Drone;Objective;;The Borg;1961;;4;4
 Rebel Encounter;Dilemma;Planet;Premiere;1962,6970,6244,6607,7892,8256;;4;0 # needs errata
-Rebel Interceptor;Ship;Federation;Mirror, Mirror;316,4873;;4;0
+Rebel Interceptor;Ship;Federation;Mirror, Mirror;316,4873;;4;4
 Rebellious Servants;Event;;Crossover;4733;;4;4
 Rebi and Azan;Personnel;Federation;The Borg;1964;1963;2;2
 Rebi and Azan;Personnel;Non-Aligned;The Borg;1963;1964;2;0
@@ -2043,7 +2045,7 @@ Rukor;Personnel;Klingon;Mirror, Mirror;327,4861;;4;0
 Rulat;Personnel;Kazon;Holodeck Adventures;1038;;2;0
 Rules of Obedience;Dilemma;Dual;Crossover;4725;;4;4
 Runabout Search;Mission;Dual;Rules of Acquisition;1039;;2;2
-Runabout;Ship;Federation;Premiere/Trouble with Tribbles Starter Decks;328,6010,6373,6736,7118,7658,8022;;4;0
+Runabout;Ship;Federation;Premiere/Trouble with Tribbles Starter Decks;328,6010,6373,6736,7118,7658,8022;;5;0 # needs errata
 Rusot;Personnel;Cardassian;Holodeck Adventures;1040;;2;0
 Ruwon;Personnel;Romulan;Deep Space 9;2038;;2;0
 Saavik;Personnel;Federation;The Motion Pictures;2039,7291;;2;0
@@ -2206,7 +2208,7 @@ Starfleet Type II Phaser;Equipment;;Premiere/Voyager;2151,2152,6269,6632,6995,79
 Starfleet Type III Phaser Rifle;Equipment;;First Contact/Voyager;2153,2154;;4;0 # have 2 VOY
 Starry Night;Artifact;;Rules of Acquisition;2155;;2;0
 Starship Constitution (The Motion Pictures);Ship;Federation;The Motion Pictures;363,7203;;4;0
-Starship Constitution;Ship;Federation;The Trouble with Tribbles;362;;4;0
+Starship Constitution;Ship;Federation;The Trouble with Tribbles;362;;4;4
 Starship Enterprise (The Motion Pictures);Ship;Federation;The Motion Pictures/Borderless Promos;2157,5592,7294;;2;0
 Starship Enterprise;Ship;Federation;The Trouble with Tribbles;2156;;2;0
 Starship Excelsior;Ship;Federation;The Motion Pictures;2158,7295;;2;0
@@ -2218,7 +2220,7 @@ Stefan DeSeve;Personnel;Romulan;Alternate Universe;2160;2161;2;0
 Stellar Flare;Dilemma;Space;Blaze of Glory/Virtual Promos/Trouble with Tribbles Starter Decks;2162,5723,7158;;4;0
 Stoichkov;Personnel;Federation;Crossover;4780;;4;4
 Stolen Attack Ship;Ship;Cardassian;The Trouble with Tribbles;2163;3066;2;1
-Stolen Attack Ship;Ship;Federation;Identity Crisis;3066;2163;2;0
+Stolen Attack Ship;Ship;Federation;Identity Crisis;3066;2163;2;2
 Stolen Cloaking Device;Equipment;;Mirror, Mirror;2164;;4;4
 Stop Bombardment;Mission;Planet;Voyager;2165;;2;2
 Stop First Contact;Objective;;First Contact;2166;;4;0
@@ -2466,19 +2468,31 @@ Two of Seventeen;Personnel;Borg;First Contact;406;;4;0
 Two of Twelve;Personnel;Borg;The Borg;21;;4;4
 Two-Dimensional Creatures;Dilemma;Space;Premiere/Trouble with Tribbles Starter Decks;2369,6308,6671,7034,7164,7956;;4;0 # Needs errata
 Ty Kajada;Personnel;Non-Aligned;Deep Space 9;22,4447;;4;0
-Type 18 Shuttlepod;Ship;Federation;Mirror, Mirror;23;;4;0
-Type 9 Shuttlecraft;Ship;Federation;Voyager;24;;4;0
-Type VI Shuttlecraft;Ship;Federation;Premiere;25,5968,6331,6694,7527,7616;;4;0
-U.S.S. Danube;Ship;Federation;Deep Space 9/Trouble with Tribbles Starter Decks;26,4452,7098;;4;0
-U.S.S. Enterprise;Ship;Federation;Premiere/Borderless Promos;2376,3582,5505,6310,6673,7036,7528,7958,8322;;2;1
-U.S.S. Excelsior;Ship;Federation;Premiere;27,5969,6332,6695,7617;;4;1
-U.S.S. Galaxy;Ship;Federation;Premiere/Trouble with Tribbles Starter Decks;28,5970,6333,6696,7099,7618;;4;1
-U.S.S. Intrepid;Ship;Federation;Voyager;29;;4;0
+Type 18 Shuttlepod;Ship;Federation;Mirror, Mirror;23;;4;0 # needs errata
+Type 9 Shuttlecraft;Ship;Federation;Voyager;24;;4;4
+Type VI Shuttlecraft;Ship;Federation;Premiere;25,5968,6331,6694,7527,7616;;4;4
+U.S.S. Bozeman;Ship;Federation;First Contact;2370;;2;1
+U.S.S. Brattain;Ship;Federation;Premiere;2371,6309,6672,7035,7957,8321;;2;0 # needs errata
+U.S.S. Danube;Ship;Federation;Deep Space 9/Trouble with Tribbles Starter Decks;26,4452,7098;;4;4
+U.S.S. Enterprise-A;Ship;Federation;The Motion Pictures/Virtual Promos;2377,4258,7307;;2;0 # needs errata
+U.S.S. Enterprise-C;Ship;Federation;Alternate Universe/Reflections;2379,3619;;2;2
+U.S.S. Enterprise;Ship;Federation;Premiere/Borderless Promos;2376,3582,5505,6310,6673,7036,7528,7958,8322;;3;0 # needs errata
+U.S.S. Excelsior;Ship;Federation;Premiere;27,5969,6332,6695,7617,7981;;4;0 # needs errata
+U.S.S. Galaxy;Ship;Federation;Premiere/Trouble with Tribbles Starter Decks;28,5970,6333,6696,7099,7618;;4;4
+U.S.S. Hood;Ship;Federation;Premiere;2384,6311,6674,7037,7959,8323;;2;0 # needs errata
+U.S.S. Intrepid;Ship;Federation;Voyager;29;;4;4
+U.S.S. Jupiter;Ship;Federation;Armada;2385;;2;0
 U.S.S. Lakota;Ship;Federation;Star Trek 60: The Diamond Anniversary Collection;8587;;2;0
-U.S.S. Miranda;Ship;Federation;Premiere;30,5971,6334,6697,7619;;4;0
-U.S.S. Nebula;Ship;Federation;Premiere/Trouble with Tribbles Starter Decks;31,5972,6335,6698,7100,7529,7620;;4;1
-U.S.S. Oberth;Ship;Federation;Premiere;32,4078,5973,6336,6699,7621;;4;0
-U.S.S. Yamato;Ship;Federation;Premiere;2400,6314,6677,7040,7962,8326;;2;1
+U.S.S. Miranda;Ship;Federation;Premiere;30,5971,6334,6697,7619,7983;;4;4
+U.S.S. Nebula;Ship;Federation;Premiere/Trouble with Tribbles Starter Decks;31,5972,6335,6698,7100,7529,7620,7984;;4;4
+U.S.S. Oberth;Ship;Federation;Premiere;32,4078,5973,6336,6699,7621,7985;;4;4
+U.S.S. Pasteur;Ship;Federation;Fajo Collection/Virtual Promos;2387,7445;;2;1 # have 1 FC
+U.S.S. Phoenix;Ship;Federation;Premiere;2389,6312,6675,7038,7960,8324;;2;0 # needs errata
+U.S.S. Prometheus;Ship;Federation;The Borg/Virtual Promos;2390,4663;2391;4;4
+U.S.S. Prometheus;Ship;Romulan;The Borg/Virtual Promos;2391,4261;2390;2;0
+U.S.S. Sutherland;Ship;Federation;Premiere;2397,6313,6676,7039,7961,8325;;2;0 # needs errata
+U.S.S. Yamato;Ship;Federation;Premiere;2400,6314,6677,7040,7962,8326;;2;0 # needs errata
+U.S.S. Yangtzee Kiang;Ship;Federation;Deep Space 9;2401;;2;1
 Ulani Belor;Personnel;Cardassian;Deep Space 9;33;;4;1
 Unicomplex;Facility;Borg;The Borg/Homefront;43,3513;;3;3
 Unscientific Method;Dilemma;Dual;Official Tournament Sealed Deck;2408,5905;;4;0
@@ -2624,8 +2638,14 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #2357-2358
 #2360
 #2362
-#2366-2369
-#2400
+#2366-2371
+#2377
+#2379
+#2384-2385
+#2387
+#2389-2391
+#2397
+#2400-2401
 #2408-2409
 #2411
 #2419-2421
@@ -2674,8 +2694,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #3563-3585
 #3587-3590
 #3592-3595
-#3597-3618
-#3620-3628
+#3597-3628
 #3632
 #3636
 #3652
@@ -2711,8 +2730,8 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #4128-4129
 #4186
 #4195
-#4252-4257
-#4259
+#4252-4259
+#4261
 #4263-4291
 #4359
 #4373-4382
@@ -2736,7 +2755,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #4620
 #4651
 #4658
-#4660-4662
+#4660-4663
 #4665-4669
 #4671
 #4673
@@ -2749,7 +2768,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #4716-4755
 #4758-4765
 #4767-4781
-#4790
+#4790-4791
 #4794
 #4796
 #4798-4806
@@ -2766,7 +2785,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #4892
 #4907
 #4939
-#4948-4949
+#4948-4950
 #4954
 #4958-4960
 #4962
@@ -2837,25 +2856,19 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #5966-6211
 #6212-6287
 #6289-6295
-#6299-6308
-#6310
-#6314
+#6299-6314
 #6316-6460
 #6464-6550
 #6552-6650
 #6652-6658
-#6662-6671
-#6673
-#6677
+#6662-6677
 #6679-6687
 #6690-6787
 #6688-6689
 #6788-6821
 #6823-7013
 #7015-7021
-#7025-7034
-#7036
-#7040
+#7025-7040
 #7042-7058
 #7060-7077
 #7095
@@ -2866,6 +2879,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #7182-7296
 #7298
 #7301
+#7307
 #7313
 #7315
 #7317-7320
@@ -2873,7 +2887,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #7371
 #7428-7433
 #7436
-#7438-7444
+#7438-7445
 #7503-7506
 #7508-7529
 #7541-7542
@@ -2888,10 +2902,10 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #7795-7806
 #7808-7935
 #7937-7943
-#7947-7956
-#7958
-#7962
+#7947-7962
 #7964-7975
+#7981
+#7983-7985
 #7991
 #7998
 #8000
@@ -2933,8 +2947,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #8301-8302
 #8304-8305
 #8311-8318
-#8322
-#8326
+#8321-8326
 #8328-8339
 #8341
 #8344
