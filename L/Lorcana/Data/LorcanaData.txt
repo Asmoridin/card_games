@@ -206,21 +206,21 @@ Beast's Castle - Winter Gardens;Location;Ruby;;Beauty and the Beast;Winterspell 
 Beast's Mirror;Item;Steel;;Beauty and the Beast;The First Chapter (Common)/Fabled (Common);1
 Befuddle;Action;Amethyst;;The Sword in the Stone;The First Chapter (Uncommon);0
 Begone!;Action;Amethyst;;The Sword in the Stone;Whispers in the Well (Common);0
-# franchises done through here
-Belle & Beast - Certain as the Sun;Character;Ruby/Sapphire;Storyborn/Team/Hero/Prince/Princess;;Attack of the Vine! (Super Rare);0
-Belle - Accomplished Mystic;Character;Amethyst;Floodborn/Hero/Princess/Sorcerer;;Ursula's Return (Super Rare)/Fabled (Super Rare);0
-Belle - Always Reading;Character;Sapphire;Storyborn/Hero/Princess;;Attack of the Vine! (Common);1
-Belle - Apprentice Inventor;Character;Sapphire;Storyborn/Hero/Princess/Inventor;;Archazia's Island (Common);3
-Belle - Bookworm;Character;Emerald;Storyborn/Hero/Princess;;Rise of the Floodborn (Uncommon);0
+Belle & Beast - Certain as the Sun;Character;Ruby/Sapphire;Storyborn/Team/Hero/Prince/Princess;Beauty and the Beast;Attack of the Vine! (Super Rare);0
+Belle - Accomplished Mystic;Character;Amethyst;Floodborn/Hero/Princess/Sorcerer;Beauty and the Beast;Ursula's Return (Super Rare)/Fabled (Super Rare);0
+Belle - Always Reading;Character;Sapphire;Storyborn/Hero/Princess;Beauty and the Beast;Attack of the Vine! (Common);1
+Belle - Apprentice Inventor;Character;Sapphire;Storyborn/Hero/Princess/Inventor;Beauty and the Beast;Archazia's Island (Common);3
+Belle - Bookworm;Character;Emerald;Storyborn/Hero/Princess;Beauty and the Beast;Rise of the Floodborn (Uncommon);0
 Belle - Exceptional Writer;Character;Emerald;Dreamborn/Hero/Princess;Beauty and the Beast;Hyperia City (Legendary);0
-Belle - Hidden Archer;Character;Emerald;Floodborn/Hero/Princess;;Rise of the Floodborn (Legendary);0
-Belle - Inventive Engineer;Character;Sapphire;Dreamborn/Hero/Princess/Inventor;;The First Chapter (Uncommon)/Fabled (Uncommon);2
-Belle - Mechanic Extraordinaire;Character;Ruby/Sapphire;Floodborn/Hero/Princess/Inventor;;Archazia's Island (Super Rare);1
-Belle - Of the Ball;Character;Sapphire;Dreamborn/Hero/Princess;;Shimmering Skies (Rare);1
+Belle - Hidden Archer;Character;Emerald;Floodborn/Hero/Princess;Beauty and the Beast;Rise of the Floodborn (Legendary);0
+Belle - Inventive Engineer;Character;Sapphire;Dreamborn/Hero/Princess/Inventor;Beauty and the Beast;The First Chapter (Uncommon)/Fabled (Uncommon);2
+Belle - Mechanic Extraordinaire;Character;Ruby/Sapphire;Floodborn/Hero/Princess/Inventor;Beauty and the Beast;Archazia's Island (Super Rare);1
+Belle - Of the Ball;Character;Sapphire;Dreamborn/Hero/Princess;Beauty and the Beast;Shimmering Skies (Rare);1
 Belle - Reflective Writer;Character;Emerald;Dreamborn/Hero/Princess;Beauty and the Beast;Hyperia City (Uncommon);0
-Belle - Snowfield Strategist;Character;Sapphire;Storyborn/Hero/Princess;;Winterspell (Super Rare);1
-Belle - Strange but Special;Character;Sapphire;Storyborn/Hero/Princess;;The First Chapter (Legendary);0
-Belle - Untrained Mystic;Character;Amethyst;Dreamborn/Hero/Princess;;Ursula's Return (Common)/Fabled (Common);0
+Belle - Snowfield Strategist;Character;Sapphire;Storyborn/Hero/Princess;Beauty and the Beast;Winterspell (Super Rare);1
+Belle - Strange but Special;Character;Sapphire;Storyborn/Hero/Princess;Beauty and the Beast;The First Chapter (Legendary);0
+Belle - Untrained Mystic;Character;Amethyst;Dreamborn/Hero/Princess;Beauty and the Beast;Ursula's Return (Common)/Fabled (Common);0
+# franchises done through here
 Belle's City Guide;Item;Emerald;;Beauty and the Beast;Hyperia City (Rare);1
 Belle's Favorite Book;Item;Sapphire;;;Reign of Jafar (Rare);0
 Belle's House - Maurice's Workshop;Location;Sapphire;;;Into the Inklands (Rare);0
@@ -1907,17 +1907,17 @@ Prince Achmed - Rival Suitor;Character;Steel;Storyborn/Prince;Aladdin;Reign of J
 Prince Charming - Heir to the Throne;Character;Sapphire;Dreamborn/Hero/Prince;Cinderella;Rise of the Floodborn (Rare);0
 Prince Charming - Protector of the Realm;Character;Steel;Dreamborn/Hero/Prince;Cinderella;Whispers in the Well (Legendary);0
 Prince Charming - Searching for Answers;Character;Sapphire;Storyborn/Hero/Prince;Cinderella;Wilds Unknown (Common);0
+Prince Eric - Dashing and Brave;Character;Steel;Storyborn/Hero/Prince;The Little Mermaid;The First Chapter (Common)/Fabled (Common);3
+Prince Eric - Expert Helmsman;Character;Ruby;Dreamborn/Hero/Prince;The Little Mermaid;Into the Inklands (Super Rare);0
+Prince Eric - Noble Swordsman;Character;Amber;Dreamborn/Hero/Prince;The Little Mermaid;Wilds Unknown (Common);0
+Prince Eric - Seafaring Prince;Character;Amber;Dreamborn/Hero/Prince;The Little Mermaid;Ursula's Return (Common);3
+Prince Eric - Ursula's Groom;Character;Amber;Floodborn/Hero/Prince;The Little Mermaid;Ursula's Return (Uncommon);0
+Prince John - Fraidy‐Cat;Character;Ruby;Storyborn/Villain/Prince;Robin Hood;Reign of Jafar (Rare);1
+Prince John - Gold Lover;Character;Sapphire;Storyborn/Villain/Prince;Robin Hood;Shimmering Skies (Super Rare);0
+Prince John - Greediest of All;Character;Emerald;Dreamborn/Villain/Prince;Robin Hood;Rise of the Floodborn (Rare);0
+Prince John - Opportunistic Briber;Character;Sapphire;Dreamborn/Villain/Prince;Robin Hood;Shimmering Skies (Common);1
+Prince John - Phony King;Character;Emerald;Storyborn/Villain/Prince;Robin Hood;Into the Inklands (Uncommon);1
 # Traits done through here
-Prince Eric - Dashing and Brave;Character;Steel;;;The First Chapter (Common)/Fabled (Common);3
-Prince Eric - Expert Helmsman;Character;Ruby;;;Into the Inklands (Super Rare);0
-Prince Eric - Noble Swordsman;Character;Amber;Dreamborn/Hero/Prince;;Wilds Unknown (Common);0
-Prince Eric - Seafaring Prince;Character;Amber;;;Ursula's Return (Common);3
-Prince Eric - Ursula's Groom;Character;Amber;;;Ursula's Return (Uncommon);0
-Prince John - Fraidy-Cat;Character;Ruby;;;Reign of Jafar (Rare);1
-Prince John - Gold Lover;Character;Sapphire;;;Shimmering Skies (Super Rare);0
-Prince John - Greediest of All;Character;Emerald;;;Rise of the Floodborn (Rare);0
-Prince John - Opportunistic Briber;Character;Sapphire;;;Shimmering Skies (Common);1
-Prince John - Phony King;Character;Emerald;;;Into the Inklands (Uncommon);1
 Prince John's Mirror;Item;Emerald;;;Shimmering Skies (Rare);0
 Prince Naveen - Bundled Up;Character;Steel;Dreamborn/Hero/Prince;;Winterspell (Common);0
 Prince Naveen - Carefree Explorer;Character;Amber;;;Azurite Sea (Common);0
