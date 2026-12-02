@@ -114,7 +114,7 @@ Alter Records;Mission;Planet;Deep Space 9/Homefront;565,3514;;3;3
 Alternate Universe Door;Doorway;;Alternate Universe/Homefront VI/Trouble with Tribbles Starter Decks;566,4047,4689,5248,5642,7121;;5;4 # need one HF6
 Altonian Brain Teaser;Dilemma;Dual;Deep Space 9/Virtual Promos;567,5493;;4;0
 Altovar;Personnel;Non-Aligned;Deep Space 9;568;;2;0
-Aluura;Personnel;Ferengi;Identity Crisis;3047;569;2;0
+Aluura;Personnel;Ferengi;Identity Crisis;3047;569;2;2
 Aluura;Personnel;Non-Aligned;Rules of Acquisition;569;3047;2;0
 Alynna Nechayev;Personnel;Federation;Premiere;570,6042,6405,6768,7690,8054;;2;0 # needs errata
 Alyssa Ogawa (First Contact);Personnel;Federation;First Contact/Trouble with Tribbles Starter Decks;572,5249;;2;0
@@ -275,7 +275,7 @@ Beware of Q;Objective;;Deep Space 9;436;;4;0
 Beyond the Subatomic;Interrupt;;Voyager;437;;4;4
 Bio-Neural Gel Pack;Equipment;;Voyager;438;;4;4
 Bioweapon Ruse;Mission;Planet;The Dominion;439,7514;;2;0
-Birta;Personnel;Ferengi;Rules of Acquisition;440;;2;0
+Birta;Personnel;Ferengi;Rules of Acquisition;440;;2;2
 Birth of "Junior";Dilemma;Space;Premiere;441,6756,4040,6030,6393,7678,8042;;4;0 # needs errata
 Black Hole;Doorway;;Fajo Collection/Virtual Promos;442,5827;;5;5
 Blade of Tkon;Artifact;;Q Continuum;724;;2;1
@@ -317,7 +317,7 @@ Borg Tactical Cube;Ship;Borg;The Borg;79;;4;3
 Borg Vinculum;Equipment;;The Borg;751;;4;4
 Botanical Research;Mission;Planet;Starter Deck II;80,4053,7055;;4;3
 Bothan Vessel;Ship;Non-Aligned;Voyager;81;;4;0
-Bractor;Personnel;Ferengi;Rules of Acquisition;752;;2;0
+Bractor;Personnel;Ferengi;Rules of Acquisition;752;;2;1
 Brain Drain;Interrupt;;Alternate Universe;753;;6;6
 Brainwash;Event;;Q Continuum/Virtual Promos;754,4806,4879;;4;0
 Bralek;Ship;Cardassian;Homefront III;4128;;2;2
@@ -331,7 +331,7 @@ Brigadier Kerla;Personnel;Klingon;The Motion Pictures;760,7215;;2;0
 Brilgar;Personnel;Bajoran;Shades of Gray;3766;;4;4
 Broca;Personnel;Cardassian;The Trouble with Tribbles;761;;2;0
 Brunt's Shuttle;Ship;Ferengi;The Trouble with Tribbles;763;;2;0
-Brunt;Personnel;Ferengi;Rules of Acquisition/Homefront II;762,3888;;2;0
+Brunt;Personnel;Ferengi;Rules of Acquisition/Homefront II;762,3888;;5;5
 Brute Force;Mission;Planet;Alternate Universe;764;;2;2
 Build Interplexing Beacon;Objective;;First Contact;765;;4;1
 Burial Ground;Interrupt;;The Trouble with Tribbles;766;;4;2
@@ -627,7 +627,7 @@ Doran;Personnel;Hirogen;Holodeck Adventures;122;121;4;0
 Dorza;Personnel;Cardassian;Mirror, Mirror;123,4834;;4;4
 Dosi Trade Vessel;Ship;Dominion;The Gamma Quadrant;4651;;4;4
 Dr. Arridor;Personnel;Ferengi;Voyager;967;;2;0
-Dr. Borts;Personnel;Ferengi;Rules of Acquisition;124;;4;0
+Dr. Borts;Personnel;Ferengi;Rules of Acquisition;124;;4;2
 Dr. Chapel;Personnel;Federation;The Motion Pictures;968,7234;;2;0
 Dr. Farallon;Personnel;Federation;Mirror, Mirror;969;;2;1
 Dr. Farek;Personnel;Non-Aligned;Premiere;125,5985,6348,6711,7633;;4;0
@@ -812,7 +812,7 @@ Face to Face;Dilemma;Space;Crossover;4726;;4;4
 Fair Play;Event;;The Dominion/Voyager/Referee Reprints;1183,1184,3089,3090;;5;4 # have 4 Dom
 Fajo's Gallery;Event;;Blaze of Glory/Homefront III;1185,4103,7066;;5;4 # have 4 HF3
 Fal-tor-pan;Event;;The Motion Pictures;1188,7248;;4;0
-Falar;Personnel;Ferengi;The Trouble with Tribbles;1186;;2;0
+Falar;Personnel;Ferengi;The Trouble with Tribbles;1186;;2;2
 Falcon;Personnel;Non-Aligned;Holodeck Adventures;1187;;2;0
 Federation Outpost;Facility;Federation;Premiere/Homefront VI/Trouble with Tribbles Starter Decks;1189,4049,4699,6118,6481,6844,7133,7766,8130;;4;3
 Federation PADD;Equipment;;Premiere;1190,6119,6482,6845,7510,7767,8131;;4;0 # Needs errata
@@ -833,10 +833,10 @@ Ferengi Financial Data Net;Event;;Holodeck Adventures;1204;;4;0
 Ferengi Infestation;Dilemma;Dual;The Trouble with Tribbles/Virtual Promos;1205,4195;;4;0
 Ferengi Ingenuity;Dilemma;Dual;Blaze of Glory;1206;;4;0
 Ferengi Military Operations;Incident;;The Next Generation;3961;;4;4
-Ferengi Outpost;Facility;Ferengi;Rules of Acquisition/Homefront VI;1207,4701;;4;0
+Ferengi Outpost;Facility;Ferengi;Rules of Acquisition/Homefront VI;1207,4701;;4;4
 Ferengi PADD;Equipment;;Rules of Acquisition;1208;;4;1
 Ferengi Shuttle;Ship;Ferengi;Rules of Acquisition;154;;4;0
-Ferengi Trading Post;Facility;Ferengi;Starter Deck II;1209,4050,7060;;2;0
+Ferengi Trading Post;Facility;Ferengi;Starter Deck II;1209,4050,7060;;2;2
 Ferengi Whip;Equipment;;Rules of Acquisition;1210;;4;4
 Fesarius;Ship;Non-Aligned;Mirror, Mirror/Borderless Promos;1211,5609;;2;0
 Fever Emergency;Mission;Planet;Premiere/Trouble with Tribbles Starter Decks;1212,6121,6484,6847,7135,7769,8133;;2;2
@@ -879,7 +879,7 @@ Framed for Murder;Dilemma;Dual;Deep Space 9;1235;;4;0
 Frank Hollander;Personnel;Non-Aligned;Holodeck Adventures;1236;;2;0
 Friendly Fire;Dilemma;Dual;The Dominion/Homefront/Virtual Promos;1237,3492,7318;;5;4 # Need 1 VP
 Frigid;Q Event;;Q Continuum;1238;;4;2
-Frool;Personnel;Ferengi;Rules of Acquisition;160;;4;0
+Frool;Personnel;Ferengi;Rules of Acquisition;160;;4;3
 Frozen in Place;Dilemma;Planet;Star Trek 60: The Diamond Anniversary Collection;8533;;4;0
 Full Phaser Spread;Tactic;;Blaze of Glory/BaH!;1239,3713;;10;0
 Full Planet Scan;Interrupt;;Premiere;1240,6125,6488,6851,7773,8137;;4;0 # needs errata
@@ -902,7 +902,7 @@ Garanian Bolites;Dilemma;Dual;Deep Space 9;994;;4;0
 Garren;Personnel;Hirogen;Holodeck Adventures;165;164;4;0
 Garren;Personnel;Romulan;Holodeck Adventures;164;165;4;0
 Gault;Mission;Planet;Introductory 2-Player Game;995;;2;1
-Gegis;Personnel;Ferengi;The Borg;996;;2;0
+Gegis;Personnel;Ferengi;The Borg;996;;2;0 # needs errata
 Gelnon;Personnel;Dominion;Blaze of Glory/Virtual Promos;997,7328;;2;0
 Gem;Personnel;Non-Aligned;The Trouble with Tribbles;998;;2;0
 General Chang;Personnel;Klingon;The Motion Pictures;999,7239;;2;0
@@ -937,14 +937,14 @@ Goraxus;Ship;Romulan;Blaze of Glory;1258,7067;;2;0
 Gorn Encounter;Dilemma;Planet;Mirror, Mirror;1259;;4;4
 Gorrus;Personnel;Romulan;Mirror, Mirror;172;;4;0
 Gorta;Personnel;Non-Aligned;Premiere/Trouble with Tribbles Starter Decks;173,5993,6356,6719,7108,7641;;4;0
-Goss;Personnel;Ferengi;Rules of Acquisition;1260;;2;0
+Goss;Personnel;Ferengi;Rules of Acquisition;1260;;2;2
 Governor Worf;Personnel;Klingon;Alternate Universe/Reflections;1261,3567;;2;0
 Gowron of Borg;Personnel;Borg;Enhanced First Contact/Reflections;1263,3526;;15;15
 Gowron;Personnel;Klingon;Premiere/Reflections/Virtual Promos;1262,3569,4066,5050,6129,6492,6855,7777,8141;;2;0
 Graham Davis;Personnel;Federation;Deep Space 9;174;;4;0
 Gral;Personnel;Ferengi;Rules of Acquisition;1264,4435;;2;0
-Grand Nagus Gint;Personnel;Ferengi;Rules of Acquisition/Homefront II;1265,3889;;2;0
-Grand Nagus Zek;Personnel;Ferengi;Rules of Acquisition;1266,4436;;2;0
+Grand Nagus Gint;Personnel;Ferengi;Rules of Acquisition/Homefront II;1265,3889;;5;5
+Grand Nagus Zek;Personnel;Ferengi;Rules of Acquisition;1266,4436;;2;1
 Gravesworld;Mission;Planet;Introductory 2-Player Game;1267;;2;1
 Gravimetric Distortion;Dilemma;Space;Blaze of Glory/Voyager/Trouble with Tribbles Starter Decks;1268,1269,7136;;4;0
 Gravitic Mine;Dilemma;Space;Premiere;1270,6130,6493,6856,7778,8142;;4;0 # Needs errata
@@ -1171,7 +1171,7 @@ Investigate Time Continuum;Mission;Planet;Premiere;1429,6160,6523,6886,7808,8172
 Ira Graves;Personnel;Non-Aligned;Q Continuum;1430;;2;0
 Isabella;Interrupt;;Alternate Universe;1431;;4;4
 Ishara Yar;Personnel;Non-Aligned;Premiere;1432,6161,6524,6887,7809,8173;;2;0
-Ishka;Personnel;Ferengi;Rules of Acquisition/Virtual Promos;1433,4571;;2;0
+Ishka;Personnel;Ferengi;Rules of Acquisition/Virtual Promos;1433,4571;;2;1 # have 1 RoA
 Isolinear Puzzle;Dilemma;Space;Deep Space 9;1434;;4;0
 Isolytic Burst;Tactic;;The Motion Pictures/BaH!;1435,3714,7263;;10;0
 Isomagnetic Disintegrator;Event;;The Motion Pictures/Homefront II;1436,3863,7264;;7;6 # have 6 HF2
@@ -1194,7 +1194,7 @@ Jaglom Shrek: Information Broker;Interrupt;;Premiere;1446,6162,6525,6888,7810,81
 Jaheel;Personnel;Non-Aligned;Deep Space 9;201;;4;0
 Jailbreak;Dilemma;Dual;Star Trek 60: The Diamond Anniversary Collection;8535;;4;0
 Jake and Nog;Personnel;Federation;Deep Space 9;1447;3050;2;0
-Jake and Nog;Personnel;Ferengi;Identity Crisis;3050;1447;2;0
+Jake and Nog;Personnel;Ferengi;Identity Crisis;3050;1447;2;2
 Jake Sisko;Personnel;Federation;Mirror, Mirror;1448;;2;1
 Jalota Mar;Personnel;Bajoran;Crossover;4773;;5;5
 Jamaharon;Interrupt;;Alternate Universe;1449;;5;5
@@ -1276,7 +1276,7 @@ Katherine Pulaski;Personnel;Federation;Q Continuum;1496;;2;2
 Kathleen Tonell;Personnel;Non-Aligned;First Contact/Homefront III;1497,4122;;2;0
 Kathryn Janeway;Personnel;Federation;Voyager;1498;;2;1
 Kavok;Personnel;Federation;Blaze of Glory;1499;;2;0
-Kazago;Personnel;Ferengi;Rules of Acquisition;1500;;2;0
+Kazago;Personnel;Ferengi;Rules of Acquisition;1500;;3;3
 Kazon Bomb;Dilemma;Dual;Voyager;1501,7505;;4;2
 Kazon Conference;Mission;Planet;Voyager;1502;;2;1
 Kazon Disruptor Rifle;Equipment;;Voyager;1504;;4;1
@@ -1338,7 +1338,7 @@ Klingon Right of Vengeance;Interrupt;;Premiere;1541,6179,6542,6905,7827,8191;;4;
 Knicknac;Personnel;Non-Aligned;Star Trek 60: The Diamond Anniversary Collection;8579;;2;0
 Kobayashi Maru Scenario;Incident;;All Good Things/Virtual Promos;1545,3936,8370,8418,8459;;5;4 # missing 1 371 VP
 Kohlar;Personnel;Klingon;The Borg;1546;;2;0
-Kol;Personnel;Ferengi;Voyager;1547;;2;0
+Kol;Personnel;Ferengi;Voyager;1547;;2;1
 Koloth;Personnel;Klingon;Blaze of Glory/Virtual Promos;1548,4091,7072;;2;0
 Komal;Personnel;Klingon;The Motion Pictures;235,7190;;4;0
 Komar Possession;Dilemma;Dual;Voyager;1549;;4;1
@@ -1362,7 +1362,7 @@ Kovat;Personnel;Cardassian;Deep Space 9;1561,4417;;2;0
 Krajensky Founder;Personnel;Dominion;Rules of Acquisition;1562;;2;2
 Kras;Personnel;Klingon;The Trouble with Tribbles;1563;;2;0
 Krase;Personnel;Klingon;The Motion Pictures;1564,7274;;2;0
-Krax;Personnel;Ferengi;Rules of Acquisition;1565;;2;0
+Krax;Personnel;Ferengi;Rules of Acquisition;1565;;2;2
 Kraxon;Ship;Cardassian;Blaze of Glory;1566,7074;;2;1
 Krayton;Ship;Ferengi;Rules of Acquisition;1567;;2;0
 Kreechta;Ship;Ferengi;Rules of Acquisition/Coming of Age;1568,5450;;2;0
@@ -1372,7 +1372,7 @@ Kromm;Personnel;Klingon;Premiere/Trouble with Tribbles Starter Decks;240,6002,63
 Kronos One;Ship;Klingon;The Motion Pictures;1571,7275;;2;0
 Krozh;Personnel;Non-Aligned;Rules of Acquisition;241;;4;0
 Kruge;Personnel;Klingon;The Motion Pictures;1572,7276;;2;0
-Krunk;Personnel;Ferengi;Rules of Acquisition/Coming of Age;242,5435;;4;0
+Krunk;Personnel;Ferengi;Rules of Acquisition/Coming of Age;242,5435;;4;2
 Ktarian Game;Dilemma;Space;Premiere;1574,6187,6550,6913,7835,8199;;4;0 # Needs errata
 Kudak'Etan;Personnel;Dominion;Blaze of Glory;1576;;2;0
 Kukalaka;Equipment;;Rules of Acquisition/Virtual Promos;1577,4596;;4;0
@@ -1396,7 +1396,7 @@ Launch Portal;Doorway;;First Contact;1593;;4;4
 Leah Brahms;Personnel;Federation;Premiere;1594,6192,6555,6918,7840,8204;;2;0 # needs errata
 Leck;Personnel;Ferengi;Rules of Acquisition;1595;;2;0
 Leeta;Personnel;Bajoran;Rules of Acquisition;1596;3054;2;1
-Leeta;Personnel;Ferengi;Identity Crisis;3054;1596;2;0
+Leeta;Personnel;Ferengi;Identity Crisis;3054;1596;4;4
 Legate Damar;Personnel;Cardassian;Second Anthology;1597;;2;1
 Lemec;Personnel;Cardassian;Rules of Acquisition/Virtual Promos;1598,5632;;2;1 # have 1 RoA
 Lemon-Aid;Q Interrupt;;Q Continuum;1599;;4;4
@@ -1405,7 +1405,7 @@ Leonardo da Vinci;Personnel;Non-Aligned;Holodeck Adventures;1601;;2;0
 Lesken;Personnel;Kazon;Star Trek 60: The Diamond Anniversary Collection;8574;;4;0
 Let us ... Haggle!;Interrupt;;Star Trek 60: The Diamond Anniversary Collection;8557;;4;0
 Let's Try That Again, Shall We?;Q Event;;Star Trek 60: The Diamond Anniversary Collection;8586;;4;0
-Letek;Personnel;Ferengi;Rules of Acquisition;245;;4;0
+Letek;Personnel;Ferengi;Rules of Acquisition;245;;4;4
 Lethean Telepathic Attack;Dilemma;Dual;Deep Space 9;1602,4378;;4;0
 Level Playing Field;Objective;;Star Trek 60: The Diamond Anniversary Collection;8567;;4;0
 Lewis Zimmerman;Personnel;Federation;Holodeck Adventures;1603;;2;0
@@ -1463,10 +1463,10 @@ Lt. Uhura;Personnel;Federation;The Trouble with Tribbles;1646;;2;0
 Lt. Watley;Personnel;Federation;The Trouble with Tribbles;1647;;2;2
 Luaran;Personnel;Dominion;Mirror, Mirror;1648;;2;1
 Lucsly;Personnel;Federation;The Trouble with Tribbles;1649;;2;0
-Lumba;Personnel;Ferengi;The Trouble with Tribbles;1650;;2;0
+Lumba;Personnel;Ferengi;The Trouble with Tribbles;1650;;2;1
 Lupaza;Personnel;Bajoran;Blaze of Glory;1651;;2;0
 Lure of the Nexus;Interrupt;;The Motion Pictures;1652,7279;;4;0
-Lurin;Personnel;Ferengi;Rules of Acquisition;1653;;2;0
+Lurin;Personnel;Ferengi;Rules of Acquisition;1653;;2;1
 Lursa;Personnel;Klingon;Premiere/Reflections;1654,3570,6199,6562,6925,7847,8211;;2;0 # Needs errata
 Luther Sloan;Personnel;Federation;Second Anthology;1655;;2;1
 Lwaxana Troi;Personnel;Federation;Premiere;1656,6200,6563,6926,7848,8212;;2;2
@@ -1502,7 +1502,7 @@ Maniz;Personnel;Kazon;Voyager;257;;4;0
 Maques;Personnel;Non-Aligned;Alternate Universe;1682;;2;0
 Marauder;Personnel;Federation;Mirror, Mirror;258,4848;;4;4
 Mardah;Personnel;Bajoran;Rules of Acquisition;1683;3056;2;2
-Mardah;Personnel;Ferengi;Identity Crisis;3056;1683;2;0
+Mardah;Personnel;Ferengi;Identity Crisis;3056;1683;2;2
 Margh;Personnel;Klingon;Rules of Acquisition;1684;;2;0
 Mariah Henley;Personnel;Federation;Voyager;259;260;4;2
 Mariah Henley;Personnel;Non-Aligned;Voyager;260;259;4;0
@@ -1595,12 +1595,12 @@ Mopak;Personnel;Romulan;Blaze of Glory;273;;4;0
 Mora Pol;Personnel;Bajoran;Deep Space 9;643;;2;0
 Morag;Personnel;Klingon;Premiere;644,6054,6417,6780,7702,8066;;2;0
 Morak;Personnel;Klingon;The Borg;645;;2;0
-Mordoc;Personnel;Ferengi;The Trouble with Tribbles;274;;4;0
+Mordoc;Personnel;Ferengi;The Trouble with Tribbles;274;;4;4
 Mordock;Personnel;Federation;Q Continuum;646;;2;2
 Morgan Bateson;Personnel;Federation;Premiere;647,6055,6418,6781,7703,8067;;2;0 # needs errata
 Morka;Personnel;Klingon;Deep Space 9/Trouble with Tribbles Starter Decks;648,5264;;2;0
 Morn;Personnel;Non-Aligned;Rules of Acquisition/Virtual Promos;649,3846;;2;0
-Morta;Personnel;Ferengi;Rules of Acquisition;650;;2;0
+Morta;Personnel;Ferengi;Rules of Acquisition;650;;2;2
 Mortal Q;Personnel;Non-Aligned;Q Continuum;651;;2;0
 Mortimer Harren;Personnel;Federation;Voyager;652;;2;2
 Mot the Barber;Personnel;Federation;Premiere;653,6056,6419,6782,7704,8068;;2;2
@@ -1611,9 +1611,9 @@ Mr. Andrews;Personnel;Federation;Mirror, Mirror;275,4850;;4;4
 Mr. Brunt;Personnel;Ferengi;Mirror, Mirror;657,4855;;2;0
 Mr. Garak;Personnel;Non-Aligned;Holodeck Adventures;658;;2;0
 Mr. Homn;Personnel;Federation;Q Continuum;659;;2;1
-Mr. Nog;Personnel;Ferengi;Mirror, Mirror;660,4856;;2;0
-Mr. Quark;Personnel;Ferengi;Mirror, Mirror/Virtual Promos;661,4713,4857;;2;0
-Mr. Rom;Personnel;Ferengi;Mirror, Mirror;1751,4858;;2;0
+Mr. Nog;Personnel;Ferengi;Mirror, Mirror;660,4856;;2;1
+Mr. Quark;Personnel;Ferengi;Mirror, Mirror/Virtual Promos;661,4713,4857;;2;1 # have 1 MM
+Mr. Rom;Personnel;Ferengi;Mirror, Mirror;1751,4858;;2;1
 Mr. Scott (The Cage);Personnel;Federation;The Cage;5552;;3;3
 Mr. Scott (The Motion Pictures);Personnel;Federation;The Motion Pictures;1753,7283;;3;0 # needs errata
 Mr. Scott;Personnel;Federation;The Trouble with Tribbles;1752;;2;1
@@ -1645,7 +1645,7 @@ Narret;Personnel;Kazon;Voyager;279;;4;0
 Narrow Escape;Interrupt;;The Borg;1768;;4;4
 Natima Lang;Personnel;Cardassian;Deep Space 9;1769;;2;0
 Nausicaans;Dilemma;Space;Premiere/Trouble with Tribbles Starter Decks;1770,6215,6578,6941,7148,7863;;4;0 # need errata
-Nava;Personnel;Ferengi;Rules of Acquisition;280,4438;;4;0
+Nava;Personnel;Ferengi;Rules of Acquisition;280,4438;;4;4
 Navigate Argolis Cluster;Mission;Space;Homefront IV;4277;;2;2
 Navigate Plasma Storms;Objective;;Deep Space 9;1771;;4;0
 Navigational Hazards;Dilemma;Space;The Dominion/Voyager;1772,1773;;4;0
@@ -1666,7 +1666,7 @@ Neutral Outpost;Facility;Neutral;Alternate Universe/Warp Pack;1782,7171;;4;0
 Nevala;Personnel;Romulan;Voyager;1783;;2;0
 New Contact;Mission;Planet;Premiere;1784,6220,6583,6946,7868,8232;;2;2
 New Essentialists;Dilemma;Planet;Blaze of Glory/Homefront;1785,3496;;5;4 # have 4 HF
-Nibor;Personnel;Ferengi;Rules of Acquisition;1786;;2;0
+Nibor;Personnel;Ferengi;Rules of Acquisition;1786;;2;1
 Nick Locarno;Personnel;Non-Aligned;Q Continuum;1787;;2;0
 Nicki the Nose;Personnel;Non-Aligned;Holodeck Adventures;1788;;2;0
 Night Bird;Interrupt;;Star Trek 60: The Diamond Anniversary Collection;8559;;4;0
@@ -2591,6 +2591,8 @@ Zefram Cochrane's Telescope;Artifact;;First Contact;2495;;2;2
 Zetal;Personnel;Klingon;Blaze of Glory;472;;4;0
 Zibalian Transport;Ship;Non-Aligned;Premiere;473,6035,6398,6761,7683,8047;;4;0
 Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
+Tower of Commerce;Facility;Ferengi;Rules of Acquisition/Homefront;2317,3512;;3;3
+Gozar;Personnel;Ferengi;The Next Generation;4007;;4;4
 
 # Done through card 2190
 #2191-2193
@@ -2626,7 +2628,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #2300
 #2302-2304
 #2309
-#2318-2319
+#2317-2319
 #2323
 #2325
 #2328-2329
@@ -2684,8 +2686,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #3481
 #3484
 #3486-3509
-#3511
-#3513-3523
+#3511-3523
 #3526-3527
 #3529-3531
 #3533-3546
@@ -2715,6 +2716,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #3958-3959
 #3961
 #3965
+#4007
 #4037
 #4039-4041
 #4046-4047
