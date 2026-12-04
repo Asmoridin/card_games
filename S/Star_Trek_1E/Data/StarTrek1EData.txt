@@ -544,7 +544,7 @@ Data, Keep Dealing;Interrupt;;Holodeck Adventures;919;;4;4
 Data;Personnel;Federation;Premiere;914,3559,6079,6442,6805,7727,8091;;2;0 # needs errata
 Dathon;Personnel;Non-Aligned;Alternate Universe/Reflections/Virtual Promos;923,3573,8341;;2;0
 Daval;Personnel;Klingon;The Trouble with Tribbles;110;;4;0
-Davar;Personnel;Hirogen;The Borg;111;;4;0
+Davar;Personnel;Hirogen;The Borg;111;;4;4
 David Marcus;Personnel;Federation;The Motion Pictures;924,7232;;2;0
 Deactivation;Interrupt;;First Contact;925;;4;1
 Dead End;Dilemma;Dual;First Contact/Homefront/Trouble with Tribbles Starter Decks;926,3490,7129;;5;4 # Have 4 HF
@@ -552,7 +552,7 @@ Dead in Bed;Interrupt;;Alternate Universe;927;;16;16
 Deanna Troi (First Contact);Personnel;Federation;First Contact/Virtual Promos;930,3844;;2;0
 Deanna Troi (The Borg);Personnel;Federation;The Borg;929;;2;2
 Deanna Troi;Personnel;Federation;Premiere;928,3560,6080,6443,6806,7728,8092;;2;0 # needs errata
-Decaren;Personnel;Hirogen;The Borg;931;;2;0
+Decaren;Personnel;Hirogen;The Borg;931;;4;4
 Decius;Ship;Romulan;Alternate Universe/Reflections;932,3626;;2;0
 Dedication to Duty;Dilemma;Space;Homefront II;3850;;4;4
 Deep Space 9;Facility;Bajoran;Deep Space 9/Virtual Promos;933,3479,4389;;2;0
@@ -619,7 +619,7 @@ Dominion War Efforts;Event;;Holodeck Adventures/Virtual Promos;463,5813;;4;0
 Don't Call Me Ahab;Dilemma;Dual;First Contact;964;;4;0
 Don't Let It End This Way;Dilemma;Space;Homefront VI;4666;;4;4
 Donald Varley;Personnel;Federation;Blaze of Glory/Virtual Promos;962,8344;;2;0
-Donik;Personnel;Hirogen;The Borg;963;;2;0
+Donik;Personnel;Hirogen;The Borg;963;;2;2
 Door-Net;Q Event;;Q Continuum;965;;4;0 # needs errata
 Doppelganger;Event;;Q Continuum;966,4808;;4;1
 Doran;Personnel;Cardassian;Holodeck Adventures;121;122;4;0
@@ -891,7 +891,7 @@ Galathon;Personnel;Romulan;Premiere;161,5990,6353,6716,7638;;4;1
 Galen;Personnel;Non-Aligned;Q Continuum/Reflections;986,3574;;2;0
 Gallatin;Personnel;Non-Aligned;The Motion Pictures/Virtual Promos;987,4885,7238;;2;0
 Galor;Ship;Cardassian;Deep Space 9;162,4449;;4;0
-Gann;Personnel;Hirogen;The Borg;988;;2;0
+Gann;Personnel;Hirogen;The Borg;988;;3;3
 Gantt;Personnel;Bajoran;Mirror, Mirror;163;;4;4
 Gaps in Normal Space;Event;;Premiere;989,6086,6449,6812,7511,7734;;4;0 # Needs errata
 Garak Has Some Issues;Dilemma;Dual;Deep Space 9;991;;4;0
@@ -965,7 +965,7 @@ Haakona;Ship;Romulan;Premiere;2,5966,6329,6692,7613;;2;1
 Habit of Disappearing;Event;;Through the Looking Glass;4907;;4;4
 Hagath;Personnel;Non-Aligned;Rules of Acquisition;3;;2;0
 Hail;Interrupt;;Alternate Universe;4;;4;4
-Hajur;Personnel;Hirogen;The Borg/Virtual Promos;5,4661;6;2;0
+Hajur;Personnel;Hirogen;The Borg/Virtual Promos;5,4661;6;4;4
 Hajur;Personnel;Non-Aligned;The Borg/Virtual Promos;6,4186;5;2;0
 Haliz;Personnel;Kazon;Voyager;7;;2;0
 Halkan Council;Time Location;;Mirror, Mirror;8,4876;;2;0
@@ -976,7 +976,7 @@ Hanok;Personnel;Dominion;Rules of Acquisition/Virtual Promos;11,4423,7327;;3;0 #
 Hanonian Land Eel;Dilemma;Planet;Voyager/Virtual Promos;12,3927;;4;0
 Harath;Personnel;Cardassian;Holodeck Adventures;178;179;4;0
 Harath;Personnel;Hirogen;Holodeck Adventures;179;178;4;0
-Harkan;Personnel;Hirogen;The Borg;180;;4;0
+Harkan;Personnel;Hirogen;The Borg;180;;4;4
 Harness Particle 010;Objective;;The Borg;13;;4;4
 Haron;Personnel;Kazon;Voyager;14;;2;0
 Harry Kim;Personnel;Federation;Voyager;15;;2;1
@@ -1043,7 +1043,7 @@ Hunt Alien;Mission;Planet;The Borg;1323;;2;2
 Hunt for DNA Program;Mission;Planet;Premiere/Virtual Promos;1324,6136,6499,6862,7784,8148,8357;;2;1
 Hunter Gangs;Dilemma;Planet;Alternate Universe/Trouble with Tribbles Starter Decks/Introductory 2-Player Game;1325,7138,7176;;4;4
 Hunting Group;Objective;;Holodeck Adventures;1326;;4;0
-Hunting Vessel;Ship;Hirogen;The Borg/Borderless Promos;188,5595;;4;0
+Hunting Vessel;Ship;Hirogen;The Borg/Borderless Promos;188,5595;;5;4 # have 4 BORG
 Husnock Outpost;Facility;Non-Aligned;Official Tournament Sealed Deck;1327,5908;;4;0
 Husnock Ship;Ship;Non-Aligned;Premiere/Borderless Promos;189,5597,5994,6357,6720,7642;;4;0
 Hyper-Aging;Dilemma;Planet;Premiere;1328,6137,6500,6863,7785,8149;;4;0 # needs errata
@@ -1097,7 +1097,7 @@ Iconian Gateway;Artifact;;Alternate Universe/Virtual Promos;1366,8363;;2;0 # Nee
 Iden;Personnel;Bajoran;Holodeck Adventures;1367;1368;2;0
 Iden;Personnel;Hirogen;Holodeck Adventures;1368;1367;2;0
 IDIC: Power of the High Command;Incident;;Live Long and Prosper;5190;;4;0
-Idrin;Personnel;Hirogen;The Borg;1369;;2;0
+Idrin;Personnel;Hirogen;The Borg;1369;;2;2
 If Shoe Fits, Wear it;Dilemma;Dual;Star Trek 60: The Diamond Anniversary Collection;8534;;4;0
 Ikat'ika;Personnel;Dominion;Rules of Acquisition;1370;;2;0
 Il Vulcan e Mobile;Event;;Star Trek 60: The Diamond Anniversary Collection;8548;;4;0
@@ -1222,7 +1222,7 @@ Jenna D'Sora;Personnel;Federation;Premiere;1465,6164,6527,6890,7812,8176;;2;0 # 
 Jenok;Personnel;Romulan;The Trouble with Tribbles;209;;4;0
 Jera;Personnel;Romulan;Premiere;210,5999,6362,6725,7647;;4;2
 Jeremy Lucas;Personnel;Unified Earth;Enterprise Collection;1466,5461;;2;0
-Jetarn;Personnel;Hirogen;The Borg;211;;4;0
+Jetarn;Personnel;Hirogen;The Borg;211;;4;4
 Jo'Bril;Personnel;Non-Aligned;Premiere;1468,4072,6165,6528,6891,7813,8177;;2;0
 Joachim;Personnel;Non-Aligned;The Motion Pictures;1467,7267;;2;0
 Jodmos;Personnel;Klingon;Second Anthology/Virtual Promos;1469,5499;;2;0
@@ -1232,7 +1232,7 @@ John Watson;Personnel;Non-Aligned;Holodeck Adventures;1472;;2;0
 Jonathan Archer (Dramatis Personae);Personnel;Unified Earth;Dramatis Personae;8395;8390;2;0
 Jonathan Archer (Dramatis Personae);Personnel;Xindi;Dramatis Personae;8390;8395;2;0
 Jonathan Archer;Personnel;Unified Earth;Enterprise Collection;1473,5462;;2;0
-Jorik;Personnel;Hirogen;The Borg;1475;;2;0
+Jorik;Personnel;Hirogen;The Borg;1475;;2;2
 Joseph Carey;Personnel;Federation;Voyager;212;;4;4
 Joseph Travis;Personnel;Federation;First Contact;213;;4;0
 Jovis;Personnel;Non-Aligned;Rules of Acquisition/Virtual Promos;1476,5345;;2;0
@@ -1269,8 +1269,8 @@ Karen Loews;Personnel;Federation;Deep Space 9;219;;4;1
 Kargan;Personnel;Klingon;Premiere;1490,4068,6168,6531,6894,7816,8180;;2;0
 Karina;Personnel;Romulan;Deep Space 9;1491;;2;0
 Karnog;Personnel;Klingon;The Motion Pictures;221,7189;;4;0
-Karon;Personnel;Hirogen;The Borg;1492;;2;0
-Karr;Personnel;Hirogen;The Borg;1493;;2;0
+Karon;Personnel;Hirogen;The Borg;1492;;3;3
+Karr;Personnel;Hirogen;The Borg;1493;;3;3
 Kasidy Yates;Personnel;Bajoran;Identity Crisis;3051;1495;2;2
 Kasidy Yates;Personnel;Non-Aligned;Rules of Acquisition;1495;3051;2;0
 Katherine Pulaski;Personnel;Federation;Q Continuum;1496;;2;2
@@ -1283,7 +1283,7 @@ Kazon Conference;Mission;Planet;Voyager;1502;;2;1
 Kazon Disruptor Rifle;Equipment;;Voyager;1504;;4;1
 Kazon Disruptor;Equipment;;Voyager;1503;;4;4
 Kazon Fighter;Ship;Kazon;The Borg;222;;4;0
-Kazon Outpost;Facility;Kazon;Voyager/Homefront VI;223,4703;;4;0
+Kazon Outpost;Facility;Kazon;Voyager/Homefront VI;223,4703;;4;4
 Kazon Raider;Ship;Kazon;Voyager;224;;4;0
 Kazon Shuttle;Ship;Kazon;Voyager;225;;4;0
 Kazon Warship;Ship;Kazon;Voyager;226;;4;0
@@ -1344,7 +1344,7 @@ Koloth;Personnel;Klingon;Blaze of Glory/Virtual Promos;1548,4091,7072;;2;0
 Komal;Personnel;Klingon;The Motion Pictures;235,7190;;4;0
 Komar Possession;Dilemma;Dual;Voyager;1549;;4;1
 Konmel;Personnel;Klingon;Premiere;1550,6181,6544,6907,7829,8193;;2;0
-Konuric;Personnel;Hirogen;The Borg;236;;4;0
+Konuric;Personnel;Hirogen;The Borg;236;;4;4
 Kor'choth;Personnel;Klingon;The Motion Pictures;237,7191;;4;0
 Kor;Personnel;Klingon;Blaze of Glory/Virtual Promos;1551,4256,7073;;2;0
 Koral;Personnel;Klingon;Premiere;1552,6182,6545,6908,7830,8194;;2;0
@@ -1661,7 +1661,7 @@ Neelix;Personnel;Non-Aligned;Voyager/Virtual Promos;1777,5168;1778;2;0
 Nekrit Supply Depot;Facility;Non-Aligned;Voyager;283;;4;0
 Nella Daren;Personnel;Federation;Premiere;1776,6217,6580,6943,7865,8229;;2;0 # needs errata
 Neral;Personnel;Romulan;Premiere;1779,6218,6581,6944,7866,8230;;2;1
-Netek;Personnel;Hirogen;The Borg;1780;;2;0
+Netek;Personnel;Hirogen;The Borg;1780;;2;1
 Neural Servo Device;Event;;Premiere;1781,6219,6582,6945,7867,8231;;4;0 # needs errata
 Neutral Outpost;Facility;Neutral;Alternate Universe/Warp Pack;1782,7171;;4;0
 Nevala;Personnel;Romulan;Voyager;1783;;2;0
@@ -1917,7 +1917,7 @@ Raid Technology;Mission;Space;To the Journey;8506;;2;0
 Raimus;Personnel;Non-Aligned;All Good Things;1951,8422,8463;;2;0
 Raise the Stakes;Event;;Premiere;1952,6243,6606,6969,7891,8255;;4;0 # needs errata
 Ranjen Koral;Personnel;Bajoran;Homefront II;3875;;4;4
-Ranjen;Personnel;Hirogen;The Borg;312;;4;0
+Ranjen;Personnel;Hirogen;The Borg;312;;4;4
 Rano Dake;Personnel;Bajoran;Deep Space 9;313;;4;0
 Rascals;Dilemma;Space;Alternate Universe;1953;;4;4
 Rase Norvan;Personnel;Bajoran;Deep Space 9;314;;4;1
@@ -2257,12 +2257,17 @@ Subspace Shock Wave;Dilemma;Space;The Motion Pictures/Homefront;2190,3502,7296;;
 Subspace Transporter;Event;;The Trouble with Tribbles;2191;;4;4
 Subspace Warp Rift;Event;;Premiere;2192,6279,6642,7005,7927,8291;;4;0 # needs errata
 Suicidal Attack;Interrupt;;The Trouble with Tribbles;2193;;4;4
+Sulan;Personnel;Vidiian;Voyager/Virtual Promos;2194,7321;;2;0
+Sullin;Personnel;Non-Aligned;The Borg;2195;;2;0
 Sumek;Personnel;Federation;Holodeck Adventures;367;368;4;0
 Sumek;Personnel;Hirogen;Holodeck Adventures;368;367;4;0
 Suna;Personnel;Non-Aligned;Official Tournament Sealed Deck/Virtual Promos;369,5817,5901;;4;0
 Sunad;Personnel;Non-Aligned;All Good Things;370,4073,2611;;2;0
 Supernova;Event;;Premiere/Reflections;2196,3597,6280,6643,7006,7928,8292;;4;0 # needs errata
+Surat;Personnel;Kazon;The Borg;2197;;2;0
 Surgery Under Fire;Mission;Planet;Homefront IV;4286;;2;2
+Surmak Ren;Personnel;Bajoran;Deep Space 9;2198;;2;0
+Surprise Assault;Dilemma;Planet;The Dominion;2199;;4;0
 Surprise Reinforcements;Incident;;Dramatis Personae;8375;;4;0
 Survey Instability;Mission;Planet;Introductory 2-Player Game;2200;;2;1
 Survey Mission;Mission;Space;Premiere;2201,6281,6644,7007,7929,8293;;2;0 # needs errata
@@ -2284,7 +2289,7 @@ Taibak;Personnel;Romulan;Premiere;662,6058,6421,6784,7706;;2;1
 Taitt;Personnel;Federation;Premiere/Trouble with Tribbles Starter Decks;375,6017,6380,6743,7120,7524,7665;;4;4
 Tak Tak Negotiation;Mission;Planet;Voyager;663;;2;2
 Taking Charge;Incident;;Crossover;4743;;4;4
-Takirac;Personnel;Hirogen;The Borg;376;;4;0
+Takirac;Personnel;Hirogen;The Borg;376;;4;4
 Takket;Personnel;Romulan;Premiere;377,6018,6381,6744,7666;;4;2
 Talak'talan;Personnel;Dominion;The Dominion;664;;2;0
 Tallera;Personnel;Non-Aligned;The Next Generation: Supplemental;4075;665;2;0
@@ -2384,7 +2389,7 @@ The Regent's Flagship;Incident;;Crossover;4744;;4;4
 The Sheliak;Dilemma;Planet;Q Continuum;2281;;4;4
 The Siege of AR-558;Mission;Planet;Homefront IV;4281;;2;2
 The Swarm;Dilemma;Space;Voyager;2282;;4;1
-The Traveler: Transcendence;Event;;Premiere/Virtual Promos;2286,5173,5652,6291,6654,7017,7939;;4;0 # Needs errata
+The Traveler: Transcendence;Event;;Premiere/Virtual Promos;2286,5173,5652,6291,6654,7017,7939,8303;;4;0 # Needs errata
 The Trois;Personnel;Federation;Identity Crisis/Virtual Promos;3062,7431;2287;2;0 # needs errata
 The Trois;Personnel;Ferengi;Enhanced Premiere/Virtual Promos;2287,7430;3062;2;0 # needs errata
 The Vidiian Sodality;Incident;;Voyager;2289;;4;0 # needs errata
@@ -2462,6 +2467,7 @@ Trilithium Weapon Control PADD;Equipment;;Homefront III;4102;;4;4
 Trust Me;Q Event;;Q Continuum;2357;;4;4
 Tsiolkovsky Infection;Dilemma;Space;Premiere;2360,6307,6670,7033,7955;;4;0 # needs errata
 Tulaberry Wine Negotiations;Mission;Planet;Rules of Acquisition;2362;;2;2
+Turanj;Personnel;Hirogen;The Borg/Virtual Promos;2364,7322;;3;2 # have 2 BORG
 Tuvok Founder;Personnel;Dominion;Star Trek 60: The Diamond Anniversary Collection;8569;;2;0
 Tuvok;Personnel;Federation;Voyager/Virtual Promos;2366,4499;;2;1
 Twisted;Dilemma;Dual;Voyager;2367;;4;2
@@ -2515,7 +2521,7 @@ Vedek Dax;Personnel;Bajoran;Second Anthology/Virtual Promos;2421,5735;;2;1 # hav
 Vedek Sorad;Personnel;Bajoran;Deep Space 9;38,4412;;4;0
 Vekma;Personnel;Klingon;Premiere/Trouble with Tribbles Starter Decks;39,4070,5975,6338,6701,7101,7623;;4;0
 Vekor;Personnel;Non-Aligned;Premiere/Trouble with Tribbles Starter Decks;407,4074,5272,6026,6389,6752,7674,8038;;4;1
-Venatic Hunter;Ship;Hirogen;The Borg;408;;4;0
+Venatic Hunter;Ship;Hirogen;The Borg;408;;4;4
 Verify Evidence;Mission;Space;Deep Space 9/Homefront IV;2425,4288;;3;2 # have 2 HF4
 Vetar;Ship;Cardassian;Life From Lifelessness;3475;;2;2
 Vidiian Boarding Claw;Incident;;Voyager;2430;;4;0 # needs errata
@@ -2540,7 +2546,7 @@ Vulcan Nerve Pinch;Interrupt;;Alternate Universe;2442;;4;4
 Vulcan PADD;Equipment;;Pre-Warp Pack;5148;;4;4
 Vulcan Stone of Gol;Artifact;;Premiere;2443,6319,6682,7045,7967,8331;;2;1
 Vulcan Tricorder;Equipment;;Straight and Steady;3636;;4;4
-Vurond;Personnel;Hirogen;The Borg;418;;4;0
+Vurond;Personnel;Hirogen;The Borg;418;;4;4
 Wajahut;Personnel;Non-Aligned;The Motion Pictures;419,7206;;4;0
 Wall of Ships;Event;;First Contact/Reflections/Virtual Promos;2444,3599,3691;;4;1 # have one REFL
 War Council;Incident;;Voyager;2445;;15;15
@@ -2597,10 +2603,8 @@ Zetal;Personnel;Klingon;Blaze of Glory;472;;4;0
 Zibalian Transport;Ship;Non-Aligned;Premiere;473,6035,6398,6761,7683,8047;;4;0
 Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 
-# Done through card 2190
-#2191-2193
-#2196
-#2200-2201
+# Done through card 2200
+#2201
 #2205-2206
 #2209
 #2212-2213
@@ -2641,6 +2645,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #2357-2358
 #2360
 #2362
+#2364
 #2366-2371
 #2377
 #2379
@@ -2885,7 +2890,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #7307
 #7313
 #7315
-#7317-7320
+#7317-7322
 #7327-7330
 #7371
 #7428-7433
@@ -2947,8 +2952,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #8288-8294
 #8296
 #8298-8299
-#8301-8302
-#8304-8305
+#8301-8305
 #8311-8318
 #8321-8326
 #8328-8339
