@@ -690,7 +690,7 @@ Aeolus, Keeper of the Tempest;REJ-046-U;Fabled Champion;Curiosity;Greek;God;6;4;
 Anticlea, Beloved Kin;REJ-047-U;Fabled Champion;Devotion;Greek;Human Royalty;5;6;3;0;Epic Journey;2;0
 Antinous, Belligerent Lurk;REJ-048-U;Fabled Champion;Fear;Greek;Human Rogue;2;6;2;0;Epic Journey;2;0
 Anuket, The Embracer;REJ-049-R;Fabled Champion;Prophecy;Egyptian;God;3;5;1;0;Epic Journey;2;0
-Áo Guǎng, Patron of the Palace;REJ-050-U;Fabled Champion;Curiosity;Chinese;Dragon God;2;6;2;0;Epic Journey;2;0
+Áo Guǎng, Patron of the Palace;REJ-050-U/EJD-006-SD;Fabled Champion;Curiosity;Chinese;Dragon God;2;6;2;0;Epic Journey;2;0
 Apoxpalon, Esteemed Merchant;REJ-051-R;Fabled Champion;Ambition;Maya;Human Royalty;4;4;2;0;Epic Journey;2;0
 Argos, Loyal Companion;REJ-052-U;Fabled Champion;Devotion;Greek;Beast Warrior;4;4;1;0;Epic Journey;2;0
 Azure Bull, Horned Cheat;REJ-053-U;Fabled Champion;Intuition;Chinese;Beast Yaoguai;5;4;2;0;Epic Journey;2;0
@@ -779,8 +779,18 @@ Water-Curtain Cave;REJ-135-C;Location;Curiosity;Chinese;;;;;;Epic Journey;2;0
 Aeaea, Mystic Abode;REJ-136-U;Fabled Location;Fear;Greek;;;;;;Epic Journey;2;0
 Fushimi Inari-taisha;REJ-137-U/REJ-242-U;Fabled Location;Intuition;Japanese;;;;;;Epic Journey;2;0
 Ithaca, Fateful Island;REJ-138-U/REJ-238-U;Fabled Location;Aspectless;Greek;;;;;;Epic Journey;2;0
+Mountain of Flowers and Fruit;REJ-139-U;Fabled Location;Prophecy;Chinese;;;;;;Epic Journey;2;0
+Ogygia, Strangling Haven;REJ-140-U;Fabled Location;Curiosity;Greek;;;;;;Epic Journey;2;0
+The Nile River;REJ-141-UR;Fabled Location;Intuition;Egyptian;;;;;;Epic Journey;2;0
+Tōkaidō, Road to Prosperity;REJ-142-UR;Fabled Location;Aspectless;Japanese;;;;;;Epic Journey;2;0
+A Perfect Replica;REJ-143-R/EJD-010-SD;Spell;Intuition;Chinese;;;;;;Epic Journey;2;0
+A Worthy Rival;REJ-144-U;Spell;Devotion;Chinese;;;;;;Epic Journey;2;0
+Body Beyond the Body;REJ-145-R/EJD-011-SD;Spell;Curiosity;Chinese;;;;;;Epic Journey;2;0
+Cacao Exchange;REJ-146-UR;Spell;Ambition;Maya;;;;;;Epic Journey;2;0
+Cardinal Ritual;REJ-147-U/REJ-246-U;Spell;Aspectless;Maya;;;;;;Epic Journey;2;0
+Clairvoyance;REJ-148-C;Spell;Prophecy;Chinese;;;;;;Epic Journey;2;0
 
-# done through 1010
+# done through 1020
 # 1138-1140 done
 # 1142 done
 # 1144-1145 done
@@ -788,5 +798,6 @@ Ithaca, Fateful Island;REJ-138-U/REJ-238-U;Fabled Location;Aspectless;Greek;;;;;
 # 1150 done
 # 1152 done
 # 1154-1155 done
-# 1159-1160 done
+# 1158-1160 done
 # 1163-1176 done
+# 1199-1201 done

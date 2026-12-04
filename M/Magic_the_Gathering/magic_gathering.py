@@ -897,7 +897,7 @@ if __name__ == "__main__":
     USED_TYPES = ['Wall', 'Necron', 'Human', 'Cleric', 'Goblin', 'Squirrel', 'Soldier', 'Sliver',
         'Wizard', 'Spider', 'Barbarian', 'Beast', 'Zombie', 'Elf', 'Warrior', 'Spirit', 'Dragon',
         'Elemental','Bird', 'Merfolk', 'Shaman', 'Rogue', 'Knight', 'Druid', 'Phyrexian',
-        'Horror',]
+        'Horror', 'Vampire']
     for del_type in USED_TYPES:
         del creature_types[del_type]
     creature_types = sorted(creature_types.items(), key=lambda x:(-1 * x[1], x[0]))
