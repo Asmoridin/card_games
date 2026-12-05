@@ -39,7 +39,7 @@ color_mapping = {
     'Psychic Energy': 'Psychic',
     'Telepathic Psychic Energy': 'Psychic',
     'Water Energy': 'Water',
-    'Bubbly W Energy': 'Water',
+    'Bubbly Water Energy': 'Water',
     'Magnetic M Energy': 'Metal',
     'Nitro R Energy': 'Fire',
 }
