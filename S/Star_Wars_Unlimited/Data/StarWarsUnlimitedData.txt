@@ -1184,17 +1184,17 @@ Jedi Starfighter;LOF-144-C;Space Unit;Jedi/Republic/Vehicle/Fighter;R/W;3
 Jedi Temple Guards;LOF-113-C;Ground Unit;Force/Jedi;G;3
 Jedi Temple;LOF-023-C;Base;Coruscant;G;1
 Jedi Trials;LOF-052-R;Upgrade;Jedi/Learned;U/W;1
-# Done through here
-Jedi Vector;LOF-244-U;Space Unit;W;2 # 1 foil
+Jedi Vector;LOF-244-U;Space Unit;Jedi/Vehicle/Fighter;W;2 # 1 foil
 Jendirian Valley, Refugee Freighter;TS26-18-R;Space Unit;Republic/Vehicle/Transport;U/G;1
-Jesse, Hard-Fighting Patriot;TWI-145-U;Ground Unit;R/W;1
-Jetpack;SHD-225-U;Upgrade;Y;3
-Jocasta Nu, The Gift of Knowledge;LOF-248-U;Ground Unit;W;3
+Jesse, Hard-Fighting Patriot;TWI-145-U;Ground Unit;Republic/Clone/Trooper;R/W;1
+Jetpack;SHD-225-U;Upgrade;Item/Armor;Y;3
+Jocasta Nu, The Gift of Knowledge;LOF-248-U;Ground Unit;Force/Jedi/Republic;W;3
 Jod Na Nawood, Keeping Secrets;ASH-219-R;Ground Unit;Force/Underworld;Y;0
-Jump to Lightspeed;JTL-232-R;Event;Y;1
+Jump to Lightspeed;JTL-232-R;Event;Gambit;Y;1
 Jundland Wastes;HMW-028-C;Base;Tatooine;R;0
-Junior Senator;SEC-200-C;Ground Unit;Y/W;3 # 1 hyperfoil
+Junior Senator;SEC-200-C;Ground Unit;Republic/Official;Y/W;3 # 1 hyperfoil
 Justifier, Relentless;ASH-146-U;Space Unit;Underworld/Vehicle/Transport;R/B;0
+# Done through here
 Jyn Erso, Resisting Oppression;SOR-018-C;Leader;Y/W;1 # 1 hyperspace
 Jyn Erso, Stardust;TWI-143-R;Ground Unit;R/W;0
 Jyn Erso, Take the Next Chance;LAW-067-R;Ground Unit;Rebel;G/Y/W;0
@@ -2445,12 +2445,12 @@ Zuckuss, Dangerous;LAW-064-R;Ground Unit;Underworld/Bounty Hunter;G/Y/B;1
 Zuckuss, The Findsman;LOF-204-L;Ground Unit;Y;0
 Zygerrian Starhopper;JTL-183-C;Space Unit;Y/B;3 # 1 foil
 Darth Vader, No One to Stop Us;IC27-001-S;Leader;Force/Imperial/Sith;U/B;0
-# IC27-002 missing
-# IC27-003 missing
-# IC27-004 missing
-# IC27-005 missing
-# IC27-006 missing
-# IC27-007 missing
+Rey, In Balance;IC27-002-C;Leader;Force/Resistance;U/W;0
+Kylo Ren, Supreme Leader;IC27-003-C;Leader;Force/First Order/Official;G/B;0
+Mace Windu, Here With Backup;IC27-004-C;Leader;Force/Jedi/Republic;G/W;0
+Darth Maul, Mechanism of Menace;IC27-005-C;Leader;Force/Sith;R/B;0
+Luke Skywalker, I Have to Face Him;IC27-006-C;Leader;Force/Jedi/Rebel;R/W;0
+Asajj Ventress, Bald and Beautiful;IC27-007-C;Leader;Force/Separatist/Sith;Y/B;0
 Princess Leia, On a Diplomatic Mission;IC27-008-S;Leader;Rebel/Official;W/Y;0
 # IC27-009 missing
 # IC27-012 missing
@@ -2512,8 +2512,7 @@ Avar Kriss, For Light and Life;IC27-071-R;Ground Unit;Force/Jedi/Republic;G/W;0
 # IC27-072 missing
 # IC27-074 missing
 Red Leader, Wait For My Signal;IC27-075-U;Space Unit;Rebel/Vehicle/Fighter;G/W;0
-# IC27-076 missing
-
+Clone Commander Cody, Loyal to the Republic;IC27-076-R;Ground Unit;G/W;0
 Mon Mothma, Truth is an Abyss;IC27-077-L;Ground Unit;Rebel/Official;G/W;0
 Anakin Skywalker, Destined For Darkness;IC27-078-L;Ground Unit;Force/Jedi/Republic;G/W;0
 Qui-Gon Jinn, Unwavering Belief;IC27-079-U;Ground Unit;Force/Jedi/Republic;G/W;0
