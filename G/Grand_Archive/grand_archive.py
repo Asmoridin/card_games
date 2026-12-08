@@ -52,8 +52,10 @@ for line in lines:
     if card_name in card_names:
         print("Duplicate card name: " + card_name)
     card_names.add(card_name)
-    if card_subtype not in valid_subtypes:
-        print(f"Invalid card subtype {card_subtype} for {card_name}")
+    card_types = card_subtype.split('/')
+    for card_type in card_types:
+        if card_type not in valid_subtypes:
+            print(f"Invalid card subtype {card_type} for {card_name}")
     card_class = card_class.split('/')
     for in_class in card_class:
         if in_class not in valid_classes:
@@ -63,9 +65,10 @@ for line in lines:
     card_own = int(card_own)
 
     CARD_MAX = 4
-    if card_subtype in ['Champion', 'Regalia Weapon', 'Regalia Item', 'Regalia Ally']:
-        CARD_MAX = 1
-    if 'Champion' in card_subtype and not card_name.startswith('Spirit of') and not \
+    for card_type in card_types:
+        if card_type in ['Champion', 'Regalia Weapon', 'Regalia Item', 'Regalia Ally']:
+            CARD_MAX = 1
+    if 'Champion' in card_types and not card_name.startswith('Spirit of') and not \
         card_name.startswith('Fragmented Spirit of') and card_name != "Prismatic Spirit" \
         and card_name != "Flawless Spirit of Mordred":
         champions.add(card_name.split(',')[0])
@@ -75,7 +78,7 @@ for line in lines:
         CARD_MAX = card_own
     TOTAL_OWN += card_own
     TOTAL_MAX += CARD_MAX
-    item_list.append((card_name, card_sets, card_subtype, card_class, card_element, \
+    item_list.append((card_name, card_sets, card_types, card_class, card_element, \
         card_own, CARD_MAX))
 
 # Filter by card_class
