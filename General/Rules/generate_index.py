@@ -17,5 +17,8 @@ for game, links in sorted(games.items()):
     sub = "".join(f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in links)
     items.append(f"<li><strong>{html.escape(game)}</strong><ul>{sub}</ul></li>")
 page = f"""<!doctype html><html><head><meta charset="utf-8"><title>Card Game Rulebooks</title></head>
-<body><h1>Card Game Rulebooks</h1><p>Prepare for a lot of dead rulebooks!</p><ul>{"".join(items)}</ul></body></html>"""
+<body>
+<h1>Card Game Rulebooks</h1>
+<p>Here is where I will be putting links to card game rulebooks, as I work on them</p>
+<ul>{"".join(items)}</ul></body></html>"""
 open("_site/index.html", "w", encoding="utf-8").write(page)
