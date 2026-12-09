@@ -36,6 +36,8 @@ jobs:
             mkdir -p "_site/$clean_dir"
             cp -r "$dir"/. "_site/$clean_dir/"
           done
+      - name: Generate landing page
+        run: python3 _site/generate_index.py
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
