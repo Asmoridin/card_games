@@ -46,7 +46,7 @@ Admiral Trench, Chk-chk-chk-chk;JTL-014-R;Leader;Separatist/Official;Y/B;0
 Admiral Trench, Holding the Line;TWI-086-U;Ground Unit;Separatist/Official;G/B;3
 Admiral Yularen, Advising Caution;TWI-092-R;Ground Unit;Republic/Official;G/W;3 # 1 hyperspace
 Admiral Yularen, Fleet Coordinator;JTL-047-R;Ground Unit;Republic/Official;U/W;0
-Advanced Recon Commando;TWI-093-C;Ground Unit;Republic/Clone/Trooper;G/W;3
+Advanced Recon Commando;TWI-093-C/IC27-074;Ground Unit;Republic/Clone/Trooper;G/W;3
 Adventurer Sniper Rifle;LAW-126-R;Upgrade;Item/Weapon;U;0
 Aerie, Cloud-Rider Dropship;LAW-184-R;Space Unit;Underworld/Vehicle/Transport;R/W;0
 Agent Kallus, Reconsider Your Allegiance;LAW-003-R;Leader;Imperial/Trooper;U/B;0
@@ -100,7 +100,7 @@ Ancient Henge;ASH-023-C;Base;Seatos;R;1
 Ando Commission;SEC-262-C;Ground Unit;Separatist/Official;N;3
 Annihilator, Tagge's Flagship;JTL-041-L;Space Unit;Imperial/Vehicle/Capital Ship;U/B;0
 Ant Droid;ASH-116-C;Ground Unit;Droid;G;0
-Apology Accepted;JTL-091-U;Event;Tactic;G/B;1
+Apology Accepted;JTL-091-U/IC27-069-U;Event;Tactic;G/B;1
 Arcana Star Map, Path to Peridea;ASH-084-L;Upgrade;Item;U;0
 Ardent Sympathizer;SOR-161-C;Ground Unit;Trooper;R;3
 Arena Acklay, Screaming Predator;HMW-156-U;Ground Unit;Creature;R/B;0
@@ -323,7 +323,7 @@ Capital City;SOR-020-C;Base;Lothal;U;1 # 1 hyperspace
 Captain Enoch, Captain of the Guard;LOF-083-R;Ground Unit;Imperial/Trooper;G/B;0
 Captain Pellaeon, Plotting from the Shadows;ASH-093-U;Ground Unit;Imperial/Official;G/B;0
 Captain Phasma, Chrome Dome;JTL-010-R;Leader;First Order/Trooper;R/B;1
-Captain Phasma, On My Command;JTL-088-U;Ground Unit;First Order/Trooper;G/B;3 # 1 foil
+Captain Phasma, On My Command;JTL-088-U/IC27-064-U;Ground Unit;First Order/Trooper;G/B;3 # 1 foil
 Captain Rex, Fighting For His Brothers;TWI-007-R;Leader;Republic/Clone/Trooper;G/W;1
 Captain Rex, Into the Firefight;SEC-048-R;Ground Unit;Republic/Clone/Trooper;U/W;1
 Captain Rex, Lead by Example;TWI-097-S;Ground Unit;Republic/Clone/Trooper;G/W;3
@@ -1194,17 +1194,17 @@ Jump to Lightspeed;JTL-232-R;Event;Gambit;Y;1
 Jundland Wastes;HMW-028-C;Base;Tatooine;R;0
 Junior Senator;SEC-200-C;Ground Unit;Republic/Official;Y/W;3 # 1 hyperfoil
 Justifier, Relentless;ASH-146-U;Space Unit;Underworld/Vehicle/Transport;R/B;0
-# Done through here
-Jyn Erso, Resisting Oppression;SOR-018-C;Leader;Y/W;1 # 1 hyperspace
-Jyn Erso, Stardust;TWI-143-R;Ground Unit;R/W;0
+Jyn Erso, Resisting Oppression;SOR-018-C;Leader;Rebel;Y/W;1 # 1 hyperspace
+Jyn Erso, Stardust;TWI-143-R;Ground Unit;Rebel;R/W;0
 Jyn Erso, Take the Next Chance;LAW-067-R;Ground Unit;Rebel;G/Y/W;0
 Jyn Erso, Time to Fight;LAW-005-R;Leader;Rebel;U/W;0
-K-2SO, Cassian's Counterpart;SOR-145-R;Ground Unit;R/W;2
+K-2SO, Cassian's Counterpart;SOR-145-R;Ground Unit;Rebel/Droid;R/W;2
 K-2SO, Locking the Vault;LAW-079-R;Ground Unit;Rebel/Droid;R/Y/W;0
-Kaadu;LOF-114-C;Ground Unit;G;2
+Kaadu;LOF-114-C;Ground Unit;Creature;G;2
 Kachirho Militia;ASH-160-U;Ground Unit;Wookiee/Trooper;R/W;0
 Kachirho;HMW-021-C;Base;Kashyyyk;U;0
 Kage Elite;LAW-234-C;Ground Unit;Fringe;Y;0
+# Done through here
 Kalani, Analytical General;TWI-085-R;Ground Unit;G/B;1
 Kanan Jarrus, Help Us Survive;LOF-004-R;Leader;U/W;1
 Kanan Jarrus, Revealed Jedi;SOR-047-U;Ground Unit;U/W;3 # 1 foil
@@ -1330,7 +1330,7 @@ Lom Pyke, Making a Withdrawal;TS26-51-U;Ground Unit;Underworld;G/B;2
 Long Live the Empire;ASH-103-U;Event;Imperial;G/B;0
 Longbeam Cruiser;LOF-253-C;Space Unit;W;3 # 1 foil
 Look the Other Way;SHD-227-C;Event;Y;3
-Lor San Tekka, Secret Keeper;LOF-095-U;Ground Unit;G/W;3
+Lor San Tekka, Secret Keeper;LOF-095-U/IC27-072;Ground Unit;Resistance;G/W;3
 Lost and Forgotten;LAW-133-C;Event;Innate;U;1
 Lost Jedi;SEC-058-C;Ground Unit;U;3 # 1 foil, 1 hyperspace
 Loth-Cat;LOF-207-C;Ground Unit;Y;3
@@ -2499,18 +2499,15 @@ Captain Rex, Staunch Advocate;IC27-041-R;Ground Unit;Republic/Clone/Trooper;U/W;
 # IC27-059 missing
 # IC27-060 missing
 # IC27-061 missing
-# IC27-062 missing
-# IC27-063 missing
-# IC27-064 missing
-# IC27-065 missing
-# IC27-066 missing
+
+Admiral Motti, Conan in Command;IC27-062-R;Ground Unit;Imperial/Official;G/B;0
+Kylo's TIE Silencer, Follow My Lead;IC27-063-R;Space Unit;First Order/Vehicle/Fighter;G/B;0
+Darth Maul, Mindful Apprentice;IC27-065-R;Ground Unit;Force/Sith;G/B;0
+Mother Talzin, The Time Has Come;IC27-066-R;Ground Unit;Force/Night;G/B;0
 Darth Vader, Useless to Resist;IC27-067-L;Ground Unit;Force/Imperial/Sith;G/B;0
-# IC27-068 missing
-# IC27-069 missing
-# IC27-070 missing
+Devastator, Lord Vader's Flagship;IC27-068-L;Space Unit;Imperial/Vehicle/Capital Ship;G/B;0
+C-3PO, Impulse Buy;IC27-070-R;Ground Unit;Rebel/Droid;G/W;0
 Avar Kriss, For Light and Life;IC27-071-R;Ground Unit;Force/Jedi/Republic;G/W;0
-# IC27-072 missing
-# IC27-074 missing
 Red Leader, Wait For My Signal;IC27-075-U;Space Unit;Rebel/Vehicle/Fighter;G/W;0
 Clone Commander Cody, Loyal to the Republic;IC27-076-R;Ground Unit;G/W;0
 Mon Mothma, Truth is an Abyss;IC27-077-L;Ground Unit;Rebel/Official;G/W;0
@@ -2571,3 +2568,17 @@ Razor Crest, Stay Off the Ice;IC27-172-U;Space Unit;Mandalorian/Vehicle/Transpor
 Morgan Elsbeth, Tales Based On Truths;IC27-179-R;Ground Unit;Force/Imperial/Night;B;0
 Jar Jar Binks, Bumbling Representative;IC27-187-R;Ground Unit;Republic/Gungan/Official;W;0
 ** END **
+# SKY-001 missing
+# SKY-002 missing
+Kylo Ren, Force Majeure;SKY-003-S;Leader;Force/First Order/Official;U/B;0
+# SKY-004 missing
+# SKY-005 missing
+# SKY-006 missing
+# SKY-007 missing
+# SKY-008 missing
+# SKY-009 missing
+# SKY-010 missing
+# SKY-011 missing
+# SKY-012 missing
+# SKY-013 missing
+Rey, All The Jedi;SKY-004-S;Leader;Force/Jedi/Resistance;R/W;0
