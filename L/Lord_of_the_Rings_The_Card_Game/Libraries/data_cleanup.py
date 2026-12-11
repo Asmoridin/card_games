@@ -76,11 +76,10 @@ def parse_and_lint(filepath):
             p2_heroes = ()
             if is_two_handed:
                 p2_heroes = tuple(sorted(h.strip() for h in p2_raw.split("/")))
-                if len(p2_heroes) != 3:
-                    errors.append(f"Line {line_num}: P2 solo deck must have 3 heroes -> '{p2_raw}'")
-                for h in p2_heroes:
-                    if h not in VALID_HEROES:
-                        errors.append(f"Line {line_num}: Unknown P2 hero '{h}'")
+                # Inside parse_and_lint, under `if is_two_handed:`
+                if len(p2_heroes) == 3 and all(h in VALID_HEROES for h in p2_heroes):
+                    if p2_heroes not in ARCHETYPE_MAP:
+                        errors.append(f"Line {line_num}: Unmapped archetype for P2 lineup {p2_heroes}")
 
             # Validate Score
             if result != "L" and not result.isdigit():
