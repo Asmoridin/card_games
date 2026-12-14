@@ -211,7 +211,7 @@ Bendu, The One In The Middle;SOR-056-R;Ground Unit;Force/Creature;U/U;2 # 1 foil
 Benthic "Two Tubes", Partisan Lieutenant;SOR-156-U;Ground Unit;Rebel/Trooper;R;2
 Benthic “Two Tubes”, The War Has Just Begun;LAW-057-R;Ground Unit;Underworld/Trooper;G/R;0
 Bestial Bond;HMW-038-U;Upgrade;Innate;U/G;0
-Betrayed Trust;LAW-130-U;Event;Trick;U;0
+Betrayed Trust;LAW-130-U/IC27-055-U;Event;Trick;U;0
 Bib Fortuna, Die Wanna Wanga?;LAW-134-R;Ground Unit;Underworld/Twi'lek;G/B;0
 Bib Fortuna, Jabba's Majordomo;SOR-177-U/IC27-139-U;Ground Unit;Underworld/Twi'lek;B/Y;3
 Biggs Darklighter, They'll Never Stop Us;JTL-150-U;Ground Unit;Rebel/Pilot;R/W;1
@@ -623,7 +623,7 @@ Disabling Fang Fighter;SOR-162-C/SHD-166-C;Space Unit;Mandalorian/Vehicle/Fighte
 Disaffected Senator;TWI-157-U;Ground Unit;Separatist/Official;R;2
 Disarm;SOR-216-C;Event;Tactic;Y;3
 Discerning Veteran;SHD-120-C;Ground Unit;Bounty Hunter;G;3 # 1 hyperspace, 1 foil
-Disciples' Devotion;SEC-071-U;Upgrade;Innate;U;2
+Disciples' Devotion;SEC-071-U/IC27-053-U;Upgrade;Innate;U;2
 Dismantle the Conspiracy;SEC-106-R;Event;Tactic;G/W;1
 Display of Strength;ASH-136-C;Event;Tactic;G;0
 Display Piece;LAW-103-R;Event;Supply;U/B;0
@@ -751,7 +751,7 @@ Execute Order 66;TWI-239-R;Event;Plan;B;0
 Executioner's Arena;TS26-11-R;Base;Geonosis;R;1
 Executor, Final Destruction of the Alliance;ASH-197-S;Space Unit;Imperial/Vehicle/Capital Ship;Y/B;0
 Executor, Might of the Empire;JTL-090-L;Space Unit;Imperial/Vehicle/Capital Ship;G/B;0
-Exegol Patroller;LOF-080-C;Space Unit;First Order/Sith/Vehicle/Fighter;G/B;3 # 1 foil
+Exegol Patroller;LOF-080-C/IC27-059-C;Space Unit;First Order/Sith/Vehicle/Fighter;G/B;3 # 1 foil
 Exiled from the Force;SEC-054-R;Event;Condition;U;1
 Expendable Mercenary;LAW-159-C;Ground Unit;Underworld/Bounty Hunter;G;2 # 1 hyperspace
 Exploit Advantage;ASH-246-C;Event;Tactic;B;0
@@ -1204,18 +1204,18 @@ Kaadu;LOF-114-C;Ground Unit;Creature;G;2
 Kachirho Militia;ASH-160-U;Ground Unit;Wookiee/Trooper;R/W;0
 Kachirho;HMW-021-C;Base;Kashyyyk;U;0
 Kage Elite;LAW-234-C;Ground Unit;Fringe;Y;0
-# Done through here
-Kalani, Analytical General;TWI-085-R;Ground Unit;G/B;1
-Kanan Jarrus, Help Us Survive;LOF-004-R;Leader;U/W;1
-Kanan Jarrus, Revealed Jedi;SOR-047-U;Ground Unit;U/W;3 # 1 foil
+Kalani, Analytical General;TWI-085-R;Ground Unit;Separatist/Droid;G/B;1
+Kanan Jarrus, Help Us Survive;LOF-004-R;Leader;Force/Jedi/Rebel/Spectre;U/W;1
+Kanan Jarrus, Revealed Jedi;SOR-047-U;Ground Unit;Force/Jedi/Rebel/Spectre;U/W;3 # 1 foil
 Kanan Jarrus, Spectre One;LAW-089-U;Ground Unit;Force/Jedi/Rebel/Spectre;Y/U/W;0
-Karabast;SOR-151-U;Event;R/W;3
-Karis Nemik, Freedom is a Pure Idea;SEC-148-R;Ground Unit;R/W;0
-Karis, We Don't Like Strangers;LOF-031-U;Ground Unit;U/B;3 # 1 foil
-Kashyyyk Defender;TWI-044-U;Ground Unit;U/W;2
-Kaydel Connix, For Our Survival;SEC-149-U;Ground Unit;R/W;3
-Kazuda Xiono, Best Pilot in the Galaxy;JTL-018-R;Leader;Y/W;1 # 1 hyperspace
-Kazuda Xiono, I'm Not A Spy;SEC-151-U;Ground Unit;R/W;2
+Karabast;SOR-151-U;Event;Spectre;R/W;3
+Karis Nemik, Freedom is a Pure Idea;SEC-148-R;Ground Unit;Rebel;R/W;0
+Karis, We Don't Like Strangers;LOF-031-U;Ground Unit;Force/Night;U/B;3 # 1 foil
+Kashyyyk Defender;TWI-044-U;Ground Unit;Wookiee;U/W;2
+Kaydel Connix, For Our Survival;SEC-149-U;Ground Unit;Resistance;R/W;3
+Kazuda Xiono, Best Pilot in the Galaxy;JTL-018-R;Leader;Resistance/Pilot;Y/W;1 # 1 hyperspace
+Kazuda Xiono, I'm Not A Spy;SEC-151-U;Ground Unit;Resistance;R/W;2
+# Done through here
 KCM Mining Facility;TWI-026-C/IC27-011-S;Base;R;1
 Keep Fighting;SOR-169-C;Event;R;3 # 1 foil
 Keep Them Talking;ASH-233-C;Event;Trick;Y;1
@@ -1240,7 +1240,7 @@ Kintan Intimidator;SHD-183-C/IC27-137-C;Ground Unit;Underworld;Y/B;3
 Kit Fisto's Aethersprite, Good Hunting;LOF-147-R;Space Unit;R/W;0
 Kit Fisto, Focused Jedi Master;LOF-011-C;Leader;R/W;1
 Kit Fisto, The Smiling Jedi;TWI-165-R;Ground Unit;R;0
-Knight of Ren;LOF-084-C;Ground Unit;G/B;3 # 1 foil
+Knight of Ren;LOF-084-C/IC27-061-C;Ground Unit;First Order;G/B;3 # 1 foil
 Knight of the Republic;TWI-049-C;Ground Unit;U/W;2
 Knight's Saber;LOF-151-C;Upgrade;R/W;3 # 1 hyperspace
 Knobby White Ice Spider;ASH-178-U;Ground Unit;Creature;R;0
@@ -1449,7 +1449,7 @@ Moff Gideon, Remnant Commander;ASH-097-U;Ground Unit;Imperial/Official;G/B;0
 Moff Jerjerrod, We Shall Redouble Our Efforts;ASH-094-S;Ground Unit;Imperial/Official;G/B;0
 Moisture Farmer;SHD-055-C;Ground Unit;U;3 # 2 foil
 Moment of Glory;SHD-130-C/IC27-096-C;Event;Tactic;G;3 # 1 foil
-Moment of Peace;SOR-073-C;Event;U;3 # 1 hyperspace
+Moment of Peace;SOR-073-C/IC27-054-C;Event;Innate;U;3 # 1 hyperspace
 Mon Cal Cruiser;HMW-232-U;Space Unit;Rebel/Vehicle/Capital Ship;Y;0
 Mon Mothma, Clinging to Hope;SEC-103-R;Ground Unit;G/W;2
 Mon Mothma, Forming a Coalition;SEC-009-C;Leader;G/W;1 # 1 hyperspace
@@ -1470,7 +1470,7 @@ Mount Tantiss;SEC-026-C;Base;Y;1
 Mouse Droid;ASH-237-C;Ground Unit;Imperial/Droid;B;0
 Muckraker Crab Droid;SEC-135-U;Ground Unit;R/B;2
 Multi-Troop Transport;TWI-066-C;Ground Unit;U;2
-Munificent Frigate;JTL-069-C;Space Unit;U;3 # 1 hyperfoil
+Munificent Frigate;JTL-069-C/IC27-051-C;Space Unit;Separatist/Vehicle/Capital Ship;U;3 # 1 hyperfoil
 Mylaya Rider;HMW-262-C;Ground Unit;Creature/Wookiee;W;1
 Mynock;LOF-109-C;Space Unit;G;3 # 1 hyperspace
 Mysterious Disappearance;HMW-058-R;Event;Trick;U/Y;0
@@ -2489,17 +2489,11 @@ Captain Rex, Staunch Advocate;IC27-041-R;Ground Unit;Republic/Clone/Trooper;U/W;
 # IC27-048 missing
 # IC27-049 missing
 # IC27-050 missing
-# IC27-051 missing
-# IC27-053 missing
-# IC27-054 missing
-# IC27-055 missing
-# IC27-056 missing
-# IC27-057 missing
-# IC27-058 missing
-# IC27-059 missing
-# IC27-060 missing
-# IC27-061 missing
 
+Allegiant General Pryde, Heartless Efficiency;IC27-056-U;Ground Unit;First Order/Official;G/B;0
+Director Krennic, Architect of Annihilation;IC27-057-R;Ground Unit;Imperial/Official;G/B;0
+General Veers, Prepared;IC27-058-U;Ground Unit;Imperial/Official;G/B;0
+Jabba the Hutt, Bounties Left and Right;IC27-060-R;Ground Unit;Underworld/Hutt;G/B;0
 Admiral Motti, Conan in Command;IC27-062-R;Ground Unit;Imperial/Official;G/B;0
 Kylo's TIE Silencer, Follow My Lead;IC27-063-R;Space Unit;First Order/Vehicle/Fighter;G/B;0
 Darth Maul, Mindful Apprentice;IC27-065-R;Ground Unit;Force/Sith;G/B;0
@@ -2568,17 +2562,7 @@ Razor Crest, Stay Off the Ice;IC27-172-U;Space Unit;Mandalorian/Vehicle/Transpor
 Morgan Elsbeth, Tales Based On Truths;IC27-179-R;Ground Unit;Force/Imperial/Night;B;0
 Jar Jar Binks, Bumbling Representative;IC27-187-R;Ground Unit;Republic/Gungan/Official;W;0
 ** END **
-# SKY-001 missing
-# SKY-002 missing
 Kylo Ren, Force Majeure;SKY-003-S;Leader;Force/First Order/Official;U/B;0
-# SKY-004 missing
-# SKY-005 missing
-# SKY-006 missing
-# SKY-007 missing
-# SKY-008 missing
-# SKY-009 missing
-# SKY-010 missing
-# SKY-011 missing
-# SKY-012 missing
-# SKY-013 missing
-Rey, All The Jedi;SKY-004-S;Leader;Force/Jedi/Resistance;R/W;0
+Rey, All The Jedi;SKY-014-S;Leader;Force/Jedi/Resistance;R/W;0
+Thrawn's Legionnaire;SKY-044-U;Ground Unit;Imperial/Night/Undead/Trooper;U/B;0
+Albrekh, Sith Alchemist;SKY-046-R;Ground Unit;First Order/Sith;U/B;0
