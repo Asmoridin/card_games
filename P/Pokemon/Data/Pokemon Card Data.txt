@@ -1874,6 +1874,7 @@ Vitality Band;Trainer;Pokemon Tool;;;;Sword & Shield 185 (Uncommon)/SVI 197 (Unc
 Youngster;Trainer;Supporter;;;;SVI 198 (Uncommon);G;8;3
 
 # Paldea Evolved (PAL)
+Pineco;Pokemon;Grass;70;;Rollout;PAL 4 (Common)/SVP 61 (Promo)/PAF 1 (Common)/PAL 99 (Shiny Rare);G;4;0
 Forretress ex;Pokemon;Grass;270;Exploding Energy;Guard Press;PAL 5 (Double Rare)/PAL 230 (Ultra Rare)/PAF 2 (Double Rare)/PAF 212 (Shiny Ultra Rare);G;4;0
 Paldean Tauros;Pokemon;Fire;130;;Raging Horns|Blaze Dash;PAL 28 (Uncommon)/PAF 111 (Shiny Rare);G;4;2
 Fuecoco;Pokemon;Fire;80;;Tackle;PAL 34 (Common)/SVP  79 (Promo);G;4;4
@@ -2080,11 +2081,17 @@ Corphish;Pokemon;Water;80;;Vise Grip;TWM 47 (Common);H;4;0
 Crawdaunt;Pokemon;Water;130;;Snip Snip|Rampaging Hammer;TWM 48 (Common);H;4;0
 Feebas;Pokemon;Water;30;;Flail;TWM 49 (Common);H;4;0
 Milotic;Pokemon;Water;120;Mentally Calm;Hydro Splash;TWM 50 (Uncommon);H;4;0
-
+Snorunt;Pokemon;Water;60;;Astonish;TWM 51 (Common);H;4;0
 Glalie;Pokemon;Water;120;;Damage Beat|Crazy Headbutt;TWM 52 (Uncommon);H;4;0
 Froslass;Pokemon;Water;90;Freezing Shroud;Frost Smash;TWM 53 (Rare)/TWM 174 (Illustration Rare)/SVP 117 (Promo);H;4;0
 Glaceon;Pokemon;Water;120;;Permeating Chill|Icicle Missile;TWM 54 (Uncommon)/SVP 171 (Promo)/PRE 25 (Rare);H;4;0
+Phione;Pokemon;Water;70;;Beckon|Energy Press;TWM 55 (Common)/TWM 175 (Illustration Rare);H;4;0
+Froakie;Pokemon;Water;60;;Flock|Flop;TWM 56 (Common);H;4;0
 Frogadier;Pokemon;Water;90;;Numbing Water;TWM 57 (Common);H;4;0
+Cramorant;Pokemon;Water;110;;Water Gun|Spit Shot;TWM 58 (Uncommon)/TWM 176 (Illustration Rare);H;4;0
+Finizen;Pokemon;Water;70;;Aqua Slash;TWM 59 (Common);H;4;0
+Palafin;Pokemon;Water;100;Zero to Hero;Wave Splash;TWM 60 (Uncommon);H;4;0
+
 Palafin ex;Pokemon;Water;340;Hero's Spirit;Giga Impact;TWM 61 (Double Rare)/TWM 193 (Ultra Rare)/SVP 126 (Promo)/PRE 151 (Special Illustration Rare);H;4;0
 Wellspring Mask Ogerpon ex;Pokemon;Water;210;;Sob|Torrential Pump;TWM 64 (Double Rare)/TWM 194 (Ultra Rare)/TWM 213 (Special Illustration Rare)/PRE 27 (Double Rare)/PRE 152 (Special Illustration Rare);H;4;0
 Iron Thorns ex;Pokemon;Lightning;230;Initialization;Volt Cyclone;TWM 77 (Double Rare)/TWM 196 (Ultra Rare)/PRE 32 (Double Rare);H;4;0
@@ -2129,7 +2136,7 @@ Unfair Stamp;Trainer;Item;;;;TWM 165 (ACE SPEC Rare);H;2;0
 Boomerang Energy;Energy;Special Energy;;;;TWM 166 (Uncommon);H;4;0
 Legacy Energy;Energy;Special Energy;;;;TWM 167 (ACE SPEC Rare);H;2;0
 
-# TWM 167-174 Last new card (done)
+# TWM 167-176 Last new card (done)
 # TWM 180 done
 # TWM 185-186 done
 # TWM 188-194 done
