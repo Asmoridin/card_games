@@ -213,11 +213,11 @@ B'Elanna Daughter of Miral;Personnel;Klingon;Holodeck Adventures;719;;2;0
 B'Elanna Torres;Personnel;Federation;Voyager/Virtual Promos;720,5811;721,5812;2;0
 B'Elanna Torres;Personnel;Non-Aligned;Voyager/Virtual Promos;721,5812;720,5811;2;0
 B'Elanna;Personnel;Non-Aligned;The Borg;718;;2;0
-B'Etor;Personnel;Klingon;Premiere;431,3568,6028,6391,6754,7676,8040;;2;0
-B'iJik;Personnel;Klingon;Premiere;72,5978,6341,6704,7626;;4;0
+B'Etor;Personnel;Klingon;Premiere;431,3568,6028,6391,6754,7676,8040;;2;2
+B'iJik;Personnel;Klingon;Premiere;72,5978,6341,6704,7626;;4;0 # needs errata
 B'rel;Ship;Ferengi;Rules of Acquisition;83;;4;2
 B.G. Robinson;Personnel;Federation;The Trouble with Tribbles;687;;2;0
-Ba'el;Personnel;Klingon;Premiere;688,6063,6426,6789,7711,8075;;2;0
+Ba'el;Personnel;Klingon;Premiere;688,6063,6426,6789,7711,8075;;2;0 # needs errata
 Bajoran Civil War;Event;;Deep Space 9;690;;4;0
 Bajoran Freighter;Ship;Bajoran;Deep Space 9;64;;4;0
 Bajoran Interceptor;Ship;Bajoran;Deep Space 9;65;;4;0
@@ -251,7 +251,7 @@ Baseball;Interrupt;;Deep Space 9/Virtual Promos;713,4489;;4;0
 Bashir Founder;Personnel;Dominion;Second Anthology/Virtual Promos;714,5496;;2;1 # have 1 2A
 Bat'leth Tournament;Mission;Planet;Blaze of Glory/Trouble with Tribbles Starter Decks;69,7102;;4;0
 Bat'leth;Equipment;;Blaze of Glory/Trouble with Tribbles Starter Decks;715,5252,5651,7123;;4;0
-Batrell;Personnel;Klingon;Premiere;70,5977,6340,6703,7625;;4;0
+Batrell;Personnel;Klingon;Premiere;70,5977,6340,6703,7625;;4;0 # needs errata
 Battle Bridge Door;Doorway;;Blaze of Glory/BaH!/Virtual Promos;716,3699,5146;;4;0
 Battle Cruiser;Ship;Klingon;Identity Crisis;3067;71;4;0
 Battle Cruiser;Ship;Romulan;Mirror, Mirror;71;3067;4;0
@@ -385,7 +385,7 @@ Cetacean Institute;Time Location;;The Motion Pictures;801,7223;;2;0
 Ceti Eel;Incident;;The Motion Pictures;802,7224;;4;0
 Ch'dak;Personnel;Klingon;The Motion Pictures;90,7185;;4;0
 Ch'Pok;Personnel;Klingon;The Dominion;825;;2;0
-Ch'Regha;Personnel;Klingon;The Borg;826;;2;0
+Ch'Regha;Personnel;Klingon;The Borg;826;;2;2
 Cha'Joh;Ship;Klingon;Identity Crisis;3068;805;2;0
 Cha'Joh;Ship;Romulan;Deep Space 9/Reflections;805,3625;3068;2;0
 Chain Reaction Pulsar;Tactic;;The Trouble with Tribbles/BaH!;803,3709;;10;0
@@ -395,7 +395,8 @@ Chakotay;Personnel;Non-Aligned;Voyager;807;806;2;0
 Chalnoth;Dilemma;Planet;Premiere;808,6070,6433,6796,7718,8082;;4;0 # Needs errata
 Chamber of Ministers;Facility;Bajoran;Deep Space 9/Homefront/Reflections;809,3505,3543;;3;2 # have 2 DS9
 Chancellor Gorkon;Personnel;Klingon;The Motion Pictures;810,7225;;2;0
-Chancellor Gowron;Personnel;Klingon;Holodeck Adventures/Homefront II;811,3890;;2;0
+Chancellor Gowron;Personnel;Klingon;Holodeck Adventures/Homefront II;811,3890;;4;3 # have 3 HF2
+Chang;Personnel;Klingon;Homefront II;3891;;4;4
 Changeling Research;Mission;Planet;Deep Space 9;812;;2;0
 Changeling Sweep;Interrupt;;All Good Things;813,8409,8450;;4;0
 Chaotic Space;Dilemma;Space;Star Trek 60: The Diamond Anniversary Collection;8531;;4;0
@@ -543,7 +544,7 @@ Data's Medals;Interrupt;;Q Continuum;922;;5;5
 Data, Keep Dealing;Interrupt;;Holodeck Adventures;919;;4;4
 Data;Personnel;Federation;Premiere;914,3559,6079,6442,6805,7727,8091;;2;0 # needs errata
 Dathon;Personnel;Non-Aligned;Alternate Universe/Reflections/Virtual Promos;923,3573,8341;;2;0
-Daval;Personnel;Klingon;The Trouble with Tribbles;110;;4;0
+Daval;Personnel;Klingon;The Trouble with Tribbles;110;;5;5
 Davar;Personnel;Hirogen;The Borg;111;;4;4
 David Marcus;Personnel;Federation;The Motion Pictures;924,7232;;2;0
 Deactivation;Interrupt;;First Contact;925;;4;1
@@ -601,7 +602,7 @@ Distortion of Space/Time Continuum;Interrupt;;Premiere/Voyager;446,447,5654,6033
 Distraction;Dilemma;Dual;Mirror, Mirror;448,4798;;4;4
 Distress Mission;Mission;Planet;Introductory 2-Player Game/Virtual Promos;449,5815;;2;1 # have 1 I2P
 Divert Power;Objective;;Voyager;450;;4;1
-Divok;Personnel;Klingon;Premiere/Coming of Age/Trouble with Tribbles Starter Decks;116,5437,5984,6347,6710,7105,7632;;4;0
+Divok;Personnel;Klingon;Premiere/Coming of Age/Trouble with Tribbles Starter Decks;116,5437,5984,6347,6710,7105,7632;;4;4
 Dixon Hill's Business Card;Interrupt/Event;;Fajo Collection;452;;4;1
 Dixon Hill;Personnel;Non-Aligned;Holodeck Adventures;451;;2;0
 Dmitri Valtane;Personnel;Federation;The Motion Pictures;454,7207;;2;0
@@ -661,7 +662,7 @@ Duchamps;Personnel;Non-Aligned;Holodeck Adventures;1071;;2;0
 Duj Saq;Event;;The Motion Pictures;1072,7245;;4;0
 Dukat of Borg;Personnel;Borg;Enhanced First Contact;1074;;2;1
 Dukat;Personnel;Cardassian;Deep Space 9/Reflections/Virtual Promos;1073,3552,4492;;2;1 # have 1 DS9
-Dukath;Personnel;Klingon;Premiere/Trouble with Tribbles Starter Decks;131,5987,6350,6713,7106,7635;;4;0
+Dukath;Personnel;Klingon;Premiere/Trouble with Tribbles Starter Decks;131,5987,6350,6713,7106,7635;;4;0 # needs errata
 Dulmer;Personnel;Federation;The Trouble with Tribbles;1075;;2;0
 Duonetic Field Generator;Dilemma;Planet;Deep Space 9;1076;;4;0
 Duran'Adar;Personnel;Dominion;Blaze of Glory;132;;4;0
@@ -669,7 +670,7 @@ Durango;Personnel;Non-Aligned;Holodeck Adventures;1077;;2;0
 Duranja;Event;;Deep Space 9;1078;;4;0
 Duras (Dramatis Personae);Personnel;Klingon;Dramatis Personae;8394;8386;2;0
 Duras (Dramatis Personae);Personnel;Romulan;Dramatis Personae;8386;8394;2;0
-Duras;Personnel;Klingon;Premiere/Virtual Promos;1079,6096,6459,7744,8108,8360;;2;0
+Duras;Personnel;Klingon;Premiere/Virtual Promos;1079,6096,6459,7744,8108,8360;;2;1
 Dyson Sphere Door;Doorway;;Shades of Gray/Virtual Promos/Homefront VI;3744,3753,4690;;4;0
 E'Tyshra;Personnel;Non-Aligned;Deep Space 9;1157,4443;;2;0
 E-Band Emissions;Event;;Blaze of Glory;1080;;4;0
@@ -817,7 +818,7 @@ Falcon;Personnel;Non-Aligned;Holodeck Adventures;1187;;2;0
 Federation Outpost;Facility;Federation;Premiere/Homefront VI/Trouble with Tribbles Starter Decks;1189,4049,4699,6118,6481,6844,7133,7766,8130;;4;3
 Federation PADD;Equipment;;Premiere;1190,6119,6482,6845,7510,7767,8131;;4;0 # Needs errata
 Feedback Surge;Incident;;The Borg/Referee Reprints;1191,3092;;4;4
-Fek'lhr;Personnel;Klingon;Premiere;153,5989,6352,6715,7637;;4;0
+Fek'lhr;Personnel;Klingon;Premiere;153,5989,6352,6715,7637;;4;0 # needs errata
 Feldomite Rush;Mission;Planet;Mirror, Mirror;1192;;2;2
 Felix Leech;Personnel;Non-Aligned;Holodeck Adventures;1193;;2;0
 Female's Love Interest & Garbage Scow;Dilemma;Dual;Enhanced Premiere/Virtual Promos;1195,4565;;4;4
@@ -918,7 +919,7 @@ Geordi La Forge;Personnel;Federation;Premiere;1243,3561,6127,6490,6853,7523,7775
 George and Gracie;Personnel;Neutral;The Motion Pictures/Virtual Promos;1245,3484,7249;;2;0 # errata
 George Primmin;Personnel;Federation;Rules of Acquisition;1246;;2;0
 Ghoren;Personnel;Cardassian;Deep Space 9;168;;4;0
-Gi'ral;Personnel;Klingon;Introductory 2-Player Game;1250;;2;0
+Gi'ral;Personnel;Klingon;Introductory 2-Player Game;1250;;2;1
 Gibson;Personnel;Federation;Q Continuum/Trouble with Tribbles Starter Decks;169,7107;;5;5
 Gideon Seyetik;Personnel;Federation;All Good Things;1247,4429,8416,8457;;2;0
 Gift of the Tormentor;Q Interrupt;;Q Continuum;1248;;4;4
@@ -932,15 +933,15 @@ Gold-Pressed Latinum;Equipment;;Rules of Acquisition/Homefront II;1255,3860,5660
 Gomtuu Shock Wave;Dilemma;Space;Homefront II/Virtual Promos;3855,4487;;5;4 # Have 4 HF2
 Gomtuu;Ship;Non-Aligned;Alternate Universe/Reflections;1256,3624;;2;0
 Goran'Agar;Personnel;Dominion;The Dominion/Virtual Promos;1257,7330;;2;0
-Gorath;Personnel;Klingon;Premiere;171,5992,6355,6718,7640;;4;0
+Gorath;Personnel;Klingon;Premiere;171,5992,6355,6718,7640;;4;0 # needs errata
 Goraxus;Ship;Romulan;Blaze of Glory;1258,7067;;2;0
 Gorn Encounter;Dilemma;Planet;Mirror, Mirror;1259;;4;4
 Gorrus;Personnel;Romulan;Mirror, Mirror;172;;4;0
 Gorta;Personnel;Non-Aligned;Premiere/Trouble with Tribbles Starter Decks;173,5993,6356,6719,7108,7641;;4;0
 Goss;Personnel;Ferengi;Rules of Acquisition;1260;;2;2
-Governor Worf;Personnel;Klingon;Alternate Universe/Reflections;1261,3567;;2;0
+Governor Worf;Personnel;Klingon;Alternate Universe/Reflections;1261,3567;;2;2
 Gowron of Borg;Personnel;Borg;Enhanced First Contact/Reflections;1263,3526;;15;15
-Gowron;Personnel;Klingon;Premiere/Reflections/Virtual Promos;1262,3569,4066,5050,6129,6492,6855,7777,8141;;2;0
+Gowron;Personnel;Klingon;Premiere/Reflections/Virtual Promos;1262,3569,4066,5050,6129,6492,6855,7777,8141;;4;3 # have 3 PREM
 Gozar;Personnel;Ferengi;The Next Generation;4007;;4;4
 Graham Davis;Personnel;Federation;Deep Space 9;174;;4;0
 Gral;Personnel;Ferengi;Rules of Acquisition;1264,4435;;2;0
@@ -950,7 +951,7 @@ Gravesworld;Mission;Planet;Introductory 2-Player Game;1267;;2;1
 Gravimetric Distortion;Dilemma;Space;Blaze of Glory/Voyager/Trouble with Tribbles Starter Decks;1268,1269,7136;;4;0
 Gravitic Mine;Dilemma;Space;Premiere;1270,6130,6493,6856,7778,8142;;4;0 # Needs errata
 Grebnedlog;Personnel;Non-Aligned;The Trouble with Tribbles;1271;;2;0
-Grilka;Personnel;Klingon;Deep Space 9;1272;;2;0
+Grilka;Personnel;Klingon;Deep Space 9;1272;;2;1
 Groumall;Ship;Cardassian;Deep Space 9;1273;;2;0
 Group of Individuals;Incident;;To the Journey;8487;;4;0
 Guest Quarters;Site;;Deep Space 9/Homefront V;175,4470;;2;0
@@ -1179,10 +1180,10 @@ Isomagnetic Disintegrator;Event;;The Motion Pictures/Homefront II;1436,3863,7264
 Issue Secret Orders;Objective;;The Dominion;1437;;4;0
 It's Only a Game;Incident;;Rules of Acquisition/Referee Reprints;1438,3096;;4;0
 Ixtana'Rax;Personnel;Dominion;Blaze of Glory;1440;;2;0
-J'Ddan;Personnel;Klingon;Premiere/Coming of Age;205,5438,5998,6361,6724,7646;;4;0
+J'Dan;Personnel;Klingon;Premiere/Coming of Age;205,5438,5998,6361,6724,7646;;4;0 # needs errata
 J'Onn;Personnel;Non-Aligned;The Motion Pictures;1474,7269;;2;0
 J. T. Esteban;Personnel;Federation;The Motion Pictures;1441,7265;;2;0
-Ja'rod;Personnel;Klingon;Introductory 2-Player Game/Homefront III;1454,4119;;2;0
+Ja'rod;Personnel;Klingon;Introductory 2-Player Game/Homefront III;1454,4119;;3;3
 Jabara;Personnel;Bajoran;Deep Space 9;198;;4;0
 Jabin;Personnel;Kazon;Voyager;1442;;2;2
 Jace Michaels;Personnel;Federation;Deep Space 9/Trouble with Tribbles Starter Decks;199,4431,7111;;4;0
@@ -1225,7 +1226,7 @@ Jeremy Lucas;Personnel;Unified Earth;Enterprise Collection;1466,5461;;2;0
 Jetarn;Personnel;Hirogen;The Borg;211;;4;4
 Jo'Bril;Personnel;Non-Aligned;Premiere;1468,4072,6165,6528,6891,7813,8177;;2;0
 Joachim;Personnel;Non-Aligned;The Motion Pictures;1467,7267;;2;0
-Jodmos;Personnel;Klingon;Second Anthology/Virtual Promos;1469,5499;;2;0
+Jodmos;Personnel;Klingon;Second Anthology/Virtual Promos;1469,5499;;2;1 # have 1 2A
 John Doe;Personnel;Non-Aligned;Q Continuum;1470;;2;0
 John Harriman;Personnel;Federation;The Motion Pictures/Virtual Promos;1471,4090,7268;;2;0
 John Watson;Personnel;Non-Aligned;Holodeck Adventures;1472;;2;0
@@ -1239,17 +1240,17 @@ Jovis;Personnel;Non-Aligned;Rules of Acquisition/Virtual Promos;1476,5345;;2;0
 Julian Bashir;Personnel;Federation;Deep Space 9/Reflections;1477,3563;;2;0
 Juliana Tainer;Personnel;Federation;Q Continuum;1478;;2;1
 Jural;Personnel;Cardassian;Deep Space 9;214;;4;0
-K'chiQ;Personnel;Klingon;Q Continuum;227;;4;0
+K'chiQ;Personnel;Klingon;Q Continuum;227;;6;6
 K'Ehleyr;Personnel;Federation;Premiere;1506,6169,6532,6895,7817,8181;;2;0 # needs errata
-K'mpec;Personnel;Klingon;Premiere;1542,6180,6543,6906,7828,8192;;2;0
-K'mtar;Personnel;Klingon;Alternate Universe;1543;;2;0
-K'nera;Personnel;Klingon;Q Continuum/Trouble with Tribbles Starter Decks;1544,7142;;2;0
-K'Tal;Personnel;Klingon;Premiere;1573,6186,6549,6912,7834,8198;;2;0
+K'mpec;Personnel;Klingon;Premiere;1542,6180,6543,6906,7828,8192;;2;0 # needs errata
+K'mtar;Personnel;Klingon;Alternate Universe;1543;;2;2
+K'nera;Personnel;Klingon;Q Continuum/Trouble with Tribbles Starter Decks;1544,7142;;2;2
+K'Tal;Personnel;Klingon;Premiere;1573,6186,6549,6912,7834,8198;;2;0 # needs errata
 K'Temoc;Personnel;Klingon;All Good Things;1575,4067,8419,8460;;2;0
-K'Tesh;Personnel;Klingon;Premiere;243,6003,6366,6729,7651;;4;0
-K'Vada;Personnel;Klingon;Premiere;1582,6191,6554,6917,7839,8203;;2;0
-Kahless;Personnel;Klingon;Premiere/Reflections;1479,3614,6166,6529,6892,7814,8178;;2;0
-Kahlest;Personnel;Klingon;Q Continuum;1480;;2;0
+K'Tesh;Personnel;Klingon;Premiere;243,6003,6366,6729,7651;;4;0 # needs errata
+K'Vada;Personnel;Klingon;Premiere;1582,6191,6554,6917,7839,8203;;2;0 # needs errata
+Kahless;Personnel;Klingon;Premiere/Reflections;1479,3614,6166,6529,6892,7814,8178;;2;0 # needs errata
+Kahlest;Personnel;Klingon;Q Continuum;1480;;2;2
 Kai Opaka;Personnel;Bajoran;Deep Space 9/Virtual Promos;1481,7319;;2;0
 Kai Winn;Personnel;Bajoran;The Dominion;1482;;2;0
 Kal-Toh;Event;;Voyager;1484;;4;1
@@ -1257,7 +1258,7 @@ Kalenna;Personnel;Romulan;The Trouble with Tribbles;1483;;2;0
 Kalita;Personnel;Non-Aligned;Deep Space 9;215,4444;;4;0
 Kallis Ven;Personnel;Bajoran;Deep Space 9;216;;4;0
 Kamarag;Personnel;Klingon;The Motion Pictures;1485,7270;;2;0
-Kamok;Personnel;Klingon;The Borg;217;;4;0
+Kamok;Personnel;Klingon;The Borg;217;;4;4
 Kang;Personnel;Klingon;Blaze of Glory/Virtual Promos;1486,4494,7071;;2;0
 Kar'meth;Personnel;Klingon;Holodeck Adventures;220;;4;0
 Kar'takin;Equipment;;Blaze of Glory;1494;;4;0
@@ -1266,7 +1267,7 @@ Kareel Odan;Personnel;Federation;Premiere;1488,6167,6530,6893,7815,8179;;2;0 # n
 Kareen Brianon;Personnel;Non-Aligned;Q Continuum;1489;;2;0
 Karemman Vessel;Ship;Non-Aligned;Rules of Acquisition;218,4451;;4;3
 Karen Loews;Personnel;Federation;Deep Space 9;219;;4;1
-Kargan;Personnel;Klingon;Premiere;1490,4068,6168,6531,6894,7816,8180;;2;0
+Kargan;Personnel;Klingon;Premiere;1490,4068,6168,6531,6894,7816,8180;;2;0 # needs errata
 Karina;Personnel;Romulan;Deep Space 9;1491;;2;0
 Karnog;Personnel;Klingon;The Motion Pictures;221,7189;;4;0
 Karon;Personnel;Hirogen;The Borg;1492;;3;3
@@ -1294,11 +1295,11 @@ Kejal;Personnel;Cardassian;Holodeck Adventures;1508;1509;2;1
 Kejal;Personnel;Hirogen;Holodeck Adventures;1509;1508;2;0
 Keldon Advanced;Ship;Cardassian;The Dominion/Borderless Promos;230,3580,5604;;4;1
 Keldon;Ship;Cardassian;Blaze of Glory;229;;4;0
-Kell;Personnel;Klingon;Premiere;1510,6170,6533,6896,7818,8182;;2;0
+Kell;Personnel;Klingon;Premiere;1510,6170,6533,6896,7818,8182;;2;0 # needs errata
 Kelvan Show of Force;Dilemma;Dual;Mirror, Mirror;1511;;4;1
 Keogh;Personnel;Federation;The Dominion;1512,4432;;2;0
 Keras;Personnel;Romulan;The Trouble with Tribbles;1513;;2;0
-Kered;Personnel;Klingon;The Trouble with Tribbles;231;;4;0
+Kered;Personnel;Klingon;The Trouble with Tribbles;231;;5;5
 Kes (Dramatis Personae);Personnel;Vidiian;Dramatis Personae;8388;;2;0
 Kes (The Borg);Personnel;Non-Aligned;The Borg;1515;;2;0
 Kes;Personnel;Federation;Voyager;1516;1514;2;0
@@ -1318,13 +1319,13 @@ Kira Nerys;Personnel;Bajoran;Deep Space 9/Reflections/Virtual Promos;1527,3550,5
 Kira;Personnel;Bajoran;Identity Crisis;3052;1525,3064;5;5
 Kira;Personnel;Cardassian;The Trouble with Tribbles;1525;3052,3064;2;1
 Kira;Personnel;Federation;Identity Crisis;3064;1525,3052;5;5
-Kitrik;Personnel;Klingon;Q Continuum;1528;;2;0
+Kitrik;Personnel;Klingon;Q Continuum;1528;;2;2
 Kivas Fajo: Collector;Event;;Premiere/Virtual Promos;1530,4597,5639,6174,6537,6900,7822;;4;0 #needs errata 
 Kivas Fajo;Personnel;Non-Aligned;Fajo Collection/Virtual Promos;1529,5346;;2;0
 Klaa;Personnel;Klingon;The Motion Pictures;1531,7272;;2;0
 Klaestron Outpost;Facility;Cardassian;Identity Crisis;3065;1532;4;4
 Klaestron Outpost;Facility;Federation;Deep Space 9;1532;3065;4;4
-Klag;Personnel;Klingon;Premiere;232,6000,6363,6726;;4;0
+Klag;Personnel;Klingon;Premiere;232,6000,6363,6726;;4;0 # needs errata
 Kle'eg;Personnel;Klingon;Premiere;233,6727,7649,6001,6364;;4;0
 Klim Dokachin;Event;;Alternate Universe;1533;;4;0 # Needs errata
 Klingon Civil War;Event;;Q Continuum;1534;;4;1
@@ -2371,10 +2372,14 @@ The Artificial Intelligence;Personnel;Non-Aligned;The Borg;2239;;2;0
 The Best is Yet to Come;Interrupt;;Star Trek 60: The Diamond Anniversary Collection;8562;;4;0
 The Best of a Bad Life;Event;;Crossover;4734;;4;4
 The Big Picture;Event;;Voyager/Blaze of Glory/Referee Reprints;2240,2241,3109,3110;;4;2 # have 2 VOY
+The Centurion;Personnel;Romulan;The Trouble with Tribbles;2242;;2;0
 The Charybdis;Event;;Alternate Universe;2243;;4;4
+The City of B'hala;Artifact;;Holodeck Adventures;2244;;2;0
 The Cloud;Dilemma;Space;Voyager/Virtual Promos;2245,5348;;4;1 # have 1 VOY
 The Clown: Beneath the Mask;Dilemma;Dual;The Borg;2246;;4;4
+The Clown: Guillotine;Dilemma;Dual;Holodeck Adventures;2247;;4;0
 The Clown: My Festival;Dilemma;Dual;The Borg;2248;;4;4
+The Clown: Playing Doctor;Dilemma;Dual;Holodeck Adventures;2249,7507;;4;0
 The Crossing;Incident;;Star Trek 60: The Diamond Anniversary Collection;8553;;4;0
 The Devil;Interrupt;;Premiere;2250,6289,6652,7015,7937,8301;;4;0 # needs errata
 The Discovery of Sha Ka Ree;Mission;Planet;The Motion Pictures;2251,7298;;2;0 # needs errata
@@ -2624,12 +2629,8 @@ Zetal;Personnel;Klingon;Blaze of Glory;472;;4;0
 Zibalian Transport;Ship;Non-Aligned;Premiere;473,6035,6398,6761,7683,8047;;4;0
 Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 
-# Done through card 2240
-#2241
-#2243
-#2245-2246
-#2248
-#2250-2252
+# Done through card 2250
+#2251-2252
 #2255-2258
 #2260-2262
 #2264-2266
@@ -2721,7 +2722,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #3753
 #3760
 #3766
-#3838-3890
+#3838-3891
 #3897
 #3900
 #3902
@@ -2899,8 +2900,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #7428-7433
 #7436
 #7438-7445
-#7503-7506
-#7508-7529
+#7503-7529
 #7541-7542
 #7544
 #7546-7549
