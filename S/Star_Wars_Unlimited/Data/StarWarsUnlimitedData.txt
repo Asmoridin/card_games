@@ -596,7 +596,7 @@ Deployed Droideka;TS26-77-C;Ground Unit;Separatist/Droid;Y;3
 Desert Sharpshooter;ASH-170-C;Ground Unit;Twi'lek/Bounty Hunter;R;1
 Desperado Freighter;SHD-152-C;Space Unit;Underworld/Vehicle/Transport;R/W;3 # 2 foil, 1 hyperspace
 Desperate Attack;SHD-179-C/IC27-134-U;Event;Tactic;R;3
-Desperate Commando;JTL-060-C;Ground Unit;Resistance/Trooper;U;2
+Desperate Commando;JTL-060-C/IC27-048-C;Ground Unit;Resistance/Trooper;U;2
 Desperate Nantex;HMW-178-C;Space Unit;Separatist/Vehicle/Fighter;R;1
 Detention Block Rescue;SHD-180-C;Event;Gambit;R;3
 Determined Recruit;JTL-159-C;Ground Unit;Resistance/Pilot;R;3 # 1 hyperspace, 1 foil
@@ -999,7 +999,7 @@ Heightened Awareness;ASH-227-C;Upgrade;Force;Y;0
 Heirloom Lightsaber;LOF-053-C;Upgrade;Item/Weapon/Lightsaber;U/W;2
 Helgait, Dooku Was a Visionary;ASH-195-R;Ground Unit;Separatist;Y/B;0
 Helix Starfighter;ASH-221-C;Space Unit;Underworld/Vehicle/Fighter;Y;1
-Hello There;TWI-052-U;Event;Trick;U/W;2
+Hello There;TWI-052-U/IC27-044-U;Event;Trick;U/W;2
 Hera Syndulla, Not Fighting Alone;LAW-009-C;Leader;Rebel/Twi'lek/Spectre;G/W;0
 Hera Syndulla, Renegade General;ASH-031-R;Ground Unit;New Republic/Twi'lek/Spectre;U/R/W;0
 Hera Syndulla, Spectre Two;SOR-008-R;Leader;Rebel/Twi'lek/Spectre;G/W;1
@@ -1215,17 +1215,17 @@ Kashyyyk Defender;TWI-044-U;Ground Unit;Wookiee;U/W;2
 Kaydel Connix, For Our Survival;SEC-149-U;Ground Unit;Resistance;R/W;3
 Kazuda Xiono, Best Pilot in the Galaxy;JTL-018-R;Leader;Resistance/Pilot;Y/W;1 # 1 hyperspace
 Kazuda Xiono, I'm Not A Spy;SEC-151-U;Ground Unit;Resistance;R/W;2
-# Done through here
-KCM Mining Facility;TWI-026-C/IC27-011-S;Base;R;1
-Keep Fighting;SOR-169-C;Event;R;3 # 1 foil
+KCM Mining Facility;TWI-026-C/IC27-011-S;Base;Mustafar;R;1
+Keep Fighting;SOR-169-C;Event;Tactic;R;3 # 1 foil
 Keep Them Talking;ASH-233-C;Event;Trick;Y;1
 Keeper of Skara Nal, Awoken;HMW-041-R;Ground Unit;Droid/Vehicle/Walker;R/U;0
-Kelleran Beq, The Sabered Hand;LOF-100-U;Ground Unit;G/W;3
+Kelleran Beq, The Sabered Hand;LOF-100-U;Ground Unit;Force/Jedi/Republic;G/W;3
 Kelleran Beq, Where are the Others?;ASH-206-L;Ground Unit;Force/Jedi;Y/W;0
 Kelnacca, Solitary Master;HMW-036-R;Ground Unit;Force/Jedi/Wookiee;U/G;0
 Kessel Hulk;LAW-263-C;Space Unit;Underworld/Vehicle/Transport;N;0
-Kestro City;SOR-027-C;Base;R;1 # 1 hyperspace
-Ketsu Onyo, Old Friend;SHD-147-U;Ground Unit;R/W;2
+Kestro City;SOR-027-C;Base;Vardos;R;1 # 1 hyperspace
+Ketsu Onyo, Old Friend;SHD-147-U;Ground Unit;Mandalorian/Underworld/Bounty Hunter;R/W;2
+# Done through here
 Khetanna, Upon the Dune Sea;LAW-158-U;Ground Unit;Underworld/Vehicle/Speeder;G;0
 Ki-Adi-Mundi, Composed and Confident;TWI-064-L;Ground Unit;U;1
 Ki-Adi-Mundi, We Must Push On;LOF-146-U;Ground Unit;R/W;3 # 1 foil
@@ -1447,7 +1447,7 @@ Moff Gideon, I Know Everything;JTL-188-R;Ground Unit;Y/B;0
 Moff Gideon, Indomitable Warload;ASH-008-C;Leader;Imperial/Official;G/B;0
 Moff Gideon, Remnant Commander;ASH-097-U;Ground Unit;Imperial/Official;G/B;0
 Moff Jerjerrod, We Shall Redouble Our Efforts;ASH-094-S;Ground Unit;Imperial/Official;G/B;0
-Moisture Farmer;SHD-055-C;Ground Unit;U;3 # 2 foil
+Moisture Farmer;SHD-055-C/IC27-047-C;Ground Unit;Fringe;U;3 # 2 foil
 Moment of Glory;SHD-130-C/IC27-096-C;Event;Tactic;G;3 # 1 foil
 Moment of Peace;SOR-073-C/IC27-054-C;Event;Innate;U;3 # 1 hyperspace
 Mon Cal Cruiser;HMW-232-U;Space Unit;Rebel/Vehicle/Capital Ship;Y;0
@@ -1861,7 +1861,7 @@ Rookie Rocket-Jumper;LAW-227-C;Ground Unit;Underworld/Twi'lek;Y;0
 Rose Tico, Dedicated to the Cause;SHD-045-U;Ground Unit;U/W;3
 Rose Tico, Now It's Worth It;LAW-223-R;Ground Unit;Resistance;Y/W;0
 Rose Tico, Saving What We Love;JTL-004-C;Leader;U/W;1 # 1 hyperspace
-Rotunda Senate Guards;SEC-063-C;Ground Unit;U;3
+Rotunda Senate Guards;SEC-063-C/IC27-050-C;Ground Unit;Republic/TrooperU;3
 Royal Guard Attaché;TWI-059-C;Ground Unit;U;3 # 1 foil
 Royal Security Fighter;JTL-061-C;Space Unit;U;3
 Rugged Survivors;SOR-067-C;Ground Unit;U;3 # 1 foil, 1 hyperspace
@@ -2478,18 +2478,14 @@ Obi-Wan's Interceptor, Nothing Too Fancy;IC27-034-U;Space Unit;Jedi/Republic/Veh
 # IC27-037 missing
 Admiral Holdo, We Are The Spark;IC27-038-R;Ground Unit;Resistance/Official;U/W;0
 # IC27-039 missing
-# IC27-040 missing
-Captain Rex, Staunch Advocate;IC27-041-R;Ground Unit;Republic/Clone/Trooper;U/W;0
-# IC27-042 missing
-# IC27-043 missing
-# IC27-044 missing
-# IC27-045 missing
-# IC27-046 missing
-# IC27-047 missing
-# IC27-048 missing
-# IC27-049 missing
-# IC27-050 missing
 
+Rose Tico, In the Fight;IC27-040-U;Ground Unit;Resistance;U/W;0
+Captain Rex, Staunch Advocate;IC27-041-R;Ground Unit;Republic/Clone/Trooper;U/W;0
+Obi-Wan Kenobi, I Sense a Trap;IC27-042-L;Ground Unit;Force/Jedi/Republic;U/W;0
+Raddus, Hope of the Resistance;IC27-043-R;Space Unit;Resistance/Vehicle/Capital Ship;U/W;0
+Qi'ra, Survivor;IC27-045-R;Ground Unit;Underworld;U;0
+Vigilant Defense;IC27-046-U;Event;Tactic;U;0
+Dexter Jettster, OBI-WANNNN!!!;IC27-049-U;Ground Unit;Fringe;U;0
 Allegiant General Pryde, Heartless Efficiency;IC27-056-U;Ground Unit;First Order/Official;G/B;0
 Director Krennic, Architect of Annihilation;IC27-057-R;Ground Unit;Imperial/Official;G/B;0
 General Veers, Prepared;IC27-058-U;Ground Unit;Imperial/Official;G/B;0
@@ -2566,3 +2562,5 @@ Kylo Ren, Force Majeure;SKY-003-S;Leader;Force/First Order/Official;U/B;0
 Rey, All The Jedi;SKY-014-S;Leader;Force/Jedi/Resistance;R/W;0
 Thrawn's Legionnaire;SKY-044-U;Ground Unit;Imperial/Night/Undead/Trooper;U/B;0
 Albrekh, Sith Alchemist;SKY-046-R;Ground Unit;First Order/Sith;U/B;0
+Supporting UA-TT;SKY-049-S;Ground Unit;First Order/Vehicle/Walker;U/B;0
+Kylo Ren's Lightsaber, Watch Your Fingers;SKY-053-S;Upgrade;Item/Weapon/Lightsaber;U/B;0
