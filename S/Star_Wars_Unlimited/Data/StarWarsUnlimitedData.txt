@@ -151,7 +151,7 @@ Auzituck Avenger;HMW-120-C;Space Unit;Vehicle/Fighter;G/W;0
 Auzituck Liberator Gunship;SOR-195-C;Space Unit;Vehicle/Fighter;W/Y;3 # 1 hyperfoil, 1 hyperspace
 Avar Kriss, Marshal of Starlight;LOF-007-R;Leader;Force/Jedi/Republic;G/W;1
 Avenger, Hunting Star Destroyer;SOR-040-L;Space Unit;Imperial/Vehicle/Capital Ship;U/B;1
-Avenger, Hunting the Rebels;IBH-072-S;Space Unit;Imperial/Vehicle/Capital Ship;U/B;0
+Avenger, Hunting the Rebels;IBH-072-S/IC27-028-S;Space Unit;Imperial/Vehicle/Capital Ship;U/B;0
 Awakened Exogorth;HMW-233-U;Space Unit;Creature;Y;0
 Awakened Specters;LOF-066-C;Ground Unit;Night/Undead;U;2
 Axe Woves, Accomplished Warrior;LOF-062-R;Ground Unit;Mandalorian/Trooper;U;0
@@ -413,7 +413,7 @@ Clan Challengers;SHD-169-C;Ground Unit;Mandalorian/Trooper;R;3
 Clan Saxon Gauntlet;SHD-035-U;Space Unit;Mandalorian/Vehicle/Transport;U/B;2
 Clan Vizsla Soldier;ASH-165-C;Ground Unit;Mandalorian/Trooper;R;0
 Clan Wren Loyalist;ASH-107-C;Ground Unit;Mandalorian/Trooper;G/W;0
-Clan Wren Rescuer;SHD-040-C;Ground Unit;Mandalorian/Trooper;U/W;3 # 1 foil
+Clan Wren Rescuer;SHD-040-C/IC27-033-C;Ground Unit;Mandalorian/Trooper;U/W;3 # 1 foil
 Clandestine Connections;SEC-264-C;Upgrade;Supply;N;3 # 2 foil
 Clear the Field;TWI-199-U;Event;Tactic;Y/W;2
 Clever Trapper;HMW-220-C;Ground Unit;Ewok;Y;0
@@ -453,7 +453,7 @@ Commence the Festivities;LAW-202-C;Event;Plan;R;0
 Commission;SHD-127-U;Event;Supply;G;2
 Common Cause;LAW-167-C;Event;Innate;G;0
 Compassionate Senator;TWI-056-U;Ground Unit;Republic/Official;U;2
-Concord Dawn Interceptors;SHD-042-U;Space Unit;Mandalorian/Vehicle/Fighter;U/W;3 # 1 hyperspace
+Concord Dawn Interceptors;SHD-042-U/IC27-036-C;Space Unit;Mandalorian/Vehicle/Fighter;U/W;3 # 1 hyperspace
 Condemn;SEC-038-R;Upgrade;Condition;U/B;2
 Confederate Courier;TWI-079-C;Space Unit;Separatist/Vehicle/Fighter;B/G;3
 Confederate Tri-Fighter;TWI-132-U;Space Unit;Separatist/Droid/Vehicle/Fighter;R/B;2
@@ -1225,17 +1225,17 @@ Kelnacca, Solitary Master;HMW-036-R;Ground Unit;Force/Jedi/Wookiee;U/G;0
 Kessel Hulk;LAW-263-C;Space Unit;Underworld/Vehicle/Transport;N;0
 Kestro City;SOR-027-C;Base;Vardos;R;1 # 1 hyperspace
 Ketsu Onyo, Old Friend;SHD-147-U;Ground Unit;Mandalorian/Underworld/Bounty Hunter;R/W;2
-# Done through here
 Khetanna, Upon the Dune Sea;LAW-158-U;Ground Unit;Underworld/Vehicle/Speeder;G;0
-Ki-Adi-Mundi, Composed and Confident;TWI-064-L;Ground Unit;U;1
-Ki-Adi-Mundi, We Must Push On;LOF-146-U;Ground Unit;R/W;3 # 1 foil
-Kihraxz Heavy Fighter;SHD-118-U;Space Unit;G;3
-Kijimi Patrollers;JTL-082-C;Space Unit;G/B;2
+Ki-Adi-Mundi, Composed and Confident;TWI-064-L;Ground Unit;Force/Jedi/Republic;U;1
+Ki-Adi-Mundi, We Must Push On;LOF-146-U;Ground Unit;Force/Jedi/Republic;R/W;3 # 1 foil
+Kihraxz Heavy Fighter;SHD-118-U;Space Unit;Vehicle/Fighter;G;3
+Kijimi Patrollers;JTL-082-C;Space Unit;First Order/Vehicle/Fighter;G/B;2
 Kill Switch;LAW-127-C;Upgrade;Condition;U;0
-Kimogila Heavy Fighter;JTL-222-C;Space Unit;Y;2
+Kimogila Heavy Fighter;JTL-222-C;Space Unit;Underworld/Vehicle/Fighter;Y;2
 King Grakchawwaa, King of Kashyyyk;HMW-123-R;Ground Unit;Wookiee/Official;G/W;0
 King Katuunko, Great King of Toydaria;TS26-16-R;Ground Unit;Official;U/G;1
-Kino Loy, You Answer to Me;SEC-114-U;Ground Unit;G;3 # 1 hyperspace, 1 foil
+Kino Loy, You Answer to Me;SEC-114-U;Ground Unit;Fringe;G;3 # 1 hyperspace, 1 foil
+# Done through here
 Kintan Intimidator;SHD-183-C/IC27-137-C;Ground Unit;Underworld;Y/B;3
 Kit Fisto's Aethersprite, Good Hunting;LOF-147-R;Space Unit;R/W;0
 Kit Fisto, Focused Jedi Master;LOF-011-C;Leader;R/W;1
@@ -1306,7 +1306,7 @@ Lepi Lookout;LAW-038-C;Ground Unit;Underworld;U/G;0
 Let the Wookiee Win;SHD-205-R;Event;Y/W;0
 Let's Call It War;SEC-180-C;Event;R;3 # 1 foil
 Let's Talk;SEC-131-L;Event;G;0
-Lethal Crackdown;TWI-041-U;Event;B/U;0
+Lethal Crackdown;TWI-041-U/IC27-030-U;Event;Tactic;B/U;0
 Level 1313;TWI-029-C;Base;Y;1 # 1 hyperspace
 Liberated by Darkness;LOF-189-R;Event;Y/B;1
 Liberated Slaves;SHD-200-C;Ground Unit;Y/W;3
@@ -2466,19 +2466,15 @@ Moff Gideon, Cold Calling;IC27-022-U;Ground Unit;Imperial/Official;U/B;0
 Grand Admiral Thrawn, Listen to Me Carefully;IC27-024-R;Ground Unit;Imperial/Official;U/B;0
 Darth Sidious, Move Against the Jedi;IC27-026-R;Ground Unit;Force/Separatist/Sith;U/B;0
 # IC27-027 missing
-# IC27-028 missing
-# IC27-029 missing
-# IC27-030 missing
-# IC27-031 missing
-# IC27-032 missing
-# IC27-033 missing
-Obi-Wan's Interceptor, Nothing Too Fancy;IC27-034-U;Space Unit;Jedi/Republic/Vehicle/Fighter;U/W;0
-# IC27-035 missing
-# IC27-036 missing
-# IC27-037 missing
-Admiral Holdo, We Are The Spark;IC27-038-R;Ground Unit;Resistance/Official;U/W;0
-# IC27-039 missing
 
+Chimaera, Grand Admiral's Might;IC27-029-R;Space Unit;Imperial/Vehicle/Capital Ship;U/B;0
+BB-8, Frazzled Friend;IC27-031-R;Ground Unit;Resistance/Droid;U/W;0
+Kaydel Connix, Keep Going!;IC27-032-U;Ground Unit;Resistance;U/W;0
+Obi-Wan's Interceptor, Nothing Too Fancy;IC27-034-U;Space Unit;Jedi/Republic/Vehicle/Fighter;U/W;0
+Yoda, A Disturbing Puzzle;IC27-035-L;Ground Unit;Force/Jedi/Republic;U/W;0
+Finn, Stand and Fight;IC27-037-R;Ground Unit;Resistance;U/W;0
+Admiral Holdo, We Are The Spark;IC27-038-R;Ground Unit;Resistance/Official;U/W;0
+Ahsoka Tano, Not on My Death Watch;IC27-039-L;Ground Unit;Force/Jedi/Republic;U/W;0
 Rose Tico, In the Fight;IC27-040-U;Ground Unit;Resistance;U/W;0
 Captain Rex, Staunch Advocate;IC27-041-R;Ground Unit;Republic/Clone/Trooper;U/W;0
 Obi-Wan Kenobi, I Sense a Trap;IC27-042-L;Ground Unit;Force/Jedi/Republic;U/W;0
@@ -2564,3 +2560,5 @@ Thrawn's Legionnaire;SKY-044-U;Ground Unit;Imperial/Night/Undead/Trooper;U/B;0
 Albrekh, Sith Alchemist;SKY-046-R;Ground Unit;First Order/Sith;U/B;0
 Supporting UA-TT;SKY-049-S;Ground Unit;First Order/Vehicle/Walker;U/B;0
 Kylo Ren's Lightsaber, Watch Your Fingers;SKY-053-S;Upgrade;Item/Weapon/Lightsaber;U/B;0
+Anakin Skywalker, Small Fry;SKY-058-U;Ground Unit;Force;U/W;0
+Luke Skywalker, Like My Father Before Me;SKY-067-L;Ground Unit;Force/Jedi/Rebel;U/W;0
