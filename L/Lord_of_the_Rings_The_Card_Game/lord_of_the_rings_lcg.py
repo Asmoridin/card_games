@@ -1,5 +1,8 @@
 import csv
 from collections import Counter, defaultdict
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent / "Data"
 
 # ==========================================
 # 1. CANONICAL REFERENCE DATA
@@ -242,7 +245,7 @@ def generate_stats(clean_games):
             print(f"{pair}")
             print(f"   Record: {data['wins']}-{data['plays'] - data['wins']} ({win_rate:>5.1f}%) | Best Score: {best_score} | Avg Win Score: {avg_score}")
 
-if __name__ == "main":
-    games = parse_and_lint("lotr_lcg_log.csv")
+if __name__ == "__main__":
+    games = parse_and_lint(DATA_DIR / "Quest Results.txt")
     if games:
         generate_stats(games)

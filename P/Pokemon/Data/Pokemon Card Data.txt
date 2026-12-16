@@ -1974,6 +1974,7 @@ Magmar;Pokemon;Fire;80;;Collect|Steady Firebreathing;PAF 9 (Common);G;4;3
 Magmortar;Pokemon;Fire;140;;Flare|Volcanic Heat;PAF 10 (Rare);G;4;3
 Frigibax;Pokemon;Water;70;;Collect|Beat;PAF 17 (Common)/PAF 128 (Shiny Rare);G;4;0
 Atticus;Trainer;Supporter;;;;PAF 77 (Uncommon)/PRE 133 (Ultra Rare)/PRE 134 (Ultra Rare);G;4;0
+Technical Machine: Crisis Punch;Trainer;Pokemon Tool;;;;PAF 90 (Uncommon);G;4;0
 Iono;Trainer;Supporter;;;;PAL 185 (Uncommon)/PAL 254 (Ultra Rare)/PAL 269 (Special Illustration Rare)/PAF 80 (Uncommon)/PAF 237 (Special Illustration Rare)/SVP 124 (Promo);G;8;1
 Nest Ball;Trainer;Item;;;;Sun & Moon 123 (Uncommon)/Sun & Moon 158 (Rare Secret)/SVI 181 (Uncommon)/SVI 255 (Hyper Rare)/PAF 84 (Uncommon);G;8;6
 
@@ -2091,9 +2092,17 @@ Frogadier;Pokemon;Water;90;;Numbing Water;TWM 57 (Common);H;4;0
 Cramorant;Pokemon;Water;110;;Water Gun|Spit Shot;TWM 58 (Uncommon)/TWM 176 (Illustration Rare);H;4;0
 Finizen;Pokemon;Water;70;;Aqua Slash;TWM 59 (Common);H;4;0
 Palafin;Pokemon;Water;100;Zero to Hero;Wave Splash;TWM 60 (Uncommon);H;4;0
-
 Palafin ex;Pokemon;Water;340;Hero's Spirit;Giga Impact;TWM 61 (Double Rare)/TWM 193 (Ultra Rare)/SVP 126 (Promo)/PRE 151 (Special Illustration Rare);H;4;0
+Iron Bundle;Pokemon;Water;90;;Interjet;TWM 62 (Uncommon);H;4;0
+Walking Wake;Pokemon;Water;130;;Aurora Gain|Undulating Strike;TWM 63 (Rare);H;4;0
 Wellspring Mask Ogerpon ex;Pokemon;Water;210;;Sob|Torrential Pump;TWM 64 (Double Rare)/TWM 194 (Ultra Rare)/TWM 213 (Special Illustration Rare)/PRE 27 (Double Rare)/PRE 152 (Special Illustration Rare);H;4;0
+Zapdos;Pokemon;Lightning;120;;Thunder Wave|Thunderbolt;TWM 65 (Rare);H;4;0
+Shinx;Pokemon;Lightning;60;;Curiosity|Static Shock;TWM 66 (Common);H;4;0
+Luxio;Pokemon;Lightning;90;;Big Bite;TWM 67 (Common);H;4;0
+Luxray ex;Pokemon;Lightning;310;;Piercing Gaze|Volt Strike;TWM 68 (Double Rare)/TWM 195 (Ultra Rare);H;4;0
+Emolga;Pokemon;Lightning;60;;Sky Wave;TWM 69 (Common);H;4;0
+Helioptile;Pokemon;Lightning;60;;Collect|Static Shock;TWM 70 (Common);H;4;0
+
 Iron Thorns ex;Pokemon;Lightning;230;Initialization;Volt Cyclone;TWM 77 (Double Rare)/TWM 196 (Ultra Rare)/PRE 32 (Double Rare);H;4;0
 Clefairy;Pokemon;Psychic;60;;Moon Kick;TWM 78 (Common)/ASC 74 (Common);H;4;0
 Clefable;Pokemon;Psychic;120;;Metronome|Magical Shot;TWM 79 (Uncommon)/ASC 75 (Uncommon);H;4;0
@@ -2139,8 +2148,7 @@ Legacy Energy;Energy;Special Energy;;;;TWM 167 (ACE SPEC Rare);H;2;0
 # TWM 167-176 Last new card (done)
 # TWM 180 done
 # TWM 185-186 done
-# TWM 188-194 done
-# TWM 196 done
+# TWM 188-196 done
 # TWM 198-200 done
 # TWM 202 done
 # TWM 204-207 done
