@@ -31,6 +31,7 @@ Cut the Strings;Ready Spell;Ceremonial;Master Set;3
 Deep Freeze;Alteration;Natural;The Frostdale Giants;3
 Dispel;Action;;The Roaring Rose;3
 Dread Wraith;Conjuration;;The Children of Blackcloud;2
+Emperor Lion;Conjuration;;The Law of Lions;1
 Empower;Ready Spell;Natural/Sympathy;Master Set;3
 Enchanted Violinist;Ally;Charm;Master Set;3
 Expand Energy;Action;Basic;Master Set;3
@@ -51,7 +52,9 @@ Gilder;Conjuration;;Master Set;2
 Glow Finch;Conjuration;Leo Sunshadow;The Roaring Rose;1
 Golden Veil;Reaction;Charm;Master Set;3;Chained
 Hammer Knight;Ally;Ceremonial/Nature;Master Set;3
+Heal;Action;Divine;The Law of Lions;3
 Hidden Power;Action;Illusion;Master Set;3
+Holy Knight;Ally;Divine;The Law of Lions;3
 Hypnotize;Ready;Charm;Master Set;3;Chained
 Ice Buff;Conjuration;Rin Northfell;The Frostdale Giants;5
 Ice Golem;Conjuration;;The Frostdale Giants;3
@@ -59,23 +62,28 @@ Ice Trap;Reaction;Natural;The Frostdale Giants;3
 Iron Rhino;Conjuration;;Master Set;1
 Iron Worker;Ally;Basic;Master Set;3
 Jessa Na Ni;Phoenixborn;;Master Set;1
+Law of Assurance;Ready;Divine;The Law of Lions;3
+Law of Sight;Ready;Divine;The Law of Lions;3
 Leo Sunshadow;Phoenixborn;;The Roaring Rose;1
 Living Doll;Ally;Ceremonial;Master Set;3
 Maeoni Viper;Phoenixborn;;Master Set;1
 Masked Wolf;Conjuration;Noah Redmoon;Master Set;5
 Massive Growth;Alteration;Natural;Master Set;3
 Memory Theft;Ready;Charm;The Roaring Rose;3
+Meteor;Action;Divine;The Law of Lions;3
 Mind Probe;Action;Charm;The Roaring Rose;3
 Mist Spirit;Conjuration;;Master Set;10
 Mist Typhoon;Action;Illusion/Natural;Master Set;3
 Molten Gold;Action;Natural;Master Set;3
 Nightshade Swallow;Conjuration;;The Roaring Rose;2
 Noah Redmoon;Phoenixborn;;Master Set;1
+Odette Diamondcrest;Phoenixborn;;The Law of Lions;1
 One Hundred Blades;Action;Coal Roarkwin;Master Set;3
 Open Memories;Action;Charm;Master Set;3
 Orchid Dove;Conjuration;;The Roaring Rose;3
 Out of the Mist;Action;Illusion/Natural;Master Set;3
 Particle Shield;Reaction;Illusion;The Duchess of Deception;3
+Power Through;Alteration;Divine;The Law of Lions;3
 Purge;Ready;Charm;Master Set;3
 Redirect;Reaction;Charm;Master Set;3
 Reflections in the Water;Alteration;Illusion/Time;Master Set;3
@@ -95,6 +103,7 @@ Secret Door;Ready;Illusion;The Duchess of Deception;3
 Shadow Hound;Conjuration;;The Duchess of Deception;2
 Shadow Spirit;Conjuration;;The Duchess of Deception;3
 Shadow Strike;Reaction;Illusion;Master Set;3
+Shield Mage;Ally;Divine;The Law of Lions;3
 Shifting Mist;Ready;Illusion;Master Set;3
 Silver Snake;Conjuration;Maeoni Viper;Master Set;1
 Sleeping Widow;Conjuration;;Master Set;6
@@ -108,6 +117,7 @@ Summon Blood Puppet;Ready;Ceremonial;Master Set;3
 Summon Blue Jaguar;Ready;Aradel Summergaard;Master Set;3
 Summon Butterfly Monk;Ready;Natural;Master Set;3
 Summon Dread Wraith;Ready;Ceremonial;The Children of Blackcloud;3
+Summon Emperor Lion;Ready;Divine;The Law of Lions;3
 Summon False Demon;Ready;Illusion;Master Set;3
 Summon Frostback Bear;Ready;Natural;The Frostdale Giants;3
 Summon Glider;Ready;Charm/Natural;Master Set;3
@@ -123,6 +133,8 @@ Summon Shadow Spirit;Ready;Illusion;The Duchess of Deception;3
 Summon Silver Snake;Ready;Charm/Natural/Maeoni Viper;Master Set;3
 Summon Sleeping Widows;Reaction;Ceremonial;Master Set;3
 Summon Three-Eyed Owl;Ready;Charm;Master Set;3
+Summon Winged Lioness;Ready;Divine;The Law of Lions;3
+Sword of Virtue;Action;Odette Diamondcrest;The Law of Lions;3
 Sympathy Pain;Reaction;Charm/Sympathy;Master Set;3
 Three-Eyed Owl;Conjuration;;Master Set;2
 To Shadows;Action;Illusion;The Duchess of Deception;3
@@ -130,16 +142,18 @@ Transfer;Action;Charm;Master Set;3
 Undying Heart;Alteration;Charm;Master Set;3
 Vanish;Reaction;Illusion;The Duchess of Deception;3
 Victoria Glassfire;Phoenixborn;Illusion;The Duchess of Deception;1
-Emperor Lion;Conjuration;;The Law of Lions;1
-Heal;Action;Divine;The Law of Lions;3
-Holy Knight;Ally;Divine;The Law of Lions;3
-Law of Assurance;Ready;Divine;The Law of Lions;3
-Law of Sight;Ready;Divine;The Law of Lions;3
-Meteor;Action;Divine;The Law of Lions;3
-Odette Diamondcrest;Phoenixborn;;The Law of Lions;1
-Power Through;Alteration;Divine;The Law of Lions;3
-Shield Mage;Ally;Divine;The Law of Lions;3
-Summon Emperor Lion;Ready;Divine;The Law of Lions;3
-Summon Winged Lioness;Ready;Divine;The Law of Lions;3
-Sword of Virtue;Action;Odette Diamondcrest;The Law of Lions;3
 Winged Lioness;Conjuration;;The Law of Lions;4
+Crescendo;Reaction;Sympathy;The Song of Soaksend;3
+Encore;Action;Namine Hymntide;The Song of Soaksend;3
+Flute Mage;Ally;Sympathy;The Song of Soaksend;3
+Guilt Link;Ready;Sympathy;The Song of Soaksend;3
+Magic Syphon;Ready;Sympathy;The Song of Soaksend;3
+Namine Hymntide;Phoenixborn;Sympathy;The Song of Soaksend;1
+River Skald;Ally;Sympathy;The Song of Soaksend;3
+Salamander Monk;Conjuration;;The Song of Soaksend;2
+Salamander Monk Spirit;Conjuration;;The Song of Soaksend;2
+Shatter Pulse;Reaction;Sympathy;The Song of Soaksend;3
+Squall Stallion;Conjuration;;The Song of Soaksend;2
+String Mage;Ally;Sympathy;The Song of Soaksend;3
+Summon Salamander Monk;Ready;Sympathy;The Song of Soaksend;3
+Summon Squall Stallion;Ready;Sympathy;The Song of Soaksend;3
