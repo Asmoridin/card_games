@@ -347,6 +347,7 @@ Calondon;Ship;Non-Aligned;All Good Things;772,8408,8449;;2;0
 Camp Khitomer;Time Location;;The Motion Pictures/Virtual Promos;773,4096,7217;;2;0
 Camping Trip;Mission;Planet;Deep Space 9;774;;2;0
 Canar;Artifact;;Q Continuum;775;;2;1
+Captain B'Etor;Personnel;Klingon;Life From Lifelessness;3436,4795;;2;2
 Captain Bashir;Personnel;Federation;Mirror, Mirror;776,4837;;2;1
 Captain Chakotay;Personnel;Non-Aligned;The Borg;777;;2;0
 Captain Chekov;Personnel;Federation;Star Trek 60: The Diamond Anniversary Collection;8571;;2;0
@@ -354,6 +355,7 @@ Captain Dax;Personnel;Federation;Mirror, Mirror;778,4838;;2;1
 Captain Kang;Personnel;Klingon;The Motion Pictures;779,7218;;2;0
 Captain Kirk;Personnel;Federation;The Dominion/The Trouble with Tribbles;780,3117;;2;1
 Captain Koloth;Personnel;Klingon;The Trouble with Tribbles/Virtual Promos;781,5748;;2;0
+Captain Lursa;Personnel;Klingon;Crossover;4782;;4;4
 Captain Pike;Personnel;Federation;Dramatis Personae;8380;;2;0
 Captain Proton;Personnel;Non-Aligned;Holodeck Adventures;782;;2;0
 Captain Spock;Personnel;Federation;The Motion Pictures;783,7219;;2;0
@@ -1354,7 +1356,7 @@ Koret'alak;Personnel;Dominion;The Dominion;238;;4;1
 Korinas;Personnel;Cardassian;Deep Space 9;1554;;2;0
 Koroth;Personnel;Klingon;Premiere;1555,6183,6546,6909,7831,8195;;2;0
 Korris;Personnel;Klingon;Premiere;1556,6184,6547,6910,7832,8196;;2;0
-Korvek;Personnel;Klingon;Mirror, Mirror;239,4859;;4;0
+Korvek;Personnel;Klingon;Mirror, Mirror;239,4859;;4;4
 Koth;Personnel;Klingon;The Motion Pictures;1557,7273;;2;0
 Kotran Pa'Dar;Personnel;Cardassian;Deep Space 9;1558;;2;0
 Kova Tholl;Personnel;Non-Aligned;Q Continuum;1559;;2;0
@@ -1382,7 +1384,7 @@ Kurak;Personnel;Klingon;Premiere;1578,4069,6188,6914,7836,8200;;2;0
 Kurlan Naiskos;Artifact;;Premiere;1579,3535,6189,6552,6915,7837,8201;;2;2
 Kurn;Personnel;Klingon;Premiere/Reflections/Virtual Promos;1580,3615,6190,6553,6916,7838,8202,8351;;2;0
 Kurros;Personnel;Non-Aligned;Voyager;1581;;2;0
-L'Kor;Personnel;Klingon;Premiere;1618,6194,6557,6920,7842,8206;;2;0
+L'Kor;Personnel;Klingon;Premiere;1618,6194,6557,6920,7842,8206;;2;0 # needs errata
 La Forge Impersonator;Personnel;Romulan;Blaze of Glory;1583,7075;;2;0
 La Forge Maneuver;Interrupt;;Alternate Universe;1584;;4;4
 Lack of Preparation;Dilemma;Dual;First Contact/Voyager/Homefront VI/Trouble with Tribbles Starter Decks/Tournament Foils;1585,1586,4683,5256,5661;;4;0
@@ -1442,7 +1444,7 @@ Loran;Personnel;Kazon;Voyager;1627;;2;2
 Lore Returns;Event;;Premiere;1629,6196,6559,6922,7844,8208;;4;0 # needs errata
 Lore's Fingernail;Event;;Premiere;1630,6197,6560,6923,7845,8209;;4;0 # needs errata
 Lore;Personnel;Non-Aligned;Fajo Collection/Virtual Promos;1628,4498;;2;0 # Needs errata
-Loreva;Personnel;Klingon;Mirror, Mirror;251,4860;;4;0
+Loreva;Personnel;Klingon;Mirror, Mirror;251,4860;;4;4
 Losarus;Personnel;Vidiian;Voyager;252;;4;0
 Loss of Orbital Stability;Interrupt;;Premiere;1631,6198,6561,6924,7846,8210;;4;0 # needs errata
 Lovok Founder;Personnel;Dominion;The Dominion/Virtual Promos;1633,4600;;2;0
@@ -1518,7 +1520,7 @@ Marlena Moreau;Personnel;Federation;Mirror, Mirror;1689,4849;;2;1
 Marouk;Personnel;Non-Aligned;Q Continuum;1690;;2;0
 Martia;Personnel;Non-Aligned;The Motion Pictures;1691,7281;;2;0
 Martok Founder;Personnel;Dominion;The Dominion;1693;;2;0
-Martok;Personnel;Klingon;The Dominion/Reflections/Virtual Promos;1692,3571,4601;;2;0
+Martok;Personnel;Klingon;The Dominion/Reflections/Virtual Promos;1692,3571,4601;;3;2 # have 2 DOM
 Martus Mazur;Personnel;Non-Aligned;Deep Space 9;1694;;2;0
 Mas'ud;Personnel;Non-Aligned;The Motion Pictures;263,7194;;4;0
 Masaka Transformations;Event;;Premiere/Homefront II/Tournament Foils;1695,3864,5662,6202,6565,6928,7850,8214;;4;0 # Needs errata
@@ -1587,7 +1589,7 @@ Mission Fatigue;Dilemma;Dual;The Dominion;1744;;4;0 # needs errata
 Mitchell;Personnel;Federation;Voyager;1745;;2;1
 Mobile Holo-Emitter;Equipment;;Voyager;1746;;4;2
 Modern Major-General;Event;;Star Trek 60: The Diamond Anniversary Collection;8550;;4;0
-Mogh;Personnel;Klingon;Introductory 2-Player Game;1747;;2;0
+Mogh;Personnel;Klingon;Introductory 2-Player Game;1747;;2;2
 Mona Lisa;Artifact;;Q Continuum;1748;;2;1
 Mona Luvsitt;Personnel;Non-Aligned;Holodeck Adventures;1749;;2;0
 Mondor;Ship;Non-Aligned;The Trouble with Tribbles;1750;;2;0
@@ -1595,8 +1597,8 @@ Montana Missile Complex;Time Location;;First Contact;641,3628;;2;0
 Montgomery Scott;Personnel;Federation;Alternate Universe/Trouble with Tribbles Starter Decks/Warp Pack;642,5263,7169;;2;2
 Mopak;Personnel;Romulan;Blaze of Glory;273;;4;0
 Mora Pol;Personnel;Bajoran;Deep Space 9;643;;2;0
-Morag;Personnel;Klingon;Premiere;644,6054,6417,6780,7702,8066;;2;0
-Morak;Personnel;Klingon;The Borg;645;;2;0
+Morag;Personnel;Klingon;Premiere;644,6054,6417,6780,7702,8066;;2;0 # needs errata
+Morak;Personnel;Klingon;The Borg;645;;2;2
 Mordoc;Personnel;Ferengi;The Trouble with Tribbles;274;;4;4
 Mordock;Personnel;Federation;Q Continuum;646;;2;2
 Morgan Bateson;Personnel;Federation;Premiere;647,6055,6418,6781,7703,8067;;2;0 # needs errata
@@ -1699,7 +1701,9 @@ Nor;Facility;Cardassian;Deep Space 9;1802;;4;4
 Norah Satie;Personnel;Federation;Premiere;1803,6223,6586,6949,7871,8235;;2;0 # needs errata
 Now Wait Just a Damn Minute!;Interrupt;;Star Trek 60: The Diamond Anniversary Collection;8560;;4;0
 Now Would Be a Good Time;Dilemma;Planet;The Motion Pictures/Homefront;1804,3497,7286;;4;0 # need errata
-Nu'Daq;Personnel;Klingon;Premiere;1805,6224,6587,6950,7872,8236;;2;0
+Nu'Daq (Homefront II);Personnel;Klingon;Homefront II;3892;;4;4
+Nu'Daq;Personnel;Klingon;Premiere;1805,6224,6587,6950,7872,8236;;2;0 # needs errata
+Nu'Tal;Personnel;Klingon;Crossover;4783;;4;4
 Nucleate Genetic Material;Mission;Planet;To the Journey;8502;;2;0
 Null Space;Dilemma;Space;Premiere;1806,6225,6588,6951,7873;;4;0 # NEeds errata
 Nunk;Personnel;Ferengi;The Borg;1807;;2;2
@@ -1897,7 +1901,7 @@ Quantum Singularity Lifeforms;Dilemma;Space;Alternate Universe/Virtual Promos;19
 Quantum Slipstream Drive;Event;;The Borg;1935;;10;10
 Quantum Torpedo;Tactic;;Blaze of Glory/BaH!;1936,3725;;10;0
 Quark Son of Keldar;Personnel;Ferengi;Identity Crisis;3060;1938;3;0 # needs errata
-Quark Son of Keldar;Personnel;Klingon;Blaze of Glory/First Anthology;1938,3084;3060;2;0
+Quark Son of Keldar;Personnel;Klingon;Blaze of Glory/First Anthology;1938,3084;3060;2;1
 Quark's Bar;Site;;Rules of Acquisition/Homefront V/Virtual Promos;1939,4475,5501;;2;0
 Quark's Isolinear Rods;Incident;;Rules of Acquisition/Virtual Promos;1940,3841;;4;1 # have 1 RoA
 Quark's Treasure;Ship;Ferengi;Rules of Acquisition;1941;;2;0
@@ -1946,7 +1950,8 @@ Reflection Therapy;Objective;;Official Tournament Sealed Deck/Homefront VI;1969,
 Refuse Immigration;Mission;Space;Deep Space 9;1970;;2;0
 Regency 1;Ship;Klingon;Mirror, Mirror/Borderless Promos;1971,4875,5596;;2;0
 Regenerate;Event;;First Contact/Reflections/Homefront III;1972,3542,4104;;5;4 # have 4 HF3
-Regent Worf;Personnel;Klingon;Mirror, Mirror/Virtual Promos;1973,4794;;2;0
+Regent Worf (Crossover);Personnel;Klingon;Crossover;4756;;4;4
+Regent Worf;Personnel;Klingon;Mirror, Mirror/Virtual Promos;1973,4794;;2;1 # have 1 MM
 Regina Barthalomew;Personnel;Non-Aligned;Holodeck Adventures;1974;;2;0
 Reginald Barclay (First Contact);Personnel;Federation;First Contact;1977;;2;0
 Reginald Barclay (The Borg);Personnel;Federation;The Borg/Virtual Promos;1976,4570;;2;1 # have 1 BORG
@@ -2012,7 +2017,7 @@ Ril;Personnel;Kazon;Voyager;321;;4;2
 Riley Frazier;Personnel;Federation;The Borg;2027;2026;2;2
 Riley Frazier;Personnel;Non-Aligned;The Borg;2026;2027;2;0
 Rinnak Pire;Personnel;Bajoran;Deep Space 9;322;;4;0
-Rinox;Personnel;Klingon;Mirror, Mirror;2028;;2;0
+Rinox;Personnel;Klingon;Mirror, Mirror;2028;;2;2
 Rionoj;Personnel;Non-Aligned;Deep Space 9;323;;4;0
 Risa Shore Leave;Mission;Planet;Alternate Universe/Virtual Promos;2029,5052;;3;2 # have 2 AU
 Rishon Uxbridge;Event;;Alternate Universe;2030;;4;4
@@ -2043,7 +2048,7 @@ Ru'afo;Personnel;Non-Aligned;The Motion Pictures/Virtual Promos;1034,3847,7242;;
 Rudolph Ransom;Personnel;Federation;Voyager;1035;1036;2;0
 Rudolph Ransom;Personnel;Non-Aligned;Voyager;1036;1035;2;0
 Ruk;Personnel;Non-Aligned;Mirror, Mirror;1037;;2;0
-Rukor;Personnel;Klingon;Mirror, Mirror;327,4861;;4;0
+Rukor;Personnel;Klingon;Mirror, Mirror;327,4861;;4;4
 Rulat;Personnel;Kazon;Holodeck Adventures;1038;;2;0
 Rules of Obedience;Dilemma;Dual;Crossover;4725;;4;4
 Runabout Search;Mission;Dual;Rules of Acquisition;1039;;2;2
@@ -2278,13 +2283,13 @@ Sybok;Personnel;Non-Aligned;The Motion Pictures;2203,7297;;2;0
 Symbiont Diagnosis;Mission;Planet;Deep Space 9;2204;;2;0
 System 5 Disruptors;Event;;Deep Space 9/Reflections;2205,3598;;4;1
 System-Wide Cascade Failure;Dilemma;Dual;Q Continuum;2206;;4;1
-T'Greth;Personnel;Klingon;The Borg;2235;;2;0
+T'Greth;Personnel;Klingon;The Borg;2235;;2;2
 T'Lara;Personnel;Federation;Homefront III;4115;;4;4
 T'Lor;Personnel;Federation;Deep Space 9;399;;4;0
 T'Mir;Personnel;Vulcan;Dramatis Personae;8389;;2;0
 T'Pan;Personnel;Federation;Premiere;2319,6301,6664,7027,7949,8313;;2;0 # needs errata
 T'Shanik;Personnel;Federation;Q Continuum;2358;;2;2
-T'Vor;Personnel;Klingon;Mirror, Mirror;403,4862;;4;0
+T'Vor;Personnel;Klingon;Mirror, Mirror;403,4862;;4;4
 Taar;Personnel;Ferengi;Rules of Acquisition/Coming of Age;372;;4;2
 Tabor;Personnel;Bajoran;Voyager;2207;2208;2;0
 Tabor;Personnel;Federation;Voyager;2208;2207;2;0
@@ -2313,7 +2318,7 @@ Tanis;Personnel;Non-Aligned;Voyager;670;;2;0
 Tantalus Field;Artifact;;Mirror, Mirror;671;;2;2
 Tarchannen Study;Mission;Dual;Q Continuum;672;;2;1
 Tarellian Plague Ship;Dilemma;Space;Premiere;673,5644,6060,6423,6786,7708;;4;0 # Needs errata
-Targ;Personnel;Klingon;Alternate Universe;380;;4;0
+Targ;Personnel;Klingon;Alternate Universe;380;;4;4
 Target Engines;Tactic;;Blaze of Glory/BaH!;674,3730;;10;0
 Target Shields;Tactic;;Blaze of Glory/BaH!;675,3731;;10;0
 Target These Coordinates;Tactic;;Blaze of Glory/BaH!;676,3732;;10;0
@@ -2337,7 +2342,7 @@ Telak;Personnel;Romulan;Q Continuum/Virtual Promos;2215,5810;;2;0
 Telari;Personnel;Vidiian;Voyager;386;;4;0
 Telepathic Alien Kidnappers;Event;;Premiere;2216,6284,6647,7010,7932,8296;;4;0 # needs errata
 Telle;Personnel;Cardassian;The Dominion/Virtual Promos;387,5809;;4;1
-Telok;Personnel;Klingon;Mirror, Mirror;2217,4863;;2;0
+Telok;Personnel;Klingon;Mirror, Mirror;2217,4863;;2;2
 Temo'Zuma;Personnel;Dominion;The Dominion;388;;4;1
 Temporal Benefactor;Doorway;;Cold Front;5288;;4;4
 Temporal Causality Loop;Dilemma;Space;Premiere;2218,6285,6648,7011,7933;;4;0 # Needs errata
@@ -2409,12 +2414,16 @@ The Intendant;Personnel;Bajoran;Mirror, Mirror/Virtual Promos;2267,4883;;2;0
 The Issue is Patriotism;Q Interrupt;;Q Continuum;2268;;4;0 # needs errata
 The Juggler;Interrupt;;Premiere/Referee Reprints;2269,3111,6290,6653,7016,7938,8302;;4;4
 The Kazon Collective;Incident;;Voyager;2270;;4;4
+The Line Must Be Drawn Here;Event;;First Contact;2271;;4;0
 The Mask of Korgano;Event;;Alternate Universe;2272;;4;4
 The Naked Truth;Q Interrupt;;Q Continuum;2273;;4;0 # needs errata
+The Needs of the Many ...;Interrupt;;The Motion Pictures;2274,7300;;4;0
 The Next Emanation;Event;;Voyager;2275;;4;4
 The Nexus;Doorway;;The Motion Pictures/Homefront III;2276,4099,7301;;4;0 # needs errata
+The Pendari Champion;Personnel;Non-Aligned/Virtual Promos;Voyager;2277,3906;;2;0
 The Phage;Interrupt;;Voyager;2278;;4;4
 The Power;Interrupt;;Voyager;2279;;4;4
+The President of Earth;Personnel;Non-Aligned;Holodeck Adventures;2280;;2;0
 The Regent's Flagship;Incident;;Crossover;4744;;4;4
 The Sheliak;Dilemma;Planet;Q Continuum;2281;;4;4
 The Siege of AR-558;Mission;Planet;Homefront IV;4281;;2;2
@@ -2442,7 +2451,7 @@ Thomas Paris;Personnel;Non-Aligned;Mirror, Mirror/First Anthology;1050,3085;;2;0
 Thomas Riker;Personnel;Federation;Premiere;1051,6093,6456,6819,7741,8105;;2;2
 Thompson;Personnel;Federation;Voyager;396;397;4;0
 Thompson;Personnel;Non-Aligned;Voyager;397;396;4;0
-Thopok;Personnel;Klingon;The Trouble with Tribbles;1052;;2;0
+Thopok;Personnel;Klingon;The Trouble with Tribbles;1052;;2;2
 Thot Gor;Personnel;Dominion;The Trouble with Tribbles;1053;;2;1
 Thot Pran;Personnel;Dominion;The Trouble with Tribbles;1054;;2;2
 Thought Fire;Dilemma;Dual;Alternate Universe;1055;;4;4
@@ -2463,11 +2472,14 @@ Tom Paris;Personnel;Federation;Voyager;2302;;2;1
 Tomalak of Borg;Personnel;Borg;Enhanced First Contact;2304;;7;7
 Tomalak;Personnel;Romulan;Premiere/Virtual Promos;2303,4892,6295,6658,7021,7943;;2;1
 Tomek;Personnel;Romulan;Premiere;400,6024,6387,6750,7672;;4;2
+Toq;Personnel;Klingon;Premiere;2308,6296,6659,7022,7944,8308;;2;0 # needs errata
 Tora Ziyal;Personnel;Bajoran;Identity Crisis;3063;2309;2;2
 Tora Ziyal;Personnel;Cardassian;Deep Space 9;2309;3063;2;1
+Torak;Personnel;Klingon;Premiere;2310,6297,6660,7023,7945,8309;;2;0 # needs errata
+Toral;Personnel;Klingon;Premiere;2311,6298,6661,7024,7946,8310;;2;0 # needs errata
 Toran (Homefront II);Personnel;Cardassian;Homefront II;3881;;4;4
 Toreth;Personnel;Romulan;Premiere;2313,3617,6299,6662,7025,7947,8311;;2;0 # Needs remastered correction
-Torin;Personnel;Klingon;Premiere;401,6025,6388,6751,7673,8037;;4;0
+Torin;Personnel;Klingon;Premiere;401,6025,6388,6751,7673,8037;;4;0 # needs errata
 Tower of Commerce;Facility;Ferengi;Rules of Acquisition/Homefront;2317,3512;;3;3
 Tox Uthat;Artifact;;Premiere;2318,6300,6663,7026,7948,8312;;2;2
 Trabe Grenade;Dilemma;Planet;Voyager;2323;;4;4
@@ -2497,6 +2509,7 @@ Trilithium Weapon Control PADD;Equipment;;Homefront III;4102;;4;4
 Trust Me;Q Event;;Q Continuum;2357;;4;4
 Tsiolkovsky Infection;Dilemma;Space;Premiere;2360,6307,6670,7033,7955;;4;0 # needs errata
 Tulaberry Wine Negotiations;Mission;Planet;Rules of Acquisition;2362;;2;2
+Tumek;Personnel;Klingon;The Trouble with Tribbles;2363;;2;2
 Turanj;Personnel;Hirogen;The Borg/Virtual Promos;2364,7322;;3;2 # have 2 BORG
 Tuvok Founder;Personnel;Dominion;Star Trek 60: The Diamond Anniversary Collection;8569;;2;0
 Tuvok;Personnel;Federation;Voyager/Virtual Promos;2366,4499;;2;1
@@ -2542,15 +2555,16 @@ Uri'lash;Personnel;Ferengi;All Good Things;34;;4;0
 Utilize Abandoned Network II;Mission;Space;To the Journey;8513,8514;;2;0
 V'Ger;Dilemma;Space;The Motion Pictures/Virtual Promos;2427,4253,7313;;4;2 # have two VP
 Vacuum-Desiccated Remains;Interrupt;;Rules of Acquisition;2411;;4;4
+Vagh;Personnel;Klingon;Premiere;2412,6315,6678,7041,7963,8327;;2;0 # needs errata
 Valek;Personnel;Kazon;Voyager;2414;;2;2
 Varat'idan;Personnel;Dominion;The Trouble with Tribbles;35;;4;4
 Varel;Personnel;Romulan;Premiere;36,5974,6337,6700,7622;;4;2
 Varon-T Disruptor;Artifact;;Premiere;2419,6316,6679,7042,7964,8328;;2;2
-Vartoq;Personnel;Klingon;Mirror, Mirror;37,4864;;4;0
+Vartoq;Personnel;Klingon;Mirror, Mirror;37,4864;;4;4
 Vash;Personnel;Federation;Premiere;2420,6317,6680,7043,7965,8329;;2;0 # needs errata
 Vedek Dax;Personnel;Bajoran;Second Anthology/Virtual Promos;2421,5735;;2;1 # have 1 2A
 Vedek Sorad;Personnel;Bajoran;Deep Space 9;38,4412;;4;0
-Vekma;Personnel;Klingon;Premiere/Trouble with Tribbles Starter Decks;39,4070,5975,6338,6701,7101,7623;;4;0
+Vekma;Personnel;Klingon;Premiere/Trouble with Tribbles Starter Decks;39,4070,5975,6338,6701,7101,7623;;5;0 # needs errata
 Vekor;Personnel;Non-Aligned;Premiere/Trouble with Tribbles Starter Decks;407,4074,5272,6026,6389,6752,7674,8038;;4;1
 Venatic Hunter;Ship;Hirogen;The Borg;408;;4;4
 Verify Evidence;Mission;Space;Deep Space 9/Homefront IV;2425,4288;;3;2 # have 2 HF4
@@ -2634,16 +2648,13 @@ Zetal;Personnel;Klingon;Blaze of Glory;472;;4;0
 Zibalian Transport;Ship;Non-Aligned;Premiere;473,6035,6398,6761,7683,8047;;4;0
 Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 
-# Done through card 2270
-#2272-2273
-#2275-2276
-#2278-2279
+# Done through card 2280
 #2281-2282
 #2286-2287
 #2289-2290
 #2293
 #2298-2304
-#2309
+#2308-2311
 #2317-2319
 #2323
 #2325
@@ -2655,8 +2666,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #2352-2354
 #2357-2358
 #2360
-#2362
-#2364
+#2362-2364
 #2366-2371
 #2377
 #2379
@@ -2666,7 +2676,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #2397
 #2400-2401
 #2408-2409
-#2411
+#2411-2412
 #2414
 #2419-2421
 #2425
@@ -2699,6 +2709,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #3403-3405
 #3407
 #3418
+#3436
 #3438
 #3440
 #3475-3481
@@ -2722,10 +2733,11 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #3753
 #3760
 #3766
-#3838-3891
+#3838-3892
 #3897
 #3900
 #3902
+#3906
 #3913
 #3926-3937
 #3958-3959
@@ -2780,12 +2792,11 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #4689-4692
 #4695-4707
 #4711-4713
-#4716-4755
+#4716-4756
 #4758-4765
-#4767-4781
+#4767-4783
 #4790-4791
-#4794
-#4796
+#4794-4796
 #4798-4806
 #4808
 #4810-4818
@@ -2868,29 +2879,22 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #5899-5918
 #5966-6211
 #6212-6287
-#6289-6295
-#6299-6314
-#6316-6460
+#6289-6460
 #6464-6550
 #6552-6650
-#6652-6658
-#6662-6677
-#6679-6687
+#6652-6687
 #6690-6787
 #6688-6689
 #6788-6821
 #6823-7013
-#7015-7021
-#7025-7040
-#7042-7058
+#7015-7058
 #7060-7077
 #7095-7096
 #7098-7142
 #7144-7161
 #7164-7166
 #7168-7180
-#7182-7299
-#7301
+#7182-7301
 #7307
 #7313
 #7315
@@ -2912,9 +2916,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #7766-7793
 #7795-7806
 #7808-7935
-#7937-7943
-#7947-7962
-#7964-7975
+#7937-7975
 #7981
 #7983-7985
 #7991
@@ -2956,9 +2958,8 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #8296
 #8298-8299
 #8301-8305
-#8311-8318
-#8321-8326
-#8328-8339
+#8308-8318
+#8321-8339
 #8341
 #8344
 #8346

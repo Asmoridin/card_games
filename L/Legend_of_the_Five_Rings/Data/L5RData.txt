@@ -5634,6 +5634,14 @@ Fushiki no Oni;Personality;Unaligned;Training Grounds (Fixed)/Diamond Edition (C
 Fushiki no Oni;Personality;Unaligned;Twenty Festivals (Uncommon);A Brother's Destiny (Twenty Festivals);3;0
 Fushiki no Oni;Personality;Unaligned;Twenty Festivals (Uncommon);War of the Seals (Onyx Edition);3;0
 Fushin;Personality;Unaligned;Hidden City (Rare);Rain of Blood (Diamond);1;0
+Fuyuzare;Personality;Spider;Promotional–Samurai (Promo);Race for the Throne (Samurai);1;0
+Gagoze no Oni;Personality;Unaligned;Stronger Than Steel (Common);Race for the Throne (Samurai);3;0
+Gaheris no Shiryo;Ancestor;Unicorn;Broken Blades (Rare);Four Winds (Gold);1;0
+Gaijin Mercenaries;Follower;;Imperial Edition (Rare)/Emerald Edition (Rare)/Obsidian Edition (Rare);Clan Wars (Imperial);3;0
+Gaijin Merchant;Follower;;Time of the Void (Uncommon);Clan Wars (Imperial);3;0
+Gaijin Utensil;Item;;Stronger Than Steel (Common);Race for the Throne (Samurai);3;0
+Gaijin Writings;Item;;Test of Enlightenment (Fixed);Age of Enlightenment (Lotus);1;0
+Gaijutsu no Shiryo;Ancestor;Dragon;An Oni's Fury (Rare);Four Winds (Gold);1;0
 Gaining Advantage;Event;;Embers of War (Rare);Age of Conquest (Emperor);1;0
 Gaining Experience;Strategy;;Promotional–Celestial (Promo);Age of Conquest (Emperor);3;0
 Gaining Experience;Strategy;;Promotional–Celestial (Promo);Destroyer War (Celestial);3;0
@@ -9808,6 +9816,7 @@ The Way of Earth;Strategy;;Anvil of Despair (Uncommon);Clan Wars (Imperial);3;0
 The Way of Fire;Strategy;;Anvil of Despair (Uncommon);Clan Wars (Imperial);3;0
 The Way of the Black Watch;Strategy;;Gates of Tengoku (Fixed);Shattered Empire;3;0
 The Way of the Tsukai-sagasu;Strategy;;Gates of Tengoku (Fixed);Shattered Empire;3;0
+The Way of Water;Strategy;;Anvil of Despair (Uncommon);Clan Wars (Imperial);3;0
 The Western Wastes;Strategy;;Rise of Jigoku (Fixed);Shattered Empire;3;0
 The Western Wastes;Strategy;;Rise of Jigoku (Fixed);War of the Seals (Onyx Edition);3;0
 The White Tower;Stronghold;Crab;Three Dynasties (Fixed);Three Dynasties;1;0
@@ -10267,6 +10276,7 @@ Utaku Tayoi;Personality;Unicorn;Rise of the Shogun (Common);Age of Enlightenment
 Utaku Tayoi;Personality;Unicorn;Samurai Edition (Common);Race for the Throne (Samurai);3;0
 Utaku Toki;Personality;Unicorn;Chaos Reigns III (Fixed);Shattered Empire;3;0
 Utaku Toki;Personality;Unicorn;Three Dynasties (Fixed);Three Dynasties;3;0
+Utaku Toshie;Personality;Unicorn;The Harbinger (Uncommon);Destroyer War (Celestial);3;0
 Utaku Trainee;Follower;;Chaos Reigns III (Fixed);Shattered Empire;3;0
 Utaku Trainee;Follower;;Three Dynasties (Fixed);Three Dynasties;3;0
 Utaku Xieng Chi • Experienced;Personality;Unicorn;Fire & Shadow (Rare);Hidden Emperor (Jade);1;0
@@ -10367,6 +10377,8 @@ Void Dragon;Personality;Unaligned;Imperial Edition (Rare)/Emerald Edition (Rare)
 Void Dragon;Personality;Unaligned;Lotus Edition (Rare);Age of Enlightenment (Lotus);1;0
 Void Dragon;Personality;Unaligned;Obsidian Edition (Rare);Hidden Emperor (Jade);1;0
 Void Guard;Follower;;Soul of the Empire (Uncommon);Hidden Emperor (Jade);3;3
+Void Strike;Strategy;;Crimson and Jade (Uncommon);Clan Wars (Imperial);3;0
+Void Strike;Strategy;;Jade Edition (Uncommon)/Pearl Edition (Uncommon)/Fire & Shadow (Starter);Hidden Emperor (Jade);3;0
 Voitagi Sensei;Sensei;;The Blackest Storm (Fixed);A Brother's Destiny (Twenty Festivals);1;0
 Voitagi Sensei;Sensei;;The Blackest Storm (Fixed);War of the Seals (Onyx Edition);1;0
 Voitagi • Experienced;Personality;Unaligned;Lotus Edition (Rare);Age of Enlightenment (Lotus);1;0
@@ -10574,6 +10586,8 @@ Wisdom Gained;Event;;Lotus Edition (Uncommon)/Training Grounds 2 (Fixed);Age of 
 Wisdom Gained;Event;;Onyx Edition (Fixed);War of the Seals (Onyx Edition);1;0
 Wisdom Gained;Event;;Samurai Edition (Uncommon);Race for the Throne (Samurai);1;0
 Wisdom Gained;Event;;Shattered Empire (Fixed);Shattered Empire;1;0
+Wisdom the Wind Brings;Strategy;;Crimson and Jade (Uncommon)/Time of the Void (Starter);Clan Wars (Imperial);3;0
+Wisdom the Wind Brings;Strategy;;Lotus Edition (Common);Age of Enlightenment (Lotus);3;0
 With Regards;Strategy;;Chaos Reigns III (Fixed);Shattered Empire;3;0
 Withered Soils;Holding;;Rise of Jigoku (Fixed);Shattered Empire;3;0
 Withered Soils;Holding;;Rise of Jigoku (Fixed);War of the Seals (Onyx Edition);3;0
@@ -10825,8 +10839,7 @@ Zugaikotsu-ro;Follower;;Rise of Jigoku (Fixed);Shattered Empire;3;0
 Zugaikotsu-ro;Follower;;Rise of Jigoku (Fixed);War of the Seals (Onyx Edition);3;0
 Zurnagun;Personality;Crab;Three Dynasties (Fixed);Three Dynasties;3;0
 
-# Done through card #2750
-#2759-2760
+# Done through card #2760
 #2768-2769
 #2777
 #2782
@@ -11486,7 +11499,7 @@ Zurnagun;Personality;Crab;Three Dynasties (Fixed);Three Dynasties;3;0
 #8408
 #8414
 #8417
-#8420-8422
+#8420-8423
 #8428
 #8430
 #8444-8445
@@ -11571,7 +11584,7 @@ Zurnagun;Personality;Crab;Three Dynasties (Fixed);Three Dynasties;3;0
 #9085-9086
 #9092
 #9094
-#9105
+#9105-9106
 #9110-9112
 #9117
 #9119
@@ -11586,7 +11599,7 @@ Zurnagun;Personality;Crab;Three Dynasties (Fixed);Three Dynasties;3;0
 #9172
 #9175
 #9177
-#9179
+#9179-9180
 #9182-9184
 #9188
 #9195-9196
@@ -11615,6 +11628,7 @@ Zurnagun;Personality;Crab;Three Dynasties (Fixed);Three Dynasties;3;0
 #9343
 #9345-9346
 #9356
+#9358
 #9368
 #9378
 #9380
