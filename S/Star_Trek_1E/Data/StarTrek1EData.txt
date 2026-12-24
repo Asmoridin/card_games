@@ -2420,7 +2420,7 @@ The Naked Truth;Q Interrupt;;Q Continuum;2273;;4;0 # needs errata
 The Needs of the Many ...;Interrupt;;The Motion Pictures;2274,7300;;4;0
 The Next Emanation;Event;;Voyager;2275;;4;4
 The Nexus;Doorway;;The Motion Pictures/Homefront III;2276,4099,7301;;4;0 # needs errata
-The Pendari Champion;Personnel;Non-Aligned/Virtual Promos;Voyager;2277,3906;;2;0
+The Pendari Champion;Personnel;Non-Aligned;Virtual Promos/Voyager;2277,3906;;2;0
 The Phage;Interrupt;;Voyager;2278;;4;4
 The Power;Interrupt;;Voyager;2279;;4;4
 The President of Earth;Personnel;Non-Aligned;Holodeck Adventures;2280;;2;0
@@ -2428,9 +2428,13 @@ The Regent's Flagship;Incident;;Crossover;4744;;4;4
 The Sheliak;Dilemma;Planet;Q Continuum;2281;;4;4
 The Siege of AR-558;Mission;Planet;Homefront IV;4281;;2;2
 The Swarm;Dilemma;Space;Voyager;2282;;4;1
+The Think Tank's Ship;Ship;Non-Aligned;The Borg;2283;;2;0
+The Three Vipers;Dilemma;Space;Deep Space 9;2284,4383;;4;0
 The Traveler: Transcendence;Event;;Premiere/Virtual Promos;2286,5173,5652,6291,6654,7017,7939,8303;;4;0 # Needs errata
+The Traveler;Personnel;Non-Aligned;Away Team Pack;2285;;2;0
 The Trois;Personnel;Federation;Identity Crisis/Virtual Promos;3062,7431;2287;2;0 # needs errata
 The Trois;Personnel;Ferengi;Enhanced Premiere/Virtual Promos;2287,7430;3062;2;0 # needs errata
+The Twin Mistresses of Evil;Personnel;Non-Aligned;Holodeck Adventures;2288;;2;0
 The Vidiian Sodality;Incident;;Voyager;2289;;4;0 # needs errata
 The Village is Strong!;Event;;Dramatis Personae;8373;;4;0
 The Wake of the Borg;Interrupt;;Blaze of Glory/Referee Reprints;2290,3112;;4;0 # needs errata
@@ -2648,10 +2652,7 @@ Zetal;Personnel;Klingon;Blaze of Glory;472;;4;0
 Zibalian Transport;Ship;Non-Aligned;Premiere;473,6035,6398,6761,7683,8047;;4;0
 Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 
-# Done through card 2280
-#2281-2282
-#2286-2287
-#2289-2290
+# Done through card 2290
 #2293
 #2298-2304
 #2308-2311
@@ -2762,8 +2763,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #4261
 #4263-4291
 #4359
-#4373-4382
-#4384-4386
+#4373-4386
 #4388-4394
 #4397
 #4399-4425
