@@ -25,6 +25,7 @@ Academy Training;SOR-120-C/IC27-093-C;Upgrade;Learned;G;3
 Accelerate Our Plans;SEC-228-C;Event;Plan;Y;3
 Acclamator Assault Ship;LOF-106-U;Space Unit;Republic/Vehicle/Capital Ship;G;3
 Acolyte of the Beyond;LOF-129-C;Ground Unit;Sith;R/B;3 # 1 hyperspace
+Act of Aggression;IC27-127-U;Event;Innate;R;0
 Adamant Ewoks;HMW-177-C;Ground Unit;Ewok;R;3 # 1 hyperfoil
 Adelphi Patrol Wing;SHD-101-C;Space Unit;New Republic/Vehicle/Fighter;G/W;3
 Adept ARC-170;JTL-114-C;Space Unit;Republic/Vehicle/Fighter;G;2
@@ -34,14 +35,16 @@ Administrator's Tower;SOR-029-C;Base;Cloud City;Y;1 # 1 hyperspace
 Admiral Ackbar, Assume Attack Coordinates;ASH-110-L;Ground Unit;Rebel/Official;G/W;0
 Admiral Ackbar, Brilliant Strategist;SOR-097-R;Ground Unit;Rebel/Official;G/W;3
 Admiral Ackbar, It's A Trap!;JTL-016-C;Leader;Rebel/Official;Y/W;1
+Admiral Holdo, We Are The Spark;IC27-038-R;Ground Unit;Resistance/Official;U/W;0
 Admiral Holdo, We're Not Alone;JTL-007-R;Leader;Resistance/Official;G/W;1 # 1 hyperspace
 Admiral Motti, Brazen and Scornful;SOR-226-S;Ground Unit;Imperial/Official;B;3
 Admiral Motti, Chain of Command;LAW-139-R;Ground Unit;Imperial/Official;G/B;0
+Admiral Motti, Conan in Command;IC27-062-R;Ground Unit;Imperial/Official;G/B;0
 Admiral Ozzel, As Clumsy As He Is Stupid;IBH-082-S/IBH-085-S;Ground Unit;Imperial/Official;R/B;0
 Admiral Ozzel, Overconfident;SOR-129-U;Ground Unit;Imperial/Official;R/B;2
 Admiral Piett, Captain of the Executor;SOR-079-U;Ground Unit;Imperial/Official;G/B;3
 Admiral Piett, Commanding the Armada;JTL-005-R;Leader;Imperial/Official;G/B;1
-Admiral Piett, In Command Now;IBH-060-S/IBH-065-S;Ground Unit;Imperial Official;U/B;0
+Admiral Piett, In Command Now;IBH-060-S/IBH-065-S/IC27-020-S;Ground Unit;Imperial Official;U/B;0
 Admiral Trench, Chk-chk-chk-chk;JTL-014-R;Leader;Separatist/Official;Y/B;0
 Admiral Trench, Holding the Line;TWI-086-U;Ground Unit;Separatist/Official;G/B;3
 Admiral Yularen, Advising Caution;TWI-092-R;Ground Unit;Republic/Official;G/W;3 # 1 hyperspace
@@ -60,6 +63,7 @@ Ahsoka Tano, Chasing Whispers;JTL-201-R;Ground Unit;Fringe/Force;Y/W;2
 Ahsoka Tano, Fighting For Peace;LOF-003-C;Leader;Force/Fringe;U/W;1 # 1 hyperspace
 Ahsoka Tano, I Have an Idea;TS26-08-R;Leader;Force;Y/W;1
 Ahsoka Tano, I Learned It from You;SEC-096-S;Ground Unit;Force/Jedi/Republic;G/W;3
+Ahsoka Tano, Not on My Death Watch;IC27-039-L;Ground Unit;Force/Jedi/Republic;U/W;0
 Ahsoka Tano, Snips;TWI-011-S;Leader;Force/Jedi/Republic;R/W;1
 Ahsoka Tano, Trust in the Force;ASH-009-C;Leader;Force/Jedi;G/W;0
 Ahsoka's Lightsabers, Don't Hurt Them;TS26-35-R;Upgrade;Item/Weapon/Lightsaber;Y/U/W;1
@@ -72,6 +76,7 @@ Aldhani Garrison;LAW-022-C;Base;Aldhani;G;1
 Alexsandr Kallus, With New Purpose;SEC-155-R;Ground Unit;Rebel/Spectre;R/W;1 # 1 foil
 Alkenzi Patroller;LAW-114-C;Space Unit;Imperial/Vehicle/Fighter;U;0
 All Wings Report In;JTL-122-C;Event;Plan;G;3
+Allegiant General Pryde, Heartless Efficiency;IC27-056-U;Ground Unit;First Order/Official;G/B;0
 Allegiant General Pryde, Ruthless and Loyal;JTL-133-R;Ground Unit;First Order/Official;R/B;1
 Alliance Dispatcher;SOR-093-C;Ground Unit;Rebel;G/W;3
 Alliance Outpost;LAW-019-R;Base;Lowick;U;0
@@ -85,6 +90,7 @@ Ambition's Reward;SEC-175-C;Upgrade;Law;R;3
 Amnesty Housing;SEC-025-C;Base;Coruscant;Y;1 # 1 hyperspace
 Amnesty Officer;ASH-214-C;Ground Unit;New Republic/Official;Y;0
 Anakin Skywalker, Champion of Mortis;LOF-070-L;Ground Unit;Force/Jedi/Republic;U;0
+Anakin Skywalker, Destined For Darkness;IC27-078-L;Ground Unit;Force/Jedi/Republic;G/W;0
 Anakin Skywalker, Force Prodigy;LOF-190-S;Ground Unit;Force/Fringe;Y/W;3 # 1 foil
 Anakin Skywalker, I'll Try Spinning;JTL-197-U;Ground Unit;Force/Fringe/Pilot;Y/W;2
 Anakin Skywalker, Maverick Mentor;TWI-147-S;Ground Unit;Force/Jedi/Republic;R/W;3
@@ -119,7 +125,9 @@ Artful Pickpocket;LAW-218-C;Ground Unit;Underworld;Y/W;0
 Arvel Skeen, Win and Walk Away;LAW-191-U;Ground Unit;Rebel;R;0
 As I Have Foreseen;LOF-188-R;Event;Force;Y/B;2 # 1 hyperspace
 Asajj Ventress, Ambitious Apprentice;TS26-07-R;Leader;Force/Separatist/Sith;Y/B;1
+Asajj Ventress, Bald and Beautiful;IC27-007-C;Leader;Force/Separatist/Sith;Y/B;0
 Asajj Ventress, Count Dooku's Assassin;TWI-134-U;Ground Unit;Force/Separatist/Sith;B/R;1
+Asajj Ventress, Death From Above;IC27-147-L;Ground Unit;Force/Separatist/Sith;Y/B;0
 Asajj Ventress, Harden Your Heart;LOF-165-U;Ground Unit;Force/Night/Bounty Hunter;R;1
 Asajj Ventress, I Work Alone;JTL-001-R;Leader;Force/Night/Bounty Hunter/Pilot;U/B;1
 Asajj Ventress, No Time For Regret;HMW-001-R;Leader;Force/Night;R/U;0
@@ -133,7 +141,7 @@ Assault Lander LAAT;TS26-23-R;Ground Unit;Republic/Vehicle/Transport;G/R;1
 Asteroid Sanctuary;SOR-218-C;Event;Trick;Y;3
 Astromech Pilot;JTL-057-U;Ground Unit;Droid/Pilot;U;1
 At Attin Safety Droid;ASH-070-R;Ground Unit;Republic/Droid;U;0
-AT-AT Suppressor;SOR-039-U;Ground Unit;Imperial/Vehicle/Walker;U/B;2 # 1 hyperspace
+AT-AT Suppressor;SOR-039-U/IC27-027-U;Ground Unit;Imperial/Vehicle/Walker;U/B;2 # 1 hyperspace
 AT-DP Occupier;JTL-163-C;Ground Unit;Imperial/Vehicle/Walker;R;3
 AT-ST Raider;ASH-098-C;Ground Unit;Vehicle/Walker;G/B;1 # 1 hyperfoil
 AT-ST;SOR-232-C/IC27-183-C;Ground Unit;Imperial/Vehicle/Walker;B;3 # 1 hyperfoil
@@ -146,9 +154,11 @@ Attendant Navigator;ASH-238-C;Ground Unit;First Order;B;0
 Attuned Fyrnock;LOF-143-C;Ground Unit;Creature;R/W;3
 Aurra Sing, Assassin;LAW-004-C;Leader;Underworld/Bounty Hunter;U/B;1
 Aurra Sing, Crackshot Sniper;TWI-166-U;Ground Unit;Underworld/Bounty Hunter;R;2 # 1 foil
+Aurra Sing, Getting Even;IC27-107-R;Ground Unit;Underworld/Bounty Hunter;R/B;0
 Aurra Sing, Patient and Deadly;LOF-179-U;Ground Unit;Underworld/Bounty Hunter;Y/B;2
 Auzituck Avenger;HMW-120-C;Space Unit;Vehicle/Fighter;G/W;0
 Auzituck Liberator Gunship;SOR-195-C;Space Unit;Vehicle/Fighter;W/Y;3 # 1 hyperfoil, 1 hyperspace
+Avar Kriss, For Light and Life;IC27-071-R;Ground Unit;Force/Jedi/Republic;G/W;0
 Avar Kriss, Marshal of Starlight;LOF-007-R;Leader;Force/Jedi/Republic;G/W;1
 Avenger, Hunting Star Destroyer;SOR-040-L;Space Unit;Imperial/Vehicle/Capital Ship;U/B;1
 Avenger, Hunting the Rebels;IBH-072-S/IC27-028-S;Space Unit;Imperial/Vehicle/Capital Ship;U/B;0
@@ -177,6 +187,7 @@ Bank Job Fugitives;LAW-262-C;Ground Unit;Underworld;N;1 # 1 hyperspace
 Banking Clan Shuttle;LOF-181-C/IC27-141-C;Space Unit;Separatist/Vehicle/Transport;Y/B;3
 Banking Clan Warship;HMW-143-C;Space Unit;Separatist/Vehicle/Capital Ship;G;0
 Banshee, Crippling Command;JTL-037-U;Space Unit;Separatist/Vehicle/Fighter;U/B;1
+Banshee, Scream Machine;IC27-138-R;Space Unit;Separatist/Vehicle/Transport;Y/B;0
 Bardottan Ornithopter;SEC-062-C;Space Unit;Fringe/Vehicle/Transport;U;3
 Barrel Roll;JTL-228-C;Event;Tactic;Y;3
 Barriss Offee, It's Only a Matter of Time;TS26-78-U;Ground Unit;Force/Jedi/Republic;Y;2
@@ -197,6 +208,7 @@ Baylan Skoll, Power Beyond Dream;ASH-003-C;Leader;Force;B/U;0
 Baze Malbus, Good Luck;LAW-047-R;Ground Unit;Rebel;U/R/W;0
 Baze Malbus, Temple Guardian;SOR-065-U;Ground Unit;Fringe;U;3
 Bazine Netal, Spy for the First Order;SHD-184-R;Ground Unit;Underworld;Y/B;3
+BB-8, Frazzled Friend;IC27-031-R;Ground Unit;Resistance/Droid;U/W;0
 BB-8, Happy Beeps;JTL-145-U;Ground Unit;Resistance/Droid/Pilot;R/W;1
 BD-1, Beep Boo Boo Bweep;LOF-191-U;Ground Unit;Fringe/Droid;Y/W;1
 Beach Patrol AT-ACT;LAW-162-C;Ground Unit;Imperial/Vehicle/Walker;G;1
@@ -218,6 +230,7 @@ Biggs Darklighter, They'll Never Stop Us;JTL-150-U;Ground Unit;Rebel/Pilot;R/W;1
 Bioweapons Lab;HMW-027-C;Base;Naboo;R;0
 Bith Brute;LAW-049-C;Ground Unit;Underworld;U/R;0
 Bix Caleen, Selling Scrap;LAW-236-U;Ground Unit;Fringe;Y;0
+Black One, Draw Fire, Twice;IC27-116-R;Space Unit;Resistance/Vehicle/Fighter;R/W;0
 Black One, Scourge of Starkiller Base;SOR-147-L;Space Unit;Resistance/Vehicle/Fighter;R/W;1
 Black One, Straight At Them;JTL-147-R;Space Unit;Resistance/Vehicle/Fighter;R/W;1
 Black Squadron Scout Wing;JTL-202-C;Space Unit;Resistance/Vehicle/Fighter;Y/W;3 # 1 hyperspace
@@ -237,6 +250,7 @@ Blue Ace, Colorful Racer;SEC-204-R;Ground Unit;Resistance/Vehicle/Fighter;Y/W;2 
 Blue Leader, Scarif Air Support;JTL-096-U;Space Unit;Rebel/Vehicle/Fighter;G/W;3
 Blue Squadron Assault Wing;LOF-251-C;Space Unit;Republic/Vehicle/Fighter;W;3 # 1 foil
 Blurrg;ASH-121-C;Ground Unit;Creature;G;1
+Bo-Katan Kryz, Right Place, Right Time;IC27-163-R;Ground Unit;Mandalorian;Y/W;0
 Bo-Katan Kryze, Alone;SEC-051-R;Ground Unit;Mandalorian;U/W;0
 Bo-Katan Kryze, Death Watch Lieutenant;TWI-130-R;Ground Unit;Mandalorian/Trooper;R/B;0
 Bo-Katan Kryze, Fighting For Mandalore;SHD-157-U;Ground Unit;Mandalorian/Trooper;R/R;3 # 1 foil
@@ -249,6 +263,7 @@ Boba Fett's Armor;SHD-224-R;Upgrade;Item/Armor;Y;0
 Boba Fett's Rancor, Emotionally Complex Creature;ASH-179-L;Ground Unit;Underworld/Creature;R;0
 Boba Fett, Any Methods Necessary;JTL-009-S;Leader;Underworld/Bounty Hunter/Pilot;R/B;1
 Boba Fett, Collecting the Bounty;SOR-015-C;Leader;Underworld/Bounty Hunter;Y/B;1
+Boba Fett, Compensated If He Dies;IC27-146-R;Ground Unit;Underworld/Bounty Hunter;Y/B;0
 Boba Fett, Daimyo;SHD-008-C;Leader;Underworld;G/W;1
 Boba Fett, Disintegrator;SOR-179-L;Ground Unit;Underworld/Bounty Hunter;B/Y;2
 Boba Fett, Family Found;HMW-225-R;Ground Unit;Tusken;Y;0
@@ -299,6 +314,7 @@ C-3P0, Die, Jedi Dogs!;TS26-15-U;Ground Unit;Droid;U/G;2
 C-3PO, Anything I Might Do?;SEC-093-U;Ground Unit;Republic/Droid;G/W;3
 C-3PO, Captivating Storyteller;HMW-255-S;Ground Unit;Rebel/Droid;W;3
 C-3PO, Human-Cyborg Relations;SEC-015-C;Leader;Rebel/Droid;Y/W;1 # 1 hyperspace
+C-3PO, Impulse Buy;IC27-070-R;Ground Unit;Rebel/Droid;G/W;0
 C-3PO, Oh Dear, Oh Dear;IBH-019-S/IBH-041-S;Ground Unit;Rebel/Droid;G/W;0
 C-3PO, Protocol Droid;SOR-238-S/IC27-188-S;Ground Unit;Rebel/Droid;W;3
 C-3PO, Translation Protocol;LAW-152-U;Ground Unit;Rebel/Underworld/Droid;G;0
@@ -327,6 +343,7 @@ Captain Phasma, On My Command;JTL-088-U/IC27-064-U;Ground Unit;First Order/Troop
 Captain Rex, Fighting For His Brothers;TWI-007-R;Leader;Republic/Clone/Trooper;G/W;1
 Captain Rex, Into the Firefight;SEC-048-R;Ground Unit;Republic/Clone/Trooper;U/W;1
 Captain Rex, Lead by Example;TWI-097-S;Ground Unit;Republic/Clone/Trooper;G/W;3
+Captain Rex, Staunch Advocate;IC27-041-R;Ground Unit;Republic/Clone/Trooper;U/W;0
 Captain Tarkin, Full Forward Assault;JTL-161-U;Ground Unit;Republic/Official;R;2
 Captain Tarpals, Grand Army Captain;HMW-254-U;Ground Unit;Gungan/Trooper;W;0
 Captain Typho, All Necessary Precautions;SEC-098-S;Ground Unit;Naboo/Republic/Trooper;G/W;3 # 1 foil
@@ -341,6 +358,7 @@ Cartel Heavy Fighter;LAW-259-C;Space Unit;Underworld/Vehicle/Fighter;N;1
 Cartel Interceptor;LOF-157-C/IC27-130-C;Space Unit;Underworld/Vehicle/Fighter;R;3 # 1 hyperfoil
 Cartel Spacer;SOR-178-U;Space Unit;Underworld/Vehicle/Fighter;B/Y;3 # 1 hyperspace
 Cartel Turncoat;SHD-195-C;Space Unit;Underworld/Vehicle/Fighter;Y/W;3
+Cassian Andor, Blending In;IC27-114-U;Ground Unit;Rebel;R/W;0
 Cassian Andor, Climb!;SEC-012-R;Leader;Rebel;R/W;0
 Cassian Andor, Dedicated to the Rebellion;SOR-013-R;Leader;Rebel;R/W;1
 Cassian Andor, Everything For the Rebellion;LAW-056-R;Ground Unit;Rebel;G/R/W;1
@@ -375,6 +393,7 @@ Charged with Murder;SEC-076-U;Event;Law;U;3
 Charged with Treason;SEC-182-U;Event;Law;R;2
 Charging Phillak;LOF-210-C;Ground Unit;Creature;Y;3 # 1 foil, 1 hyperfoil
 Chewbacca's Bowcaster, Handcrafted Tradition;HMW-127-S;Upgrade;Item/Weapon;G/W;3
+Chewbacca, Cool Backpack;IC27-162-U;Ground Unit;Rebel/Wookiee;Y/W;0
 Chewbacca, Faithful First Mate;JTL-103-S;Ground Unit;Rebel/Wookiee/Pilot;G/W;3
 Chewbacca, Hero of Kessel;LAW-013-R;Leader;Underworld/Wookiee;R/W;0
 Chewbacca, Loyal Companion;SOR-196-U;Ground Unit;Underworld/Wookiee;W/Y;3
@@ -389,6 +408,7 @@ Child of Dathomir;HMW-129-C;Ground Unit;Night;G;0
 Children of the Watch;ASH-111-C;Ground Unit;Mandalorian;G/W;0
 Chimaera, A Frightening Reality;ASH-052-L;Space Unit;Imperial/Vehicle/Capital Ship;U/B;0
 Chimaera, Flagship of the Seventh Fleet;SOR-185-R;Space Unit;Imperial/Vehicle/Capital Ship;B/Y;1
+Chimaera, Grand Admiral's Might;IC27-029-R;Space Unit;Imperial/Vehicle/Capital Ship;U/B;0
 Chimaera, Reinforcing the Center;JTL-039-U;Space Unit;Imperial/Vehicle/Capital Ship;U/B;2
 Chio Fain, Four-Armed Slicer;LAW-048-U;Ground Unit;Underworld/Bounty Hunter;U/R;1
 Chirrut Îmwe, Blind, but not Deaf;LOF-067-U;Ground Unit;Force/Fringe;U;3
@@ -408,7 +428,7 @@ Cinta Kaz, Stone Cold and Fearless;LAW-105-U;Ground Unit;Rebel;U/W;0
 Cinta Kaz, The Struggle Comes First;SEC-172-U;Ground Unit;Rebel;R;2
 Circuit Challenger;LAW-255-C;Ground Unit;Vehicle/Speeder;W;2
 Citadel Research Center;LAW-029-R;Base;Scarif;Y;0
-City in the Clouds;JTL-019-C;Base;Cloud City;U;1
+City in the Clouds;JTL-019-C/IC27-009-S;Base;Cloud City;U;1
 Clan Challengers;SHD-169-C;Ground Unit;Mandalorian/Trooper;R;3
 Clan Saxon Gauntlet;SHD-035-U;Space Unit;Mandalorian/Vehicle/Transport;U/B;2
 Clan Vizsla Soldier;ASH-165-C;Ground Unit;Mandalorian/Trooper;R;0
@@ -421,6 +441,7 @@ Cloaked StarViper;JTL-067-C;Space Unit;Underworld/Vehicle/Fighter;U;3 # 1 hypers
 Clone Cohort;TWI-169-U;Upgrade;Supply;R;2
 Clone Combat Squadron;JTL-115-U;Space Unit;Republic/Vehicle/Fighter;G;1
 Clone Commander Cody, Commanding the 212th;TWI-114-U;Ground Unit;Republic/Clone/Trooper;G;3
+Clone Commander Cody, Loyal to the Republic;IC27-076-R;Ground Unit;G/W;0
 Clone Deserter;SHD-095-C;Ground Unit;Fringe/Clone;G/W;3
 Clone Dive Trooper;TWI-205-C;Ground Unit;Republic/Clone/Trooper;Y;2
 Clone Heavy Gunner;TWI-158-C;Ground Unit;Republic/Clone/Trooper;R;3
@@ -448,6 +469,7 @@ Command;SOR-107-L;Event;Innate;G/G;1
 Commandeer;JTL-235-R;Event;Trick;Y;2
 Commandeered Tour Shuttle;HMW-165-C;Space Unit;Rebel/Vehicle/Transport;R/W;1
 Commander Gree, Of the 41st Elite Corps;HMW-138-R;Ground Unit;Republic/Clone/Trooper;G;0
+Commander Pyre, Golden Menace;IC27-098-U;Ground Unit;First Order/Trooper;R/B;0
 Commence Patrol;JTL-205-U;Event;Tactic;Y/W;2
 Commence the Festivities;LAW-202-C;Event;Plan;R;0
 Commission;SHD-127-U;Event;Supply;G;2
@@ -496,6 +518,7 @@ Count Dooku, Darth Tyranus;SOR-038-R;Ground Unit;Force/Separatist/Sith;U/B;3
 Count Dooku, Face of the Confederacy;TWI-005-C;Leader;Force/Separatist/Sith;B/G;1 # 1 showcase
 Count Dooku, Fallen Jedi;TWI-138-R;Ground Unit;Force/Separatist/Sith;B/R;1
 Count Dooku, Offering Aid;TS26-01-R;Leader;Force/Separatist/Sith/Official;B/U;1
+Count Dooku, Silver-Tongued;IC27-148-L;Ground Unit;Force/Separatist/Sith/Official;Y/B;0
 Covering the Wing;JTL-076-C;Event;Tactic;U;2
 Covert Believers;ASH-080-C;Ground Unit;Mandalorian;U;1
 Covert Operative;SEC-253-C;Ground Unit;Rebel;W;3 # 1 foil
@@ -520,6 +543,7 @@ Crucible, Centuries of Wisdom;SEC-119-U;Space Unit;Jedi/Vehicle/Transport;G;3 # 
 Cruel Commandos;SEC-086-C;Ground Unit;Republic/Clone/Trooper;G/B;3
 Crushing Blow;LOF-077-C;Event;Tactic;U;3
 Crystal Caves;LOF-029-C;Base;Ilum;Y;1 # 1 hyperspace
+Cunning Ploy;IC27-168-U;Event;Trick;Y;0
 Cunning;SOR-203-L;Event;Innate;Y/Y;1
 Cure Wounds;LOF-075-C;Event;Force;U;3 # 1 hyperspace
 Curious Flock;LOF-255-C;Ground Unit;Creature;N;3
@@ -537,11 +561,14 @@ Dark Sanctum;HMW-070-U;Upgrade;Fortification;U/B;0
 Daro Commando;SEC-113-C;Ground Unit;Imperial/Clone/Trooper;G;3
 Darth Malak, Covetous Apprentice;LOF-234-L;Ground Unit;Force/Sith;B;0
 Darth Maul's Lightsaber;LOF-140-S;Upgrade;Item/Weapon/Lightsaber;R/B;3 # 1 hyperspace
+Darth Maul, Mechanism of Menace;IC27-005-C;Leader;Force/Sith;R/B;0
+Darth Maul, Mindful Apprentice;IC27-065-R;Ground Unit;Force/Sith;G/B;0
 Darth Maul, Revenge At Last;TWI-135-L;Ground Unit;Force/Sith;B/R;1
 Darth Maul, Sith Revealed;LOF-009-S;Leader;Force/Sith;R/B;1
 Darth Nihilus, Lord of Hunger;SEC-244-L;Ground Unit;Force/Sith;B;2 # 1 foil
 Darth Revan's Lightsabers;LOF-238-R;Upgrade;Item/Weapon/Lightsaber;B;0
 Darth Revan, Scourge of the Old Republic;LOF-017-R;Leader;Force/Sith;B;1 # 1 showcase
+Darth Sidious, Move Against the Jedi;IC27-026-R;Ground Unit;Force/Separatist/Sith;U/B;0
 Darth Sidious, The Phantom Menace;LOF-039-S;Ground Unit;Force/Separatist/Sith;U/B;3
 Darth Sidious, There is No Mercy;HMW-011-R;Leader;Force/Sith;R/B;0
 Darth Sidious, Under a Cloak of Darkness;TS26-13-R;Ground Unit;Force/Separatist/Sith;U/G/B;1
@@ -554,9 +581,11 @@ Darth Vader, Dark Lord of the Sith;SOR-010-S;Leader;Force/Imperial/Sith;R/B;1
 Darth Vader, Don't Fail Me Again;IBH-053-S;Leader;Force/Imperial/Sith;R/B;0
 Darth Vader, Meet Your Destiny;ASH-243-S;Ground Unit;Force/Imperial/Sith;B;0
 Darth Vader, Might of the Empire;HMW-007-R;Leader;Force/Imperial/Sith;G/B;0
+Darth Vader, No One to Stop Us;IC27-001-S;Leader;Force/Imperial/Sith;U/B;0
 Darth Vader, Scourge of Squadrons;JTL-142-L;Ground Unit;Force/Imperial/Sith/Pilot;R/B;0
 Darth Vader, Twilight of the Apprentice;LOF-037-L;Ground Unit;Force/Imperial/Sith;U/B;0
 Darth Vader, Unstoppable;LAW-011-C;Leader;Force/Imperial/Sith;R/B;0
+Darth Vader, Useless to Resist;IC27-067-L;Ground Unit;Force/Imperial/Sith;G/B;0
 Darth Vader, Victor Squadron Leader;JTL-006-C;Leader;Force/Imperial/Sith/Pilot;G/B;1
 Data Vault;JTL-024-R;Base;Scarif;G;0
 Dathomiri Magicks;ASH-104-R;Event;Force;G/B;0
@@ -572,7 +601,7 @@ Death Squadron Star Destroyer;IBH-079-S/IBH-098-S;Space Unit;Imperial/Vehicle/Ca
 Death Star Plans;JTL-260-L;Upgrade;Item;N;0
 Death Star Stormtrooper;SOR-128-C/IC27-097-C;Ground Unit;Imperial/Trooper;R/B;3 # 1 foil
 Death Trooper Squad;ASH-242-C;Ground Unit;Imperial/Trooper;B;0
-Death Trooper;SOR-033-C/SHD-030-S/SEC-030-C;Ground Unit;Imperial/Trooper;U/B;3 # 1 foil
+Death Trooper;SOR-033-C/SHD-030-S/SEC-030-C/IC27-017-S;Ground Unit;Imperial/Trooper;U/B;3 # 1 foil
 Death Watch Hideout;SHD-023-C;Base;Concordia;R;1 # 1 hyperspace
 Death Watch Loyalist;SHD-136-C;Ground Unit;Mandalorian/Trooper;R/B;3 # 1 foil
 Deceptive Shade;LOF-180-R;Ground Unit;Sith/Undead;Y/B;1
@@ -604,7 +633,9 @@ Devaronian Doorbuster;LAW-070-C;Ground Unit;Underworld;G/Y;1
 Devastating Gunship;TWI-036-C;Space Unit;Separatist/Droid/Vehicle/Transport;B/U;3
 Devastator, Hunting the Rebellion;JTL-143-L;Space Unit;Imperial/Vehicle/Capital Ship;R/B;0
 Devastator, Inescapable;SOR-090-L;Space Unit;Imperial/Vehicle/Capital Ship;G/B;1
+Devastator, Lord Vader's Flagship;IC27-068-L;Space Unit;Imperial/Vehicle/Capital Ship;G/B;0
 Devotion;SOR-070-U/HMW-096-C;Upgrade;Innate;U;2 # 1 foil
+Dexter Jettster, OBI-WANNNN!!!;IC27-049-U;Ground Unit;Fringe;U;0
 Dhani Pilgrim;SEC-055-C;Ground Unit;Fringe;U;3
 Dilapidated Ski Speeder;JTL-248-C/IC27-190-C;Ground Unit;Resistance/Vehicle/Speeder;W;2
 Dinosaur Turtle;ASH-131-C;Ground Unit;Creature;G;0
@@ -615,6 +646,7 @@ Dire Prowess;HMW-097-C;Upgrade;Learned;U;0
 Direct Hit;JTL-078-C;Event;Tactic;U;3 # 1 foil
 Directed by the Force;LOF-123-U;Event;Force;G;2
 Director Krennic, Amidst My Achievement;LAW-008-R;Leader;Imperial/Officer;G/B;0
+Director Krennic, Architect of Annihilation;IC27-057-R;Ground Unit;Imperial/Official;G/B;0
 Director Krennic, Aspiring to Authority;SOR-001-C;Leader;Imperial/Official;U/B;1 # 1 hyperspace
 Director Krennic, I Lose Nothing But Time;SEC-090-L;Ground Unit;Imperial/Official;G/B;1
 Director Krennic, On the Verge of Greatness;JTL-032-U;Ground Unit;Imperial/Official;U/B;2
@@ -674,6 +706,7 @@ Drop In;TWI-251-C;Event;Supply;W;3
 Dryden Vos, I Get All Worked Up;SEC-137-L;Ground Unit;Underworld;R/B;0
 Dryden Vos, I Never Ask Twice;SEC-007-R;Leader;Underworld;G/B;0
 Dryden Vos, Offering No Escape;SHD-192-L;Ground Unit;Underworld;Y/B;0
+Dryden Vos, Thumb-Spiking the Scale;IC27-014-R;Ground Unit;Underworld;U/B;0
 Duchess's Champion;TWI-054-U;Ground Unit;Mandalorian;U;1
 Duchess's Investigators;SEC-223-C;Ground Unit;Mandalorian;Y;3 # 1 hyperspace
 Duchess's Protector;ASH-058-C;Ground Unit;Mandalorian;W/U;0
@@ -695,6 +728,7 @@ Echo, Restored;SHD-099-U;Ground Unit;Fringe/Clone;G/W;2
 Echo, Valiant ARC Trooper;TWI-090-U;Ground Unit;Republic/Clone/Trooper;G/W;3
 Eeth Koth, Spiritual Warrior;LOF-097-R;Ground Unit;Force/Jedi/Republic;G/W;1
 Eighth Brother, Hunt Together;LOF-087-U;Ground Unit;Force/Imperial/Inquisitor;G/B;3 # 1 foil
+Eighth Brother, Ill-Fated Escape;IC27-099-U;Ground Unit;Force/Imperial/Inquisitor;R/B;0
 Eject;JTL-126-R;Event;Gambit;G;0
 Electromagnetic Pulse;JTL-230-C;Event;Tactic;Y;3
 Electrostaff;SOR-071-R;Upgrade;Item/Weapon;U;3
@@ -724,6 +758,7 @@ Enforcer Squadron;SEC-138-C;Space Unit;Republic/Vehicle/Fighter;R/B;3 # 1 foil
 Enfys Nest's Helmet;LAW-186-R;Upgrade;Item/Armor;R/W;0
 Enfys Nest, Champion of Justice;TWI-198-R;Ground Unit;Underworld;Y/W;2 # 1 foil
 Enfys Nest, Marauder;SHD-219-U;Ground Unit;Underworld;Y;2
+Enfys Nest, No More!;IC27-086-R;Ground Unit;Underworld;G;0
 Enfys Nest, Until We Can Go No Higher;LAW-014-C;Leader;Underworld;R/W;0
 Enoch, Solemn Servant;ASH-027-R;Ground Unit;Imperial/Trooper;U/G/B;0
 Enraged;HMW-190-C;Upgrade;Innate;R;0
@@ -759,6 +794,7 @@ Exploit Confidence;HMW-238-R;Event;Tactic;Y;0
 Eye of Sion, Delivered from Exile;ASH-245-L;Space Unit;Imperial/Vehicle/Transport;B;0
 Eye of Sion, To Peridea;LOF-088-R;Space Unit;Imperial/Vehicle/Transport;G/B;1
 Ezra Bridger, Attuned With Life;LOF-046-U;Ground Unit;Force/Jedi/Rebel/Spectre;U/W;2
+Ezra Bridger, Down With the Freedom;IC27-113-R;Ground Unit;Force/Jedi/Rebel/Spectre;R/W;0
 Ezra Bridger, It's Now or Never;ASH-013-C;Leader;Force/Jedi/Rebel/Spectre;R/W;0
 Ezra Bridger, Resourceful Troublemaker;SOR-192-U;Ground Unit;Force/Rebel/Spectre;W/Y;3
 Ezra Bridger, Spectre Six;LAW-035-U;Ground Unit;Force/Rebel/Spectre;U/G/W;1
@@ -803,6 +839,7 @@ Final Showdown;SHD-208-L;Event;Gambit;Y;0
 Finalizer, Might of the First Order;SHD-092-L;Space Unit;First Order/Vehicle/Capital Ship;G/B;1
 Finn, Looking Closer;LAW-095-U;Ground Unit;Resistance;Y/U;0
 Finn, On the Run;TWI-053-R;Ground Unit;Fringe/Trooper;U;2
+Finn, Stand and Fight;IC27-037-R;Ground Unit;Resistance;U/W;0
 Finn, This Is A Rescue;SHD-003-R;Leader;Fringe/Trooper;U/W;1
 Fire Across the Galaxy;LAW-256-R;Event;Spectre;W;0
 Fireball, An Explosion With Wings;JTL-198-U;Space Unit;Resistance/Vehicle/Fighter;Y/W;1
@@ -885,11 +922,13 @@ Garnac, Let the Hunt Begin!;HMW-104-R;Ground Unit;Underworld;G/B;0
 General Dodonna, Massassi Group Commander;SOR-242-U;Ground Unit;Rebel/Official;W;2
 General Draven, Doing What Must Be Done;JTL-117-R;Ground Unit;Rebel/Official;G;0
 General Grievous, Crush Them!;TS26-50-R;Ground Unit;Separatist/Official;G/B;1
+General Grievous, Four-Armed Menace;IC27-021-L;Ground Unit;Separatist/Official;U/B;0
 General Grievous, General of the Droid Armies;TWI-015-S;Leader;Separatist/Official;B/Y;1
 General Grievous, Scourge of Dathomir;HMW-159-L;Ground Unit;Separatist/Official;R/B;0
 General Grievous, Scuttling to Safety;SEC-187-R;Ground Unit;Separatist/Official;Y/B;2 # 1 hyperspace
 General Grievous, Separatist Warlord;HMW-008-C;Leader;Separatist/Official;G/B;1
 General Grievous, Trophy Collector;TWI-034-L;Ground Unit;Separatist/Official;B/U;0
+General Hux, Fire Ventral Cannons!;IC27-101-R;Ground Unit;First Order/Official;R/B;0
 General Hux, No Terms, No Surrender;JTL-134-U;Ground Unit;First Order/Official;R/B;2
 General Krell, Heartless Tactician;SOR-105-R;Ground Unit;Force/Jedi/Republic;G;1
 General Rieekan, Defensive Strategist;SHD-103-R;Ground Unit;Rebel/Official;G/W;2
@@ -897,6 +936,7 @@ General Rieekan, Stalwart Tactician;IBH-023-S/IBH-036-S;Ground Unit;Rebel/Offici
 General Tagge, Concerned Commander;SOR-080-U/SHD-081-S;Ground Unit;Imperial/Official;G/B;2
 General Veers, Blizzard Force Commander;SOR-230-U;Ground Unit;Imperial/Official;B;3
 General Veers, Leading the Assault;IBH-068-S/IBH-088-S/IC27-105-S;Ground Unit;Imperial/Official;R/B;0
+General Veers, Prepared;IC27-058-U;Ground Unit;Imperial/Official;G/B;0
 General's Blade;TWI-121-R;Upgrade;Item/Weapon/Lightsaber;G;1 # 1 foil
 General's Guardian;TWI-083-S;Ground Unit;Separatist/Droid;G/B;3
 Gentle Giant;SHD-048-C;Ground Unit;Wookiee;U/W;3 # 1 hyperspace, 1 foil
@@ -924,13 +964,16 @@ Graceful Purrgil;LOF-069-C;Space Unit;Creature;U;3 # 1 foil
 Grand Admiral Sloane, Holding the Empire Together;ASH-007-R;Leader;Imperial/Official;G/B;0
 Grand Admiral Thrawn, ...How Unfortunate;JTL-002-C;Leader;Imperial/Official;U/B;1 # 1 hyperspace
 Grand Admiral Thrawn, Grand Schemer;SEC-193-L;Ground Unit;Imperial/Official;Y/B;0
+Grand Admiral Thrawn, Listen to Me Carefully;IC27-024-R;Ground Unit;Imperial/Official;U/B;0
 Grand Admiral Thrawn, Orchestrating His Return;ASH-033-R;Ground Unit;Imperial/Official;G/R/B;0
 Grand Admiral Thrawn, Patient and Insightful;SOR-016-R;Leader;Imperial/Official;Y/B;1
 Grand Admiral Thrawn, Victory Is Mine;ASH-004-R;Leader;Imperial/Official;B/U;0
 Grand Army Marine;HMW-072-C;Ground Unit;Gungan/Trooper;U/W;0
+Grand Inquisitor, How The Mighty Will Fall;IC27-103-R;Ground Unit;Force/Imperial/Inquisitor;R/B;0
 Grand Inquisitor, Hunting the Jedi;SOR-011-R;Leader;Force/Imperial/Inquisitor;R/B;1
 Grand Inquisitor, Stories Travel Quickly;LOF-014-C;Leader;Force/Imperial/Inquisitor;Y/B;1
 Grand Inquisitor, You're Right to Be Afraid;LOF-132-L;Ground Unit;Force/Imperial/Inquisitor;R/B;2
+Grand Moff Tarkin, Cracking Down on Lothal;IC27-023-R;Ground Unit;Imperial/Official;U/B;0
 Grand Moff Tarkin, Death Star Overseer;SOR-084-S;Ground Unit;Imperial/Official;G/B;3
 Grand Moff Tarkin, Oversector Governor;SOR-007-C;Leader;Imperial/Official;G/B;1 # 1 hyperspace
 Grand Moff Tarkin, Taking Krennic's Achievement;SEC-192-R;Ground Unit;Imperial/Official;Y/B;3 # 1 hyperfoil
@@ -941,9 +984,11 @@ Grav Charge;ASH-085-U;Upgrade;Condition/Item/Weapon;U;0
 Great Grass Plains;HMW-020-C;Base;Naboo;U;0
 Great Pit of Carkoon;LAW-023-S;Base;Tatooine;G;0
 Greater Sarlacc;HMW-049-R;Ground Unit;Creature;G/Y;0
+Greedo, Big-Timer;IC27-142-R;Ground Unit;Underworld/Bounty Hunter;Y/B;0
 Greedo, Slow on the Draw;SOR-204-U;Ground Unit;Underworld/Bounty Hunter;Y;3
 Greef Karga, Affable Commissioner;SHD-245-S;Ground Unit;Fringe/Official;W;3
 Greef Karga, Gracious Magistrate;ASH-017-C;Leader;Official;Y/W;0
+Greef Karga, I Celebrate Your Success;IC27-153-U;Ground Unit;Official;Y/W;0
 Greef Karga, Introductions are in Order;ASH-119-U;Ground Unit;Official;G;0
 Green Leader, Crynyd's Sacrifice;ASH-153-R;Space Unit;Rebel/Vehicle/Fighter;R/W;0
 Green Squadron A-Wing;SOR-141-C;Space Unit;Rebel/Vehicle/Fighter;R/W;3
@@ -975,6 +1020,7 @@ Gungi, Finding Himself;LOF-093-U;Ground Unit;Force/Jedi/Wookiee;G/W;1
 Hailfire Tank;TWI-233-C;Ground Unit;Separatist/Droid/Vehicle/Tank;B;3
 Halo, Not According to Plan;ASH-223-U;Space Unit;Underworld/Vehicle/Transport;Y;0
 Han Solo, Audacious Smuggler;SOR-017-R;Leader;Underworld;Y/W;1 # 1 hyperspace
+Han Solo, Gamblin' Man;IC27-155-L;Ground Unit;Rebel;Y/W;0
 Han Solo, Has His Moments;JTL-203-L;Ground Unit;Rebel/Pilot;Y/W;0
 Han Solo, Hibernation Sick;LAW-037-S;Ground Unit;Rebel;U/G;1 # 1 hyperfoil
 Han Solo, I Got a Really Good Feeling;LAW-017-C;Leader;Underworld;Y/W;1
@@ -1000,6 +1046,7 @@ Heirloom Lightsaber;LOF-053-C;Upgrade;Item/Weapon/Lightsaber;U/W;2
 Helgait, Dooku Was a Visionary;ASH-195-R;Ground Unit;Separatist;Y/B;0
 Helix Starfighter;ASH-221-C;Space Unit;Underworld/Vehicle/Fighter;Y;1
 Hello There;TWI-052-U/IC27-044-U;Event;Trick;U/W;2
+Hera Syndulla, Against the Odds;IC27-117-U/P26-277-U;Ground Unit;Rebel/Twi'lek/Spectre;R/W;0
 Hera Syndulla, Not Fighting Alone;LAW-009-C;Leader;Rebel/Twi'lek/Spectre;G/W;0
 Hera Syndulla, Renegade General;ASH-031-R;Ground Unit;New Republic/Twi'lek/Spectre;U/R/W;0
 Hera Syndulla, Spectre Two;SOR-008-R;Leader;Rebel/Twi'lek/Spectre;G/W;1
@@ -1074,6 +1121,7 @@ I Have You Now;JTL-193-U;Event;Tactic;Y/B;1 # 1 hyperspace
 I Want Proof, Not Leads;IBH-074-S/IBH-102-S;Event;Plan;R/B;0
 I'll Cover For You;IBH-005-S/IBH-039-S;Event;Tactic;Y;0
 I've Found Them;IBH-009-S/IBH-025-S;Event;Gambit;G;0
+I've Got A Bad Feeling;IC27-166-U/P26-269-U;Event;Innate;Y/W;0
 Iden Versio, Adapt or Die;JTL-036-R;Ground Unit;Imperial/Pilot;U/B;1 # 1 foil
 Iden Versio, Inferno Squad Commander;SOR-002-R;Leader;Imperial/Trooper;U/B;1
 IG-11, I Cannot Be Captured;SHD-170-U;Ground Unit;Droid/Bounty Hunter;R;3
@@ -1141,12 +1189,14 @@ Invincible, Naval Adversary;JTL-191-L;Space Unit;Separatist/Vehicle/Capital Ship
 Ion Cannon;IBH-016-S/IBH-027-S;Ground Unit;Weapon;Y;0
 ISB Agent;SOR-176-C/SEC-184-C;Ground Unit;Imperial;Y/B;3
 ISB Shuttle;SEC-083-C;Space Unit;Imperial/Vehicle/Transport;G/B;3
+Issue a Command;IC27-087-U;Event;Plan;G;0
 It Binds All Things;SOR-075-R;Event;Force;U;1
 It's a Trap;JTL-209-R;Event;Gambit;Y/W;1
 It's Not Over Yet;SEC-177-U;Event;Innate;R;2
 It's Worse;LOF-264-C;Event;Trick;N;3 # 2 foil
 Itinerant Warrior;LOF-048-C;Ground Unit;Force/Jedi;U/W;3 # 1 hyperspace
 J-Type Nubian Starship;LOF-194-C/IC27-156-C;Space Unit;Naboo/Vehicle/Transport;Y/W;3
+Jabba the Hutt, Bounties Left and Right;IC27-060-R;Ground Unit;Underworld/Hutt;G/B;0
 Jabba the Hutt, Crime Boss;LAW-015-S;Leader;Underworld/Hutt;Y/B;0
 Jabba the Hutt, Cunning Daimyo;SOR-181-R;Ground Unit;Underworld/Hutt;B/Y;1
 Jabba the Hutt, Eminence of Tatooine;ASH-042-R;Ground Unit;Underworld/Hutt;Y/U/B;0
@@ -1160,8 +1210,10 @@ Jam Communications;JTL-207-R;Event;Trick;Y/W;1 # 1 foil
 Jango Fett, Concealing the Conspiracy;TWI-016-C;Leader;Underworld/Bounty Hunter;B/Y;1 # 1 hyperspace
 Jango Fett, Guarding the Count;TS26-75-R;Ground Unit;Separatist/Bounty Hunter;Y/B;1
 Jango Fett, Renowned Bounty Hunter;SHD-138-R;Ground Unit;Underworld/Bounty Hunter;R/B;1 # 1 hyperspace
+Jango Fett, Straight Shooter;IC27-144-R;Ground Unit;Separatist/Bounty Hunter;Y/B;0
 Jango Fett, Wily Mercenary;LAW-087-U;Ground Unit;Underworld/Bounty Hunter;Y/U/B;0
 Jar Jar Binks, Bombad General;HMW-005-C;Leader;Gungan;U/W;0
+Jar Jar Binks, Bumbling Representative;IC27-187-R;Ground Unit;Republic/Gungan/Official;W;0
 Jar Jar Binks, Foolish Gungan;TWI-202-U;Ground Unit;Gungan;Y/W;1
 Jar Jar Binks, Mesa Propose…;SEC-111-U;Ground Unit;Naboo/Republic/Gungan/Official;G;3
 Jarek Yeager, Coordinating with the Resistance;JTL-109-U;Ground Unit;Resistance/Pilot;G;1
@@ -1194,11 +1246,13 @@ Jump to Lightspeed;JTL-232-R;Event;Gambit;Y;1
 Jundland Wastes;HMW-028-C;Base;Tatooine;R;0
 Junior Senator;SEC-200-C;Ground Unit;Republic/Official;Y/W;3 # 1 hyperfoil
 Justifier, Relentless;ASH-146-U;Space Unit;Underworld/Vehicle/Transport;R/B;0
+Jyn Erso, Her Father's Revenge;IC27-123-L;Ground Unit;Rebel;R/W;0
 Jyn Erso, Resisting Oppression;SOR-018-C;Leader;Rebel;Y/W;1 # 1 hyperspace
 Jyn Erso, Stardust;TWI-143-R;Ground Unit;Rebel;R/W;0
 Jyn Erso, Take the Next Chance;LAW-067-R;Ground Unit;Rebel;G/Y/W;0
 Jyn Erso, Time to Fight;LAW-005-R;Leader;Rebel;U/W;0
 K-2SO, Cassian's Counterpart;SOR-145-R;Ground Unit;Rebel/Droid;R/W;2
+K-2SO, Evacuate the Vault Door;IC27-124-R;Ground Unit;Rebel/Droid;R/W;0
 K-2SO, Locking the Vault;LAW-079-R;Ground Unit;Rebel/Droid;R/Y/W;0
 Kaadu;LOF-114-C;Ground Unit;Creature;G;2
 Kachirho Militia;ASH-160-U;Ground Unit;Wookiee/Trooper;R/W;0
@@ -1207,12 +1261,14 @@ Kage Elite;LAW-234-C;Ground Unit;Fringe;Y;0
 Kalani, Analytical General;TWI-085-R;Ground Unit;Separatist/Droid;G/B;1
 Kanan Jarrus, Help Us Survive;LOF-004-R;Leader;Force/Jedi/Rebel/Spectre;U/W;1
 Kanan Jarrus, Revealed Jedi;SOR-047-U;Ground Unit;Force/Jedi/Rebel/Spectre;U/W;3 # 1 foil
+Kanan Jarrus, Sometimes I Hate Being Right;IC27-121-U;Ground Unit;Force/Jedi/Rebel/Spectre;R/W;0
 Kanan Jarrus, Spectre One;LAW-089-U;Ground Unit;Force/Jedi/Rebel/Spectre;Y/U/W;0
 Karabast;SOR-151-U;Event;Spectre;R/W;3
 Karis Nemik, Freedom is a Pure Idea;SEC-148-R;Ground Unit;Rebel;R/W;0
 Karis, We Don't Like Strangers;LOF-031-U;Ground Unit;Force/Night;U/B;3 # 1 foil
 Kashyyyk Defender;TWI-044-U;Ground Unit;Wookiee;U/W;2
 Kaydel Connix, For Our Survival;SEC-149-U;Ground Unit;Resistance;R/W;3
+Kaydel Connix, Keep Going!;IC27-032-U;Ground Unit;Resistance;U/W;0
 Kazuda Xiono, Best Pilot in the Galaxy;JTL-018-R;Leader;Resistance/Pilot;Y/W;1 # 1 hyperspace
 Kazuda Xiono, I'm Not A Spy;SEC-151-U;Ground Unit;Resistance;R/W;2
 KCM Mining Facility;TWI-026-C/IC27-011-S;Base;Mustafar;R;1
@@ -1235,17 +1291,17 @@ Kimogila Heavy Fighter;JTL-222-C;Space Unit;Underworld/Vehicle/Fighter;Y;2
 King Grakchawwaa, King of Kashyyyk;HMW-123-R;Ground Unit;Wookiee/Official;G/W;0
 King Katuunko, Great King of Toydaria;TS26-16-R;Ground Unit;Official;U/G;1
 Kino Loy, You Answer to Me;SEC-114-U;Ground Unit;Fringe;G;3 # 1 hyperspace, 1 foil
-# Done through here
 Kintan Intimidator;SHD-183-C/IC27-137-C;Ground Unit;Underworld;Y/B;3
-Kit Fisto's Aethersprite, Good Hunting;LOF-147-R;Space Unit;R/W;0
-Kit Fisto, Focused Jedi Master;LOF-011-C;Leader;R/W;1
-Kit Fisto, The Smiling Jedi;TWI-165-R;Ground Unit;R;0
+Kit Fisto's Aethersprite, Good Hunting;LOF-147-R;Space Unit;Jedi/Republic/Vehicle/Fighter;R/W;0
+Kit Fisto, Focused Jedi Master;LOF-011-C;Leader;Force/Jedi/Republic;R/W;1
+Kit Fisto, The Smiling Jedi;TWI-165-R;Ground Unit;Force/Jedi/Republic;R;0
 Knight of Ren;LOF-084-C/IC27-061-C;Ground Unit;First Order;G/B;3 # 1 foil
-Knight of the Republic;TWI-049-C;Ground Unit;U/W;2
-Knight's Saber;LOF-151-C;Upgrade;R/W;3 # 1 hyperspace
+Knight of the Republic;TWI-049-C;Ground Unit;Force/Jedi/Republic;U/W;2
+Knight's Saber;LOF-151-C;Upgrade;Item/Weapon/Lightsaber;R/W;3 # 1 hyperspace
 Knobby White Ice Spider;ASH-178-U;Ground Unit;Creature;R;0
-Knowledge and Defense;SEC-075-C;Event;U;3 # 1 hyperspace
-Koiogran Turn;JTL-179-C;Event;R;2
+Knowledge and Defense;SEC-075-C;Event;Learned;U;3 # 1 hyperspace
+Koiogran Turn;JTL-179-C;Event;Tactic;R;2
+# Done through here
 Koska Reeves, Loyal Nite Owl;SHD-150-R;Ground Unit;R/W;1
 Koska Reeves, Warrior of Mandalore;ASH-079-R;Ground Unit;Mandalorian;U;0
 Kouhun Assassination;TS26-33-R;Event;Gambit;Y/U/B;1
@@ -1264,7 +1320,10 @@ Kylo Ren's Lightsaber;LOF-040-R;Upgrade;U/B;1
 Kylo Ren, I Know Your Story;LOF-229-U;Ground Unit;B;3 # 1 hyperspace
 Kylo Ren, Killing the Past;SHD-141-L;Ground Unit;R/B;0
 Kylo Ren, Rash and Deadly;SHD-011-R;Leader;R/B;1
+Kylo Ren, Relentless;IC27-106-L;Ground Unit;Force/First Order;R/B;0
+Kylo Ren, Supreme Leader;IC27-003-C;Leader;Force/First Order/Official;G/B;0
 Kylo Ren, We're Not Done Yet;LOF-001-R;Leader;B/U;1
+Kylo's TIE Silencer, Follow My Lead;IC27-063-R;Space Unit;First Order/Vehicle/Fighter;G/B;0
 Kylo's TIE Silencer, Ruthlessly Efficient;SHD-135-L;Space Unit;R/B;2
 Kyyyalstaad Swamp;HMW-031-C;Base;Kashyyyk;Y;0
 L3-37, Droid Revolutionary;SHD-197-U;Ground Unit;Y/W;3 # 1 hyperspace
@@ -1281,6 +1340,7 @@ Lambda Shuttle;IBH-058-S/IBH-084-S/IBH-090-S;Space Unit;U;0
 Landing Pad;HMW-271-C;Upgrade;Fortification;N;0
 Landing Shuttle;JTL-063-C;Space Unit;U;2
 Lando Calrissian, Buying Time;JTL-003-R;Leader;U/W;0
+Lando Calrissian, Check This Out;IC27-167-R;Ground Unit;Official;Y;0
 Lando Calrissian, Eyes Open;LAW-108-S;Ground Unit;Rebel/Underworld;U/W;0
 Lando Calrissian, Full Sabacc;LAW-018-R;Leader;Underworld;Y/W;0
 Lando Calrissian, Responsible Businessman;SOR-197-R;Ground Unit;W/Y;2
@@ -1346,7 +1406,9 @@ Luke Skywalker, Dreaming Farmboy;HMW-208-R;Ground Unit;Force/Fringe;Y/W;0
 Luke Skywalker, Faithful Friend;SOR-005-S;Leader;U/W;1
 Luke Skywalker, Hero of Yavin;JTL-012-C;Leader;R/W;1 # 1 hyperspace
 Luke Skywalker, I Can Save Him;ASH-005-S;Leader;Force/Jedi/Rebel;B/W;0
+Luke Skywalker, I Have to Face Him;IC27-006-C;Leader;Force/Jedi/Rebel;R/W;0
 Luke Skywalker, Jedi Knight;SOR-051-L;Ground Unit;U/W;2
+Luke Skywalker, Overplaying His Hand;IC27-165-L;Ground Unit;Force/Rebel;Y/W;0
 Luke Skywalker, Profit or Be Destroyed;LAW-080-L;Ground Unit;Force/Jedi/Rebel;R/Y/W;0
 Luke Skywalker, You Still With Me?;JTL-094-R;Ground Unit;G/W;1
 Luke's Jedi Lightsaber, Constructed by Hand;ASH-066-S;Upgrade;Item/Weapon/Lightsaber;W/U;0
@@ -1365,11 +1427,13 @@ Ma Klounkee;SHD-229-C;Event;Y;3 # 1 foil
 Maarva Andor, We've Been Sleeping;SEC-252-U;Ground Unit;W;3
 Mace Windu's Lightsaber;TWI-152-R;Upgrade;R/W;1
 Mace Windu, Austere Centrist;HMW-128-R;Ground Unit;Force/Jedi;G;0
+Mace Windu, Dropping By;IC27-081-L;Ground Unit;Force/Jedi/Republic;G/W;0
+Mace Windu, Here With Backup;IC27-004-C;Leader;Force/Jedi/Republic;G/W;0
 Mace Windu, Leaping into Action;LOF-149-U;Ground Unit;R/W;1
 Mace Windu, Party Crasher;SOR-149-L;Ground Unit;R/W;3 # 1 foil
 Mace Windu, Vaapad Form Master;TWI-013-R;Leader;R/W;0
 Mae, Kill the Dream;HMW-055-L;Ground Unit;Force/Sith;Y/U/B;0
-Magistrate's Scout;LOF-032-C;Ground Unit;U/B;2
+Magistrate's Scout;LOF-032-C/IC27-018-C;Ground Unit;Imperial/Trooper;U/B;2
 MagnaGuard Wing Leader;TWI-082-U;Space Unit;G/B;1
 Maim;HMW-207-C;Event;Tactic;Y/B;0
 Major Partagaz, Healthcare Provider;SEC-081-R;Ground Unit;G/B;3
@@ -1408,6 +1472,7 @@ Maximum Firepower;SOR-234-C;Event;B;3
 Mayor's Majordomo, No Problem Groveling;ASH-217-U;Ground Unit;Official;Y;0
 Maz Kanata's Castle;SHD-021-C;Base;G;1
 Maz Kanata, Eclectic Pirate Queen;HMW-002-R;Leader;Underworld;G/Y;0
+Maz Kanata, It Calls to You;IC27-089-U;Ground Unit;Underworld;G;0
 Maz Kanata, Pirate Queen;SHD-096-R;Ground Unit;G/W;3
 Maz Kanata, The Light Guides;LOF-111-U;Ground Unit;G;3
 Maz Kanata, Where's My Boyfriend?;LAW-074-L;Ground Unit;Underworld;G/Y;0
@@ -1431,6 +1496,7 @@ Millennium Falcon, Dodging Patrols;LAW-068-U;Space Unit;Rebel/Vehicle/Transport;
 Millennium Falcon, Get Out And Push;JTL-249-S;Space Unit;W;3
 Millennium Falcon, Lando's Pride;SHD-204-U;Space Unit;Y/W;2
 Millennium Falcon, Piece of Junk;SOR-193-L;Space Unit;W/Y;2
+Millennium Falcon, YA-HOO!;IC27-158-R;Space Unit;Rebel/Vehicle/Transport;Y/W;0
 Milodon Rider;LAW-240-C;Ground Unit;Fringe/Creature;Y;0
 Mina Bonteri, Stop This War;SEC-094-U;Ground Unit;G/W;3
 Mind Trick;LOF-202-R;Event;Y/W;2
@@ -1442,6 +1508,7 @@ Mission Briefing;SOR-171-C;Event;R;3 # 1 hyperspace
 Mist Hunter, The Findsman's Pursuit;JTL-186-U;Space Unit;Y/B;2 # 1 foil
 Mister Bones, I Performed Violence;TWI-154-R;Ground Unit;R;1
 Modded Cohort;SHD-100-C;Ground Unit;G/W;3 # 1 foil
+Moff Gideon, Cold Calling;IC27-022-U;Ground Unit;Imperial/Official;U/B;0
 Moff Gideon, Formidable Commander;SHD-007-S;Leader;G/B;1
 Moff Gideon, I Know Everything;JTL-188-R;Ground Unit;Y/B;0
 Moff Gideon, Indomitable Warload;ASH-008-C;Leader;Imperial/Official;G/B;0
@@ -1453,19 +1520,22 @@ Moment of Peace;SOR-073-C/IC27-054-C;Event;Innate;U;3 # 1 hyperspace
 Mon Cal Cruiser;HMW-232-U;Space Unit;Rebel/Vehicle/Capital Ship;Y;0
 Mon Mothma, Clinging to Hope;SEC-103-R;Ground Unit;G/W;2
 Mon Mothma, Forming a Coalition;SEC-009-C;Leader;G/W;1 # 1 hyperspace
+Mon Mothma, Truth is an Abyss;IC27-077-L;Ground Unit;Rebel/Official;G/W;0
 Mon Mothma, Voice Of The Rebellion;SOR-096-U;Ground Unit;G/W;3
 Moral Authority;SEC-256-R;Upgrade;W;2
 Moralo Eval, Infamous Murderer;TS26-73-R;Ground Unit;Underworld;Y/B;1
 Morgan Elsbeth, Following the Call;LOF-005-R;Leader;G/B;0
 Morgan Elsbeth, Keeper of Many Secrets;TWI-035-R;Ground Unit;B/U;2
 Morgan Elsbeth, Life Abandoned;ASH-050-U;Ground Unit;Force/Night;U/B;0
+Morgan Elsbeth, Tales Based On Truths;IC27-179-R;Ground Unit;Force/Imperial/Night;B;0
 Mortar Trooper;ASH-142-U;Ground Unit;Imperial/Trooper;R/B;0
 Mos Eisley Modifier;ASH-074-U;Ground Unit;Fringe;U;0
-Mos Eisley;JTL-030-C/HMW-032-C;Base;Tatooine;Y;1
+Mos Eisley;JTL-030-C/HMW-032-C/IC27-012-S;Base;Tatooine;Y;1
 Mos Espa Watermonger;ASH-260-C;Ground Unit;Fringe;N;0
 Mother Talzin, Pledged to the Sisterhood;HMW-039-R;Ground Unit;Force/Night;R/U;0
 Mother Talzin, Power Through Magick;LOF-002-C;Leader;B/U;1
 Mother Talzin, Stealing the Spirit;TS26-26-R;Ground Unit;Force/Night;G/Y/B;1
+Mother Talzin, The Time Has Come;IC27-066-R;Ground Unit;Force/Night;G/B;0
 Mount Tantiss;SEC-026-C;Base;Y;1
 Mouse Droid;ASH-237-C;Ground Unit;Imperial/Droid;B;0
 Muckraker Crab Droid;SEC-135-U;Ground Unit;R/B;2
@@ -1495,6 +1565,7 @@ Nebula Ignition;JTL-080-L;Event;U;1
 Nebulon-C Frigate;ASH-081-C;Space Unit;New Republic/Vehicle/Capital Ship;U;1 # 1 hyperspace
 Neebray Manta;HMW-189-U;Space Unit;Creature;R;0
 Neel, The Cutest Boy;ASH-248-R;Ground Unit;Fringe;W;0
+Negotiator, Prepare the Troops;IC27-084-R;Space Unit;G/W;0
 Nemik's Manifesto;SEC-156-L;Upgrade;R/W;0
 Nevarro City, Restored;ASH-020-C;Base;Nevarro;U;0
 Nevarro City;SHD-022-C;Base;G;1 # 1 hyperspace
@@ -1529,17 +1600,20 @@ Nubian Star Skiff;SEC-116-C;Space Unit;G;3
 Numa, Still Fighting;HMW-088-U;Ground Unit;Rebel/Twi'lek;U;1
 Nute Gunray, Escaping Justice;SEC-031-R;Ground Unit;U/B;3 # 1 hyperfoil
 Nute Gunray, Perfectly Legal;HMW-105-U;Ground Unit;Separatist/Official;G/B;0
+Nute Gunray, Ring Ring, Space Calling;IC27-013-R;Ground Unit;Separatist/Official;U/B;0
 Nute Gunray, Vindictive Viceroy;TWI-002-C;Leader;B/U;1 # 1 hyperspace
 Nuvo Vindi, Blue Shadow Perfected;HMW-062-R;Ground Unit;Separatist;U/B;0
 Obedient Vanguard;TWI-104-C;Ground Unit;G;3
 Obi-Wan Kenobi, Courage Makes Heroes;LOF-008-C;Leader;G/W;1 # 1 hyperspace
 Obi-Wan Kenobi, Finding What Doesn't Exist;SEC-205-L;Ground Unit;Y/W;1
 Obi-Wan Kenobi, Following Fate;SOR-049-R;Ground Unit;U/W;3
+Obi-Wan Kenobi, I Sense a Trap;IC27-042-L;Ground Unit;Force/Jedi/Republic;U/W;0
 Obi-Wan Kenobi, Patient Mentor;TWI-003-C;Leader;U/W;1
 Obi-Wan Kenobi, Protective Padawan;LOF-096-S;Ground Unit;G/W;3
 Obi-Wan Kenobi, Protector of Felucia;LAW-036-L;Ground Unit;Force/Jedi/Republic;U/G/W;0
 Obi-Wan Kenobi, Steadfast Knight;TS26-40-R;Ground Unit;Force/Jedi/Republic;U/W;1
 Obi-Wan's Aethersprite, This is Why I Hate Flying;TWI-048-U;Space Unit;U/W;2
+Obi-Wan's Interceptor, Nothing Too Fancy;IC27-034-U;Space Unit;Jedi/Republic/Vehicle/Fighter;U/W;0
 Occupation Officer;HMW-242-C;Ground Unit;Imperial;B;0
 Occupier Siege Tank;SOR-165-C/JTL-167-C;Ground Unit;R;3
 Offworld Jawa;HMW-268-C;Ground Unit;Jawa;N;0
@@ -1596,6 +1670,7 @@ Padmé Amidala, Follow My Lead;TS26-04-R;Leader;Naboo/Republic/Official;G/W;1
 Padmé Amidala, Pursuing Peace;TWI-192-U;Ground Unit;Y/W;1
 Padmé Amidala, Serving the Republic;TWI-008-C;Leader;G/W;1 # 1 hyperspace
 Padmé Amidala, What Do You Have to Hide?;SEC-016-S;Leader;Y/W;1
+Padmé Amidala, With Great Pleasure;IC27-083-R;Ground Unit;Naboo/Republic/Official;G/W;0
 Paige Tico, Dropping the Hammer;JTL-046-U;Ground Unit;U/W;2
 Palace Chef Droid;ASH-073-C;Ground Unit;Underworld/Droid;U;0
 Paladin Training Corvette;LOF-099-C;Space Unit;G/W;3
@@ -1646,12 +1721,14 @@ Planetary Invasion;TWI-178-L;Event;R;0
 Plo Koon, I Don't Believe in Chance;LOF-050-U;Ground Unit;U/W;1
 Plo Koon, Koh-to-yah!;TWI-196-U;Ground Unit;Y/W;1 # 1 foil
 Poacher's Starfighter;HMW-153-C;Space Unit;Underworld/Vehicle/Fighter;R/B;0
+Poe Dameron, Hero of the Resistance;IC27-115-R;Ground Unit;Resistance;R/W;0
 Poe Dameron, I Can Fly Anything;JTL-013-R;Leader;R/W;1
 Poe Dameron, I'll Come Back For You;ASH-040-R;Ground Unit;Resistance;R/Y/W;0
 Poe Dameron, One Hell of a Pilot;JTL-100-U;Ground Unit;G/W;3 # 1 hyperspace
 Poe Dameron, Quick to Improvise;SHD-153-L;Ground Unit;R/W;2 # 1 foil
 Poggle the Lesser, Archduke of the Stalgasin Hive;TWI-080-R;Ground Unit;G/B;2
 Poggle the Lesser, Let the Executions Begin;HMW-012-C;Leader;Separatist/Official;R/B;1
+Poggle the Lesser, Secret Designs;IC27-145-R;Ground Unit;Separatist/Official;Y/B;0
 Point Rain Reclaimer;LOF-092-C;Ground Unit;G/W;3 # 1 foil
 Pointless to Resist;ASH-054-U;Upgrade;Condition;U/B;0
 Political Bully;SEC-241-C;Ground Unit;B;3
@@ -1678,6 +1755,8 @@ Prepare for Takeoff;SOR-125-U/JTL-128-C;Event;G;3
 Price on Your Head;SHD-125-C;Upgrade;G;3
 Priestesses of the Force, Eternal;LOF-072-U;Ground Unit;U;1
 Prime Minister Almec, Scheming Populist;TS26-28-R;Ground Unit;Mandalorian/Official;G/Y;1
+Princess Leia, Calculated Distraction;IC27-159-L;Ground Unit;Rebel/Official;Y/W;0
+Princess Leia, On a Diplomatic Mission;IC27-008-S;Leader;Rebel/Official;W/Y;0
 Principled Outlaw;SHD-201-C;Ground Unit;Y/W;3
 Prisoner of War;TWI-227-U;Event;Y;3 # 1 foil
 Private Manufacturing;TWI-257-U;Event;N;3 # 1 hyperspace
@@ -1707,6 +1786,7 @@ Pyrrhic Assault;TWI-103-L;Event;G;0
 Qi'ra, I Alone Survived;SHD-002-R;Leader;U/B;1
 Qi'ra, Master of Teräs Käsi;ASH-226-U;Ground Unit;Underworld;Y;1
 Qi'ra, Playing Her Part;SHD-202-R;Ground Unit;Y/W;1
+Qi'ra, Survivor;IC27-045-R;Ground Unit;Underworld;U;0
 Qimir, Everyone Has a Weakness;HMW-196-R;Ground Unit;Force;Y/B;0
 Quarren Contractor;LAW-060-C;Ground Unit;Underworld;G/R;2
 Quasar TIE Carrier;JTL-243-C;Space Unit;B;2
@@ -1718,6 +1798,7 @@ Qui-Gon Jinn's Lightsaber;LOF-201-S;Upgrade;Y/W;3
 Qui-Gon Jinn, Influencing Chance;LAW-237-R;Ground Unit;Force/Jedi/Republic;Y;0
 Qui-Gon Jinn, Student of the Living Force;LOF-016-S;Leader;Y/W;1
 Qui-Gon Jinn, The Negotiations Will Be Short;LOF-200-L;Ground Unit;Y/W;0
+Qui-Gon Jinn, Unwavering Belief;IC27-079-U;Ground Unit;Force/Jedi/Republic;G/W;0
 Qui-Gon Jinn, We'll Handle This;HMW-078-L;Ground Unit;Force/Jedi/Republic;U/W;0
 Quinlan Vos, Dark Disciple;LOF-163-U;Ground Unit;R;3
 Quinlan Vos, Sticking the Landing;TWI-018-C;Leader;W/Y;1
@@ -1727,8 +1808,10 @@ R2-D2, Getting His Chance;TS26-62-U;Ground Unit;Republic/Droid;R/W;2
 R2-D2, Ignoring Protocol;SOR-236-S/IC27-186-S;Ground Unit;Rebel/Droid;W;3
 R2-D2, Known to Make Mistakes;IBH-011-S/IBH-049-S;Ground Unit;Y/W;0
 R2-D2, Part of the Plan;LAW-145-S;Ground Unit;Rebel/Droid;G/W;0
+R2-D2, The First Protagonist;IC27-151-R;Ground Unit;Rebel/Droid;Y/W;0
 R5-D4, Built for Adventure;ASH-156-U;Ground Unit;Droid;R/W;0
 Raddus, Holdo's Final Command;JTL-104-R;Space Unit;G/W;1
+Raddus, Hope of the Resistance;IC27-043-R;Space Unit;Resistance/Vehicle/Capital Ship;U/W;0
 Radiant VII, Ambassadors' Arrival;JTL-226-L;Space Unit;Y;1
 Radiant VII, Negotiating For Naboo;HMW-079-U;Space Unit;Republic/Vehicle/Transport;U/W;0
 Rafa Martez, Shrewd Sister;JTL-219-U;Ground Unit;Y;1
@@ -1748,6 +1831,7 @@ Raze to Ruin;HMW-161-R;Event;Disaster/Plan;R/B;0
 Razor Crest, Outfitted Armament;MV26-2-U/ASH-172-U;Space Unit;Mandalorian/Vehicle/Transport;R;1
 Razor Crest, Reliable Gunship;SHD-044-S;Space Unit;U/W;3
 Razor Crest, Ride For Hire;JTL-223-U;Space Unit;Y;2
+Razor Crest, Stay Off the Ice;IC27-172-U;Space Unit;Mandalorian/Vehicle/Transport;Y;0
 Reanimated Night Trooper;ASH-045-C;Ground Unit;Imperial/Night/Undead/Trooper;U/B;0
 Rebel Assault;SOR-103-U;Event;G/W;3 # 2 hyperspace, 1 hyperfoil
 Rebel Blockade Runner;LAW-222-C;Space Unit;Rebel/Vehicle/Transport;Y/W;0
@@ -1770,6 +1854,7 @@ Recruit;SOR-123-C;Event;G;3 # 2 foil, 1 hyperspace
 Red Five, Running the Trench;JTL-151-U;Space Unit;R/W;3
 Red Leader, Form Up;JTL-101-U;Space Unit;G/W;2
 Red Leader, Strike the Reactor;ASH-037-R;Space Unit;Rebel/Vehicle/Figher;G/Y/W;0
+Red Leader, Wait For My Signal;IC27-075-U;Space Unit;Rebel/Vehicle/Fighter;G/W;0
 Red Squadron X-Wing;JTL-051-C;Space Unit;U/W;3
 Red Squadron Y-Wing;JTL-149-C;Space Unit;R/W;2
 Red Three, Unstoppable;SOR-144-R;Space Unit;R/W;1
@@ -1834,6 +1919,8 @@ Reveal Intentions;TS26-80-U;Event;Gambit;Y;2
 Rex's DC-17s, This Ship is Going Down;TS26-63-R;Upgrade;Item/Weapon;R/W;1
 Rex, No Other Option;TS26-06-R;Leader;Clone/Trooper;R/W;1
 Rex, Outserved His Purpose;HMW-141-U;Ground Unit;Fringe/Clone;G;0
+Rey, Embracing Destiny;IC27-120-L;Ground Unit;Force;R/W;0
+Rey, In Balance;IC27-002-C;Leader;Force/Resistance;U/W;0
 Rey, Keeping the Past;SHD-046-L;Ground Unit;U/W;2 # 1 hyperspace
 Rey, More Than a Scavenger;SHD-004-C;Leader;U/W;1 # 1 hyperspace
 Rey, Nobody;LOF-012-R;Leader;R/W;1 # 1 hyperspace
@@ -1859,6 +1946,7 @@ Rogue Squadron Speeder;IBH-004-S/IBH-017-S/IBH-034-S;Ground Unit;G/W;0
 Rogue-class Starfighter;JTL-241-C/IC27-181-C;Space Unit;B;2
 Rookie Rocket-Jumper;LAW-227-C;Ground Unit;Underworld/Twi'lek;Y;0
 Rose Tico, Dedicated to the Cause;SHD-045-U;Ground Unit;U/W;3
+Rose Tico, In the Fight;IC27-040-U;Ground Unit;Resistance;U/W;0
 Rose Tico, Now It's Worth It;LAW-223-R;Ground Unit;Resistance;Y/W;0
 Rose Tico, Saving What We Love;JTL-004-C;Leader;U/W;1 # 1 hyperspace
 Rotunda Senate Guards;SEC-063-C/IC27-050-C;Ground Unit;Republic/Trooper;U;3
@@ -1885,6 +1973,7 @@ Sabine Wren, Bargaining On Belief;ASH-006-C;Leader;Jedi/Mandalorian/Spectre;B/W;
 Sabine Wren, Explosives Artist;SOR-142-U;Ground Unit;R/W;3
 Sabine Wren, Galvanized Revolutionary;SOR-014-C;Leader;R/W;1 # 1 hyperspace
 Sabine Wren, I Learned the Hard Way;ASH-208-U;Ground Unit;Jedi/Mandalorian/Spectre;Y/W;0
+Sabine Wren, Liberator of Krownest;IC27-119-R;Ground Unit;Mandalorian/Rebel/Spectre;R/W;0
 Sabine Wren, Spectre Five;LAW-078-U;Ground Unit;Mandalorian/Rebel/Spectre;R/Y/W;0
 Sabine Wren, You Can Count On Me;TWI-195-R;Ground Unit;Y/W;0
 Sabine's Lightsaber, Not Alone;ASH-114-R;Upgrade;Item/Weapon/Lightsaber;G/W;0
@@ -1912,6 +2001,7 @@ Savareen Survivor;LAW-188-C;Ground Unit;Fringe;R;0
 Saw Gerrera's U-Wing, Breaking the Rules;SEC-174-R;Space Unit;R;0
 Saw Gerrera, Bring Down the Empire;LAW-001-R;Leader;Rebel;G/R;0
 Saw Gerrera, Extremist;SOR-153-R;Ground Unit;R;1
+Saw Gerrera, For the Cause;IC27-126-R;Ground Unit;Rebel;R;0
 Saw Gerrera, Resistance is Not Terrorism;TWI-150-R;Ground Unit;R/W;0
 Saw Gerrera, Shadowlands Insurgent;HMW-119-R;Ground Unit;Rebel;G/W;0
 Scanning Officer;SHD-114-U;Ground Unit;G;3
@@ -2020,6 +2110,7 @@ Sorcerers of Tund;LOF-214-C;Ground Unit;Y;3 # 1 hyperspace
 Sorcerous Blast;LOF-172-C;Event;R;2
 Soresu Stance;LOF-076-U;Event;U;3 # 1 foil
 Soulless One, Customized for Grievous;TWI-179-U;Space Unit;B/Y;2
+Soulless One, Soulless Fun;IC27-019-L;Space Unit;Separatist/Vehicle/Fighter;U/B;0
 Soulless One, Swift and Agile;SEC-190-U;Space Unit;Y/B;2 # 1 hyperspace
 Spare the Target;SHD-206-U;Event;Y/W;3
 Spark of Hope;SHD-105-U;Event;G/W;3
@@ -2077,8 +2168,10 @@ Superlaser Blast;SOR-043-L;Event;U/B;1
 Superlaser Technician;SOR-083-C/SHD-085-S;Ground Unit;G/B;3 # 1 foil, 1 hyperspace
 Supporting Eta-2;JTL-160-C;Space Unit;R;3 # 1 foil
 Supremacy TIE/sf;LOF-034-C;Space Unit;U/B;3
+Supremacy, Destroy the Resistance;IC27-110-L;Space Unit;First Order/Vehicle/Capital Ship;R/B;0
 Supremacy, Of Unimaginable Size;LOF-089-L;Space Unit;G/B;1
 Supreme Council Aide;SEC-237-C;Ground Unit;B;3
+Supreme Leader Snoke, Darkness Rising;IC27-109-L;Ground Unit;Force/First Order/Official;R/B;0
 Supreme Leader Snoke, In the Seat of Power;LOF-006-C;Leader;G/B;1
 Supreme Leader Snoke, Shadow Ruler;SHD-037-L;Ground Unit;U/B;1
 Surface Assault Bomber;IBH-078-S/IBH-093-S/IBH-094-S;Space Unit;R/B;0
@@ -2119,6 +2212,7 @@ Tam Ryvora, Searching for Purpose;JTL-035-R;Ground Unit;U/B;0
 Tandem Assault;JTL-124-C/IC27-095-U;Event;Tactic;G;3 # 1 hyperspace
 Tantive IV, Carrying Hope;LAW-109-U;Space Unit;Rebel/Vehicle/Capital Ship;U/W;0
 Tantive IV, Fleeing the Empire;JTL-252-U;Space Unit;W;3 # 1 foil
+Tantive IV, For Alderaan;IC27-160-R;Space Unit;Rebel/Vehicle/Capital Ship;Y/W;0
 Taramyn Barcona, Eyes Front!;LAW-040-U;Ground Unit;Rebel/Trooper;U/G;1
 Tarfful, Fighting from the Shadowlands;HMW-010-C;Leader;Rebel/Wookiee;G/W;0
 Tarfful, Kashyyyk Chieftain;SHD-250-R;Ground Unit;W;1
@@ -2174,16 +2268,20 @@ The Galleon, Marauding Pirate Ship;SEC-141-U;Space Unit;R/B;3 # 1 hyperspace
 The Ghost, Heart of the Family;JTL-053-L;Space Unit;U/W;0
 The Ghost, Home of the Spectres;LAW-069-R;Space Unit;Rebel/Vehicle/Transport/Spectre;G/Y/W;0
 The Ghost, Spectre Home Base;SOR-050-U;Space Unit;U/W;3
+The Ghost, Whale Watching;IC27-122-R;Space Unit;Rebel/Vehicle/Transport/Spectre;R/W;0
 The Great Mothers, With Strange Magicks;ASH-101-R;Ground Unit;Force/Night;G/B;0
 The Great Progenitor, First of the Drengir;HMW-067-L;Ground Unit;Creature;U/B;0
 The Holy City;LOF-030-C;Base;Y;1
+The Inquisitor's TIE, Would Rather Win;IC27-104-R;Space Unit;Imperial/Vehicle/Fighter/Inquisitor;R/B;0
 The Invasion of Christophsis;TWI-078-L;Event;U;0
+The Invisible Hand, Confederate Might;IC27-149-R;Space Unit;Separatist/Vehicle/Capital Ship;Y/B;0
 The Invisible Hand, Crawling With Vultures;JTL-089-R;Space Unit;G/B;0
 The Invisible Hand, Imposing Flagship;TWI-234-R;Space Unit;B;2
 The Legacy Run, Doomed Debris;LOF-213-L;Space Unit;Y;0
 The Mandalorian's Rifle;SHD-251-S;Upgrade;W;3
 The Mandalorian, Cleaning Up Nevarro;SEC-209-R;Ground Unit;Y/W;2 # 1 hyperspace
 The Mandalorian, Devoted Rescuer;ASH-062-L;Ground Unit;Mandalorian;W/U;0
+The Mandalorian, From the Shadows;IC27-157-R;Ground Unit;Mandalorian/Bounty Hunter;Y/W;0
 The Mandalorian, Let's See the Puck;LAW-052-L;Ground Unit;Mandalorian/Bounty Hunter;U/R;0
 The Mandalorian, Sworn to the Creed;SHD-018-S;Leader;Y/W;1
 The Mandalorian, We Can't Keep Running;ASH-014-R;Leader;Mandalorian;R/W;0
@@ -2218,6 +2316,7 @@ Thermal Detonator;LAW-201-R;Upgrade;Item/Weapon;R;0
 Thermal Oscillator;JTL-025-R;Base;R;0
 They Hate That Ship;JTL-155-R;Event;R/W;0
 Third Sister, Cycle of Vengeance;HMW-051-L;Ground Unit;Force/Imperial/Inquisitor;R/Y/B;0
+Third Sister, Reckless;IC27-102-R;Ground Unit;Force/Imperial/Inquisitor;R/B;0
 Third Sister, Seething With Ambition;LOF-010-C;Leader;R/B;1 # 1 hyperspace
 This Is The Way;SHD-253-U;Event;W;3 # 1 foil
 Thralls of the Coven;LOF-136-C;Ground Unit;R/B;3
@@ -2341,6 +2440,7 @@ Victor Leader, Leading from the Front;JTL-085-R;Space Unit;G/B;0
 Victor Squadron, In Attack Formation;HMW-203-U;Space Unit;Imperial/Vehicle/Fighter;Y/B;0
 Vigil, Securing the Future;SEC-050-L;Space Unit;U/W;1
 Vigilance;SOR-058-L;Event;U;1
+Vigilant Defense;IC27-046-U;Event;Tactic;U;0
 Vigilant Honor Guards;SOR-048-C;Ground Unit;U/W;3 # 1 hyperspace
 Vigilant Pursuit Craft;SHD-065-C;Space Unit;U;3
 Vigilant Scouts;LAW-120-C;Ground Unit;Underworld/Bounty Hunter;U;0
@@ -2373,6 +2473,7 @@ Wartime Refugee;TS26-43-C;Ground Unit;Twi'lek;U;3
 Wartime Trade Official;TWI-032-C;Ground Unit;B/U;3
 Warzone Lieutenant;SHD-110-C;Ground Unit;G;3 # 1 hyperspace
 Wat Tambor, Techno Union Foreman;TWI-006-R;Leader;G/B;0
+Wat Tambor, Warped Warbling;IC27-143-U;Ground Unit;Separatist/Official;Y/B;0
 Watch This;IBH-052-S;Event;Y;0
 Watchful;LAW-125-C;Upgrade;Learned;U;0
 Watto, No Money, No Parts, No Deal;LOF-065-U;Ground Unit;U;2
@@ -2418,6 +2519,7 @@ Yaddle, A Chance To Make Things Right;LOF-045-R;Ground Unit;U/W;0
 Yanna, Sanctuary Elder;HMW-076-U;Ground Unit;Wookiee;U/W;0
 Yellow Aces Bomber;ASH-253-U;Space Unit;New Republic/Vehicle/Fighter;W;0
 Yoda's Lightsaber;LOF-102-R;Upgrade;G/W;0
+Yoda, A Disturbing Puzzle;IC27-035-L;Ground Unit;Force/Jedi/Republic;U/W;0
 Yoda, Begun, the Clone War Has;TS26-14-R;Ground Unit;Force/Jedi/Republic;U/G/W;1
 Yoda, My Ally is the Force;LOF-101-L;Ground Unit;G/W;1 # 1 hyperspace
 Yoda, Old Master;SOR-045-U;Ground Unit;U/W;3 # 1 foil
@@ -2444,121 +2546,17 @@ Zuckuss, Bounty Hunter for Hire;SHD-190-U;Ground Unit;Y/B;3
 Zuckuss, Dangerous;LAW-064-R;Ground Unit;Underworld/Bounty Hunter;G/Y/B;1
 Zuckuss, The Findsman;LOF-204-L;Ground Unit;Y;0
 Zygerrian Starhopper;JTL-183-C;Space Unit;Y/B;3 # 1 foil
-Darth Vader, No One to Stop Us;IC27-001-S;Leader;Force/Imperial/Sith;U/B;0
-Rey, In Balance;IC27-002-C;Leader;Force/Resistance;U/W;0
-Kylo Ren, Supreme Leader;IC27-003-C;Leader;Force/First Order/Official;G/B;0
-Mace Windu, Here With Backup;IC27-004-C;Leader;Force/Jedi/Republic;G/W;0
-Darth Maul, Mechanism of Menace;IC27-005-C;Leader;Force/Sith;R/B;0
-Luke Skywalker, I Have to Face Him;IC27-006-C;Leader;Force/Jedi/Rebel;R/W;0
-Asajj Ventress, Bald and Beautiful;IC27-007-C;Leader;Force/Separatist/Sith;Y/B;0
-Princess Leia, On a Diplomatic Mission;IC27-008-S;Leader;Rebel/Official;W/Y;0
-# IC27-009 missing
-# IC27-012 missing
-# IC27-013 missing
-# IC27-014 missing
-# IC27-017 missing
-# IC27-018 missing
-# IC27-019 missing
-# IC27-020 missing
-# IC27-021 missing
-Moff Gideon, Cold Calling;IC27-022-U;Ground Unit;Imperial/Official;U/B;0
-# IC27-023 missing
-Grand Admiral Thrawn, Listen to Me Carefully;IC27-024-R;Ground Unit;Imperial/Official;U/B;0
-Darth Sidious, Move Against the Jedi;IC27-026-R;Ground Unit;Force/Separatist/Sith;U/B;0
-# IC27-027 missing
-
-Chimaera, Grand Admiral's Might;IC27-029-R;Space Unit;Imperial/Vehicle/Capital Ship;U/B;0
-BB-8, Frazzled Friend;IC27-031-R;Ground Unit;Resistance/Droid;U/W;0
-Kaydel Connix, Keep Going!;IC27-032-U;Ground Unit;Resistance;U/W;0
-Obi-Wan's Interceptor, Nothing Too Fancy;IC27-034-U;Space Unit;Jedi/Republic/Vehicle/Fighter;U/W;0
-Yoda, A Disturbing Puzzle;IC27-035-L;Ground Unit;Force/Jedi/Republic;U/W;0
-Finn, Stand and Fight;IC27-037-R;Ground Unit;Resistance;U/W;0
-Admiral Holdo, We Are The Spark;IC27-038-R;Ground Unit;Resistance/Official;U/W;0
-Ahsoka Tano, Not on My Death Watch;IC27-039-L;Ground Unit;Force/Jedi/Republic;U/W;0
-Rose Tico, In the Fight;IC27-040-U;Ground Unit;Resistance;U/W;0
-Captain Rex, Staunch Advocate;IC27-041-R;Ground Unit;Republic/Clone/Trooper;U/W;0
-Obi-Wan Kenobi, I Sense a Trap;IC27-042-L;Ground Unit;Force/Jedi/Republic;U/W;0
-Raddus, Hope of the Resistance;IC27-043-R;Space Unit;Resistance/Vehicle/Capital Ship;U/W;0
-Qi'ra, Survivor;IC27-045-R;Ground Unit;Underworld;U;0
-Vigilant Defense;IC27-046-U;Event;Tactic;U;0
-Dexter Jettster, OBI-WANNNN!!!;IC27-049-U;Ground Unit;Fringe;U;0
-Allegiant General Pryde, Heartless Efficiency;IC27-056-U;Ground Unit;First Order/Official;G/B;0
-Director Krennic, Architect of Annihilation;IC27-057-R;Ground Unit;Imperial/Official;G/B;0
-General Veers, Prepared;IC27-058-U;Ground Unit;Imperial/Official;G/B;0
-Jabba the Hutt, Bounties Left and Right;IC27-060-R;Ground Unit;Underworld/Hutt;G/B;0
-Admiral Motti, Conan in Command;IC27-062-R;Ground Unit;Imperial/Official;G/B;0
-Kylo's TIE Silencer, Follow My Lead;IC27-063-R;Space Unit;First Order/Vehicle/Fighter;G/B;0
-Darth Maul, Mindful Apprentice;IC27-065-R;Ground Unit;Force/Sith;G/B;0
-Mother Talzin, The Time Has Come;IC27-066-R;Ground Unit;Force/Night;G/B;0
-Darth Vader, Useless to Resist;IC27-067-L;Ground Unit;Force/Imperial/Sith;G/B;0
-Devastator, Lord Vader's Flagship;IC27-068-L;Space Unit;Imperial/Vehicle/Capital Ship;G/B;0
-C-3PO, Impulse Buy;IC27-070-R;Ground Unit;Rebel/Droid;G/W;0
-Avar Kriss, For Light and Life;IC27-071-R;Ground Unit;Force/Jedi/Republic;G/W;0
-Red Leader, Wait For My Signal;IC27-075-U;Space Unit;Rebel/Vehicle/Fighter;G/W;0
-Clone Commander Cody, Loyal to the Republic;IC27-076-R;Ground Unit;G/W;0
-Mon Mothma, Truth is an Abyss;IC27-077-L;Ground Unit;Rebel/Official;G/W;0
-Anakin Skywalker, Destined For Darkness;IC27-078-L;Ground Unit;Force/Jedi/Republic;G/W;0
-Qui-Gon Jinn, Unwavering Belief;IC27-079-U;Ground Unit;Force/Jedi/Republic;G/W;0
-Mace Windu, Dropping By;IC27-081-L;Ground Unit;Force/Jedi/Republic;G/W;0
-Padmé Amidala, With Great Pleasure;IC27-083-R;Ground Unit;Naboo/Republic/Official;G/W;0
-Negotiator, Prepare the Troops;IC27-084-R;Space Unit;G/W;0
-Enfys Nest, No More!;IC27-086-R;Ground Unit;Underworld;G;0
-Issue a Command;IC27-087-U;Event;Plan;G;0
-Maz Kanata, It Calls to You;IC27-089-U;Ground Unit;Underworld;G;0
-Commander Pyre, Golden Menace;IC27-098-U;Ground Unit;First Order/Trooper;R/B;0
-Eighth Brother, Ill-Fated Escape;IC27-099-U;Ground Unit;Force/Imperial/Inquisitor;R/B;0
-General Hux, Fire Ventral Cannons!;IC27-101-R;Ground Unit;First Order/Official;R/B;0
-Third Sister, Reckless;IC27-102-R;Ground Unit;Force/Imperial/Inquisitor;R/B;0
-Grand Inquisitor, How The Mighty Will Fall;IC27-103-R;Ground Unit;Force/Imperial/Inquisitor;R/B;0
-The Inquisitor's TIE, Would Rather Win;IC27-104-R;Space Unit;Imperial/Vehicle/Fighter/Inquisitor;R/B;0
-Kylo Ren, Relentless;IC27-106-L;Ground Unit;Force/First Order;R/B;0
-Aurra Sing, Getting Even;IC27-107-R;Ground Unit;Underworld/Bounty Hunter;R/B;0
-Supreme Leader Snoke, Darkness Rising;IC27-109-L;Ground Unit;Force/First Order/Official;R/B;0
-Supremacy, Destroy the Resistance;IC27-110-L;Space Unit;First Order/Vehicle/Capital Ship;R/B;0
-Ezra Bridger, Down With the Freedom;IC27-113-R;Ground Unit;Force/Jedi/Rebel/Spectre;R/W;0
-Cassian Andor, Blending In;IC27-114-U;Ground Unit;Rebel;R/W;0
-Poe Dameron, Hero of the Resistance;IC27-115-R;Ground Unit;Resistance;R/W;0
-Black One, Draw Fire, Twice;IC27-116-R;Space Unit;Resistance/Vehicle/Fighter;R/W;0
-Hera Syndulla, Against the Odds;IC27-117-U/P26-277-U;Ground Unit;Rebel/Twi'lek/Spectre;R/W;0
-Sabine Wren, Liberator of Krownest;IC27-119-R;Ground Unit;Mandalorian/Rebel/Spectre;R/W;0
-Rey, Embracing Destiny;IC27-120-L;Ground Unit;Force;R/W;0
-Kanan Jarrus, Sometimes I Hate Being Right;IC27-121-U;Ground Unit;Force/Jedi/Rebel/Spectre;R/W;0
-The Ghost, Whale Watching;IC27-122-R;Space Unit;Rebel/Vehicle/Transport/Spectre;R/W;0
-Jyn Erso, Her Father's Revenge;IC27-123-L;Ground Unit;Rebel;R/W;0
-K-2SO, Evacuate the Vault Door;IC27-124-R;Ground Unit;Rebel/Droid;R/W;0
-Saw Gerrera, For the Cause;IC27-126-R;Ground Unit;Rebel;R;0
-Act of Aggression;IC27-127-U;Event;Innate;R;0
-Banshee, Scream Machine;IC27-138-R;Space Unit;Separatist/Vehicle/Transport;Y/B;0
-Greedo, Big-Timer;IC27-142-R;Ground Unit;Underworld/Bounty Hunter;Y/B;0
-Wat Tambor, Warped Warbling;IC27-143-U;Ground Unit;Separatist/Official;Y/B;0
-Jango Fett, Straight Shooter;IC27-144-R;Ground Unit;Separatist/Bounty Hunter;Y/B;0
-Poggle the Lesser, Secret Designs;IC27-145-R;Ground Unit;Separatist/Official;Y/B;0
-Boba Fett, Compensated If He Dies;IC27-146-R;Ground Unit;Underworld/Bounty Hunter;Y/B;0
-Asajj Ventress, Death From Above;IC27-147-L;Ground Unit;Force/Separatist/Sith;Y/B;0
-Count Dooku, Silver-Tongued;IC27-148-L;Ground Unit;Force/Separatist/Sith/Official;Y/B;0
-The Invisible Hand, Confederate Might;IC27-149-R;Space Unit;Separatist/Vehicle/Capital Ship;Y/B;0
-R2-D2, The First Protagonist;IC27-151-R;Ground Unit;Rebel/Droid;Y/W;0
-Greef Karga, I Celebrate Your Success;IC27-153-U;Ground Unit;Official;Y/W;0
-Han Solo, Gamblin' Man;IC27-155-L;Ground Unit;Rebel;Y/W;0
-The Mandalorian, From the Shadows;IC27-157-R;Ground Unit;Mandalorian/Bounty Hunter;Y/W;0
-Millennium Falcon, YA-HOO!;IC27-158-R;Space Unit;Rebel/Vehicle/Transport;Y/W;0
-Princess Leia, Calculated Distraction;IC27-159-L;Ground Unit;Rebel/Official;Y/W;0
-Tantive IV, For Alderaan;IC27-160-R;Space Unit;Rebel/Vehicle/Capital Ship;Y/W;0
-Chewbacca, Cool Backpack;IC27-162-U;Ground Unit;Rebel/Wookiee;Y/W;0
-Bo-Katan Kryz, Right Place, Right Time;IC27-163-R;Ground Unit;Mandalorian;Y/W;0
-Luke Skywalker, Overplaying His Hand;IC27-165-L;Ground Unit;Force/Rebel;Y/W;0
-I've Got A Bad Feeling;IC27-166-U/P26-269-U;Event;Innate;Y/W;0
-Lando Calrissian, Check This Out;IC27-167-R;Ground Unit;Official;Y;0
-Cunning Ploy;IC27-168-U;Event;Trick;Y;0
-Razor Crest, Stay Off the Ice;IC27-172-U;Space Unit;Mandalorian/Vehicle/Transport;Y;0
-Morgan Elsbeth, Tales Based On Truths;IC27-179-R;Ground Unit;Force/Imperial/Night;B;0
-Jar Jar Binks, Bumbling Representative;IC27-187-R;Ground Unit;Republic/Gungan/Official;W;0
 ** END **
 Kylo Ren, Force Majeure;SKY-003-S;Leader;Force/First Order/Official;U/B;0
 Rey, All The Jedi;SKY-014-S;Leader;Force/Jedi/Resistance;R/W;0
+Tomb of Bane;SKY-021-R;Base;Moraband;U;0
+Coven Enclave;SKY-022-R;Base;Brendok;G;0
+The Imperial Palace;SKY-027-R;Base;Coruscant;R;0
+Caretaker Village;SKY-028-R;Base;Ahch-To;Y;0
 Thrawn's Legionnaire;SKY-044-U;Ground Unit;Imperial/Night/Undead/Trooper;U/B;0
 Albrekh, Sith Alchemist;SKY-046-R;Ground Unit;First Order/Sith;U/B;0
 Supporting UA-TT;SKY-049-S;Ground Unit;First Order/Vehicle/Walker;U/B;0
 Kylo Ren's Lightsaber, Watch Your Fingers;SKY-053-S;Upgrade;Item/Weapon/Lightsaber;U/B;0
 Anakin Skywalker, Small Fry;SKY-058-U;Ground Unit;Force;U/W;0
 Luke Skywalker, Like My Father Before Me;SKY-067-L;Ground Unit;Force/Jedi/Rebel;U/W;0
+Trudgen, Trophy Collector;SKY-097-S;Ground Unit;First Order;G/B;0
