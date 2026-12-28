@@ -1301,18 +1301,18 @@ Knight's Saber;LOF-151-C;Upgrade;Item/Weapon/Lightsaber;R/W;3 # 1 hyperspace
 Knobby White Ice Spider;ASH-178-U;Ground Unit;Creature;R;0
 Knowledge and Defense;SEC-075-C;Event;Learned;U;3 # 1 hyperspace
 Koiogran Turn;JTL-179-C;Event;Tactic;R;2
-# Done through here
-Koska Reeves, Loyal Nite Owl;SHD-150-R;Ground Unit;R/W;1
+Koska Reeves, Loyal Nite Owl;SHD-150-R;Ground Unit;Mandalorian/Trooper;R/W;1
 Koska Reeves, Warrior of Mandalore;ASH-079-R;Ground Unit;Mandalorian;U;0
 Kouhun Assassination;TS26-33-R;Event;Gambit;Y/U/B;1
-Kowakian Monkey-Lizard;LOF-257-C;Ground Unit;N;3
-Kragan Gorr, Warbird Captain;SHD-241-R;Ground Unit;B;3
-Kraken, Confederate Tactician;TWI-084-U;Ground Unit;G/B;3
-Krayt Dragon;SHD-172-L;Ground Unit;R;1
-Kreia's Whispers;SEC-232-C;Event;Y;3
+Kowakian Monkey-Lizard;LOF-257-C;Ground Unit;Creature;N;3
+Kragan Gorr, Warbird Captain;SHD-241-R;Ground Unit;Underworld;B;3
+Kraken, Confederate Tactician;TWI-084-U;Ground Unit;Separatist/Droid;G/B;3
+Krayt Dragon;SHD-172-L;Ground Unit;Creature;R;1
+Kreia's Whispers;SEC-232-C;Event;Force/Learned;Y;3
 Krrsantan, Hit and Run;LAW-084-R;Ground Unit;Underworld/Wookiee/Bounty Hunter;R/Y;0
-Krrsantan, Muscle For Hire;SHD-139-U;Ground Unit;R/B;3 # 1 foil
+Krrsantan, Muscle For Hire;SHD-139-U;Ground Unit;Underworld/Wookiee/Bounty Hunter;R/B;3 # 1 foil
 Krrsantan, Santo;HMW-046-R;Ground Unit;Underworld/Wookiee;G/R;0
+# Done through here
 Kryze Castle;ASH-022-C;Base;Kalevala;G;0
 Kuiil, I Have Spoken;SHD-041-U;Ground Unit;U/W;2
 Kylo Ren's Command Shuttle, Icon of Authority;SEC-032-L;Space Unit;U/B;1
@@ -2553,6 +2553,7 @@ Tomb of Bane;SKY-021-R;Base;Moraband;U;0
 Coven Enclave;SKY-022-R;Base;Brendok;G;0
 The Imperial Palace;SKY-027-R;Base;Coruscant;R;0
 Caretaker Village;SKY-028-R;Base;Ahch-To;Y;0
+Grogu, Child of Two Worlds;SKY-035-L;Ground Unit;Force;G/R/W;0
 Thrawn's Legionnaire;SKY-044-U;Ground Unit;Imperial/Night/Undead/Trooper;U/B;0
 Albrekh, Sith Alchemist;SKY-046-R;Ground Unit;First Order/Sith;U/B;0
 Supporting UA-TT;SKY-049-S;Ground Unit;First Order/Vehicle/Walker;U/B;0
@@ -2560,3 +2561,7 @@ Kylo Ren's Lightsaber, Watch Your Fingers;SKY-053-S;Upgrade;Item/Weapon/Lightsab
 Anakin Skywalker, Small Fry;SKY-058-U;Ground Unit;Force;U/W;0
 Luke Skywalker, Like My Father Before Me;SKY-067-L;Ground Unit;Force/Jedi/Rebel;U/W;0
 Trudgen, Trophy Collector;SKY-097-S;Ground Unit;First Order;G/B;0
+General Hux, Malicious Compliance;SKY-098-S;Ground Unit;First Order/Official;G/B;0
+Night Buzzard, Floating Dungeon;SKY-103-S;Space Unit;First Order/Vehicle/Transport;G/B;0
+Shmi Skywalker, Don't Look Back;SKY-107-U;Ground Unit;Fringe;G/W;0
+Rose Tico, I Saved You, Dummy;SKy-115-R;Ground Unit;Resistance;G/W;0

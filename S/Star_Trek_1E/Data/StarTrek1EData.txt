@@ -2284,6 +2284,8 @@ Symbiont Diagnosis;Mission;Planet;Deep Space 9;2204;;2;0
 System 5 Disruptors;Event;;Deep Space 9/Reflections;2205,3598;;4;1
 System-Wide Cascade Failure;Dilemma;Dual;Q Continuum;2206;;4;1
 T'Greth;Personnel;Klingon;The Borg;2235;;2;2
+T'Kar;Personnel;Klingon;Deep Space 9/Trouble with Tribbles Starter Decks;2295,4440,7162;;2;0
+T'Lar;Personnel;Federation;The Motion Pictures;2296,7302;;2;0
 T'Lara;Personnel;Federation;Homefront III;4115;;4;4
 T'Lor;Personnel;Federation;Deep Space 9;399;;4;0
 T'Mir;Personnel;Vulcan;Dramatis Personae;8389;;2;0
@@ -2466,8 +2468,12 @@ Three of Nineteen;Personnel;Borg;First Contact;398;;4;0
 Three-Dimensional Thinking;Interrupt;;First Contact;1059;;4;0
 Tierna;Personnel;Kazon;Voyager/Virtual Promos;1060,7317;;2;1 # have 1 VOY
 Tijuana Crass;Q Event;;Q Continuum;1061;;4;4
+Time to Reconsider;Interrupt;;Deep Space 9;2292;;4;0
 Time Travel Pod;Artifact;;Premiere;2293,6292,6655,7018,7940,8304;;2;0 # Needs errata
+Timepod Ring;Event;;All Good Things/Virtual Promos;2291,5580,8429,8470;;4;0
+Timicin;Personnel;Non-Aligned;Q Continuum;2294;;2;0
 Tinkerer;Incident;;Crossover;4745;;4;4
+To Be or Not to Be;Event;;The Motion Pictures;2297,7303;;4;0
 Toby Russell;Personnel;Federation;Premiere;2298,6293,6656,7019,7525,7941,8305;;2;2
 Tog;Personnel;Ferengi;Rules of Acquisition/Homefront III;2299,4117;;3;3
 Tokath;Personnel;Romulan;Premiere;2300,6294,6657,7020,7942;;2;1
@@ -2652,9 +2658,8 @@ Zetal;Personnel;Klingon;Blaze of Glory;472;;4;0
 Zibalian Transport;Ship;Non-Aligned;Premiere;473,6035,6398,6761,7683,8047;;4;0
 Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 
-# Done through card 2290
-#2293
-#2298-2304
+# Done through card 2300
+#2301-2304
 #2308-2311
 #2317-2319
 #2323
@@ -2767,7 +2772,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #4388-4394
 #4397
 #4399-4425
-#4427-4439
+#4427-4440
 #4442-4452
 #4461-4478
 #4485
@@ -2854,6 +2859,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #5574
 #5576
 #5578
+#5580
 #5584
 #5588
 #5591-5592
@@ -2891,10 +2897,10 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #7060-7077
 #7095-7096
 #7098-7142
-#7144-7161
+#7144-7162
 #7164-7166
 #7168-7180
-#7182-7301
+#7182-7303
 #7307
 #7313
 #7315
@@ -2970,7 +2976,7 @@ Zyree;Personnel;Dominion;The Dominion;474,4427;;4;0
 #8366-8368
 #8370-8371
 #8373-8396
-#8407-8428
-#8448-8469
+#8407-8429
+#8448-8470
 #8482-8525
 #8527-8590

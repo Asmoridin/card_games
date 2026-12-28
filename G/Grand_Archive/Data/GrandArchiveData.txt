@@ -1,4 +1,3 @@
- # .asphodel-cantabile - 178
 Abiding Figures;Distorted Reflections Alter Edition;Action;Cleric;Fire;0
 Abnegation;Phantom Monarchs;Action;Cleric;Umbra;0
 Absolving Flames;Mortal Ambition;Action;Cleric;Fire;1
@@ -25,22 +24,24 @@ Aenean Cyclic Winds;.asphodel-paradise;Action;Mage;Wind;0
 Aenean Cyclone;.asphodel-paradise/Pantheon Deck Hemomancer;Action;Cleric/Mage;Wind;0
 Aenean Flurry of Fire;.asphodel-paradise;Action;Mage;Fire;0
 Aenean Flux Generator;.asphodel-paradise;Item;Mage;Wind;0
-Aenean Frostbite;Pantheon Deck Hemomancer;Action;Mage;Water;0
+Aenean Frostbite;Pantheon Deck Hemomancer/.asphodel-cantabile;Action;Mage;Water;0
 Aenean Frostlance;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer;Action;Mage;Water;0
 Aenean Frozen Shunt;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer;Action;Cleric/Mage;Water;0
-Aenean Guiding Breeze;Pantheon Deck Hemomancer;Action;Mage;Wind;0
+Aenean Guiding Breeze;Pantheon Deck Hemomancer/.asphodel-cantabile;Action;Mage;Wind;0
 Aenean Guttering Flames;.asphodel-paradise;Phantasia;Mage;Fire;0
+Aenean Immolation;.asphodel-cantabile;Action;Mage;Fire;0
 Aenean Pointed Flare;.asphodel-paradise;Action;Cleric/Mage;Fire;0
 Aenean Reclaim;.asphodel-paradise/Pantheon Deck Hemomancer;Action;Cleric/Mage;Wind;0
 Aenean Repudiation;.asphodel-paradise;Action;Mage;Norm;0
 Aenean Scorching Comet;.asphodel-paradise;Action;Mage;Fire;0
 Aenean Spark Alight;.asphodel-paradise;Action;Mage;Fire;0
-Aenean Splintering Rime;Pantheon Deck Hemomancer;Action;Mage;Water;0
+Aenean Splintering Rime;Pantheon Deck Hemomancer/.asphodel-cantabile;Action;Mage;Water;0
 Aenean Swelling Gusts;.asphodel-paradise;Action;Mage;Wind;0
 Aenean Swelling Tides;.asphodel-paradise/Pantheon Deck Hemomancer;Action;Cleric/Mage;Water;0
 Aenean Tailwind Boost;.asphodel-paradise;Action;Mage;Wind;0
 Aenean Ward;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer;Action;Cleric/Mage;Norm;0
-Aenean Whirled Ward;Pantheon Deck Hemomancer;Action;Mage;Wind;0
+Aenean Whirled Ward;Pantheon Deck Hemomancer/.asphodel-cantabile;Action;Mage;Wind;0
+Aerodrift;.asphodel-cantabile;Action;Ranger;Wind;0
 Aesan Protector;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Radiant Origins/Radiant Origins Pantheon Decks;Ally;Guardian;Wind;0
 Aether's Embrace;Distorted Reflections;Action;Ranger;Wind;0
 Aethercloak Sentinel;Distorted Reflections;Ally;Guardian/Ranger;Astra;0
@@ -73,11 +74,12 @@ Altruistic Blacksmith;Pantheon Pack 1/Radiant Origins Pantheon Decks;Ally;Warrio
 Ameliorating Mantra;Abyssal Heaven;Action;Cleric;Norm;0
 Amorphous Missile;Mortal Ambition Draft Pack;Regalia Item;Ranger;Norm;0
 Amorphous Strike;Alchemical Revolution;Attack;Guardian;Neos;0
-Amped Striker;Pantheon Deck Sky's Cantatrice;Ally;Warrior;Fire;0
+Amped Bandmate;.asphodel-cantabile;Ally;Warrior;Wind;0
+Amped Striker;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Ally;Warrior;Fire;0
 Anathema's End;Alchemical Revolution;Item;Ranger;Umbra;1
 Andronika, Eternal Herald;Mercurial Heart;Ally;Warrior;Wind;0
 Angel Attendant;Radiant Origins;Ally;Mage;Norm;0
-Angel in Disguise;.asphodel-cantabile: Opus Spotlights;Action;Cleric;Norm;0
+Angel in Disguise;.asphodel-cantabile: Opus Spotlights/.asphodel-cantabile;Action;Cleric;Norm;0
 Angelic Barrette;Pantheon Deck Sky's Cantatrice;Regalia Item;Cleric;Norm;0
 Angelic Channeling;Radiant Origins First Edition;Action;Mage;Norm;0
 Angelic Vanguard;Radiant Origins;Ally;Warrior;Norm;0
@@ -163,7 +165,10 @@ Automaton Beastkeeper;Mercurial Heart;Ally;Tamer;Norm;0
 Automaton Bomber;Alchemical Revolution;Ally;Ranger;Fire;3
 Automaton Drone	Token;Alchemical Revolution/Mercurial Heart/Radiant Origins;Ally;Guardian;Norm;3
 Automaton Forgewarden;Radiant Origins;Ally;Guardian;Neos;0
+Automaton Processor;.asphodel-cantabile;Item;Tamer;Norm;0
+Auxiliary Power;.asphodel-cantabile;Action;Tamer;Norm;0
 Avalon, Cursed Isle;Dawn of Ashes Alter Edition;Domain;Mage;Water;0
+Avarita’s Mire;.asphodel-cantabile;Domain;Warrior;Norm;0
 Avatar of Byakko;Radiant Origins First Edition/Radiant Origins;Ally;Tamer;Wind;0
 Avatar of Gaia;Fractured Crown/Radiant Origins;Ally;Tamer;Tera;0
 Avatar of Genbu;Radiant Origins First Edition/Radiant Origins;Ally;Guardian;Water;0
@@ -185,7 +190,7 @@ Baby Slime;Radiant Origins;Ally;Tamer;Norm;0
 Backdash;Distorted Reflections;Action;Ranger;Norm;0
 Backstab;Dawn of Ashes Alter Edition;Attack;Assassin;Norm;0
 Backstep;Alchemical Revolution Starter Decks/Mortal Ambition/Distorted Reflections Starter Decks;Action;Ranger;Norm;4
-Backup Charger;Mercurial Heart;Regalia Item;Cleric;Norm;0
+Backup Charger;Mercurial Heart/.asphodel-cantabile;Regalia Item;Cleric;Norm;0
 Bagua of Cardinal Fate;Mortal Ambition;Action;Mage;Wind;0
 Bagua of Vital Demise;Abyssal Heaven;Action;Mage;Tera;0
 Baidi, Oathsworn Palace;Abyssal Heaven;Domain;Ranger;Wind;0
@@ -215,9 +220,9 @@ Beastbond Claws;Distorted Reflections;Regalia Item;Tamer;Umbra;0
 Beastbond Ears;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Regalia Item;Tamer;Norm;1
 Beastbond Paws;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Distorted Reflections/Distorted Reflections Alter Edition;Regalia Item;Tamer;Norm;1
 Beastsoul Visage;Fractured Crown;Regalia Item;Tamer;Fire;0
-Beatrice, Cybernetic Catalyst;.asphodel-cantabile First Edition/Re:Collection Master Directive;Champion;Tamer;Norm;0
-Beatrice, Master Directive;.asphodel-cantabile First Edition/Re:Collection Master Directive;Champion;Tamer;Neos;0
-Beatrice, Program Architect;.asphodel-cantabile First Edition/Re:Collection Master Directive;Champion;Tamer;Norm;0
+Beatrice, Cybernetic Catalyst;.asphodel-cantabile First Edition/Re:Collection Master Directive/.asphodel-cantabile;Champion;Tamer;Norm;0
+Beatrice, Master Directive;.asphodel-cantabile First Edition/Re:Collection Master Directive/.asphodel-cantabile;Champion;Tamer;Neos;0
+Beatrice, Program Architect;.asphodel-cantabile First Edition/Re:Collection Master Directive/.asphodel-cantabile;Champion;Tamer;Norm;0
 Beckon Attention;Pantheon Pack 1/Radiant Origins: Pantheon;Action;Guardian;Norm;0
 Bedivere, Woodland Overseer;Fractured Crown/Radiant Origins;Ally;Tamer;Norm;0
 Bedlam Borough;.asphodel-paradise;Domain;Guardian;Norm;0
@@ -236,7 +241,7 @@ Beseeching Flourish;Mortal Ambition;Attack;Warrior;Wind;0
 Besieged Slash;Radiant Origins/Radiant Origins Pantheon Decks;Attack;Warrior;Norm;0
 Bestial Frenzy;Dawn of Ashes Alter Edition/Radiant Origins;Action;Tamer;Norm;0
 Betraying Blade;Re: Collection Shadowdancer/Phantom Monarchs;Attack;Assassin;Wind;0
-Bianca, Opulent Portress;.asphodel-cantabile First Edition;Ally;Cleric;Norm;0
+Bianca, Opulent Portress;.asphodel-cantabile First Edition/.asphodel-cantabile;Ally;Cleric;Norm;0
 Biding Cinquedea;Phantom Monarchs;Regalia Weapon;Assassin;Norm;0
 Biding Endroid;.asphodel-paradise;Ally;Tamer;Norm;0
 Bifurcating Fractal;.asphodel-paradise;Phantasia;Cleric/Mage;Water;0
@@ -244,6 +249,7 @@ Bill, Chimney Sweep;Phantom Monarchs First Edition/Phantom Monarchs;Ally;Warrior
 Birefringence;Radiant Origins/Radiant Origins Pantheon Decks;Action;Assassin;Luxem;0
 Bise Blade;Radiant Origins;Regalia Weapon;Guardian;Wind;0
 Bishop's Cross;Phantom Monarchs;Attack;Cleric;Wind;0
+Bitter Union;.asphodel-cantabile;Action;Mage;Norm;0
 Black Ice Spellweaver;Radiant Origins;Ally;Cleric;Water;0
 Blackmarket Broker;Dawn of Ashes Alter Edition/Distorted Reflections;Ally;Assassin;Wind;0
 Blade of Creation;Mercurial Heart;Attack;Guardian;Neos;0
@@ -266,14 +272,18 @@ Blighted Jewel;Distorted Reflections;Item;Tamer;Norm;0
 Blightheart Adept;.asphodel-paradise/Pantheon Deck Hemomancer;Ally;Mage;Wind;0
 Blightheart Penitent;.asphodel-paradise;Ally;Cleric;Wind;0
 Blightheart Thaumaturge;.asphodel-paradise/Pantheon Deck Hemomancer;Ally;Mage;Wind;0
+Blighthearted Sojourn;.asphodel-cantabile;Phantasia;Mage;Norm;0
 Blightroot;Alchemical Revolution/Mercurial Heart/Radiant Origins/Radiant Origins Pantheon Decks;Item;Cleric;Norm;2
 Blinding Lapse;Mortal Ambition Alter Edition;Action;Cleric;Luxem;0
 Blinding Orb;Dawn of Ashes Alter Edition;Regalia Item;Assassin;Norm;0
 Blissful Calling;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Action;Tamer;Norm;0
+Blistering Haze;.asphodel-cantabile;Action;Cleric/Mage;Fire;0
+Blistering Insight;.asphodel-cantabile;Action;Mage;Fire;0
 Blistering Insurgent;.asphodel-paradise Starter Decks/.asphodel-paradise;Ally;Warrior;Fire;0
 Blitz Charger;Abyssal Heaven;Ally;Tamer;Fire;0
 Blitz Mage;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Ally;Mage;Fire;0
 Blood Dragon's Pact;Radiant Origins;Phantasia;Tamer;Exia;0
+Blood Offering;.asphodel-cantabile;Action;Cleric;Exia;0
 Blood Surge;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer;Action;Mage;Exia;0
 Bloodbond Bladesworn;Mortal Ambition Starter Decks/Mortal Ambition;Ally;Warrior;Exia;2
 Bloodseeker Magus;Radiant Origins/Pantheon Deck Hemomancer;Ally;Mage;Exia;0
@@ -321,6 +331,7 @@ Business Card;.asphodel-paradise;Item;Cleric;Norm;0
 Butler's Augury;Distorted Reflections;Action;Guardian;Fire;0
 Byakko's Command;Abyssal Heaven;Action;Tamer;Wind;0
 Bygone Days;.asphodel-paradise;Phantasia;Cleric;Norm;0
+Cafe Host;.asphodel-cantabile;Ally;Cleric;Norm;0
 Calamity Cannon;Mercurial Heart;Action;Ranger;Fire;0
 Calculated Foresight;Alchemical Revolution;Action;Ranger;Water;0
 Caliburn of Silencing;Dawn of Ashes Prelude/Dawn of Ashes Starter Decks/Radiant Origins: Armaments;Regalia Weapon;Assassin;Luxem;0
@@ -331,6 +342,7 @@ Camil, Basked Abundance;.asphodel-paradise First Edition/.asphodel-paradise;Ally
 Candlelight Hourglass;Distorted Reflections;Regalia Item;Cleric;Norm;0
 Cao Cao, Aspirant of Chaos;Mortal Ambition First Edition/Mortal Ambition;Ally;Mage;Water;0
 Capacitance X Psycho;.asphodel-paradise First Edition;Regalia Weapon;Warrior;Arcane;0
+Capacitor Core;.asphodel-cantabile;Item;Tamer;Norm;0
 Capricious Lynx;Fractured Crown;Ally;Tamer;Norm;0
 Captain Archer;Abyssal Heaven;Ally;Ranger;Wind;0
 Captivating Cutthroat;Mercurial Heart;Ally;Assassin;Fire;0
@@ -344,11 +356,13 @@ Carnwennan, Shrouded Edge;Dawn of Ashes Alter Edition;Regalia Weapon;Assassin;Lu
 Carpsong Coda;Abyssal Heaven;Action;Tamer;Water;0
 Carter, Synthetic Reaper;Alchemical Revolution/Alchemical Revolution Alter Edition/.asphodel-cantabile Event Pack;Ally;Guardian/Ranger;Umbra;0
 Cascading Round;Alchemical Revolution;Regalia Item;Ranger;Water;0
-Casella's Encore;Pantheon Deck Sky's Cantatrice;Action;Cleric;Norm;0
+Casella's Encore;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Action;Cleric;Norm;0
 Casella's Indomitable Hymn;Re:Collection Sky's Cantatrice;Action;Cleric;Wind;0
-Casella, Sky's Cantatrice;.asphodel-cantabile First Edition/Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice;Champion;Cleric;Arcane;0
-Casella, Volant Songstress;.asphodel-cantabile First Edition/Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice;Champion;Cleric;Norm;0
-Casella, Wistful Refrain;.asphodel-cantabile First Edition/Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice;Champion;Cleric;Norm;0
+Casella's Poise;.asphodel-cantabile;Phantasia;Cleric;Wind;0
+Casella's Prelude;.asphodel-cantabile;Action;Cleric;Water;0
+Casella, Sky's Cantatrice;.asphodel-cantabile First Edition/Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Champion;Cleric;Arcane;0
+Casella, Volant Songstress;.asphodel-cantabile First Edition/Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Champion;Cleric;Norm;0
+Casella, Wistful Refrain;.asphodel-cantabile First Edition/Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Champion;Cleric;Norm;0
 Castling Boon;Distorted Reflections;Action;Guardian;Water;0
 Castling;Phantom Monarchs;Action;Guardian;Norm;0
 Cataleptic Constellation;Distorted Reflections;Phantasia;Cleric;Astra;0
@@ -396,7 +410,8 @@ Charged Mannequin;Mercurial Heart;Ally;Warrior;Norm;1
 Charger X Ultra;.asphodel-paradise;Item;Mage;Arcane;0
 Charging Galeshot;Distorted Reflections;Action;Ranger;Wind;0
 Charm of Anticipation;Pantheon Pack 1/Radiant Origins Pantheon Decks;Regalia Item;Cleric;Norm;0
-Charon, Limbus Operator;.asphodel-cantabile First Edition;Ally;Mage;Water;0
+Charon, Limbus Operator;.asphodel-cantabile First Edition/.asphodel-cantabile;Ally;Mage;Water;0
+Charred Reminder;.asphodel-cantabile;Phantasia;Cleric;Fire;0
 Chasing Shadows;Radiant Origins;Phantasia;Assassin;Umbra;0
 Chateau de Coeurs;Distorted Reflections;Domain;Cleric/Tamer;Norm;0
 Cheap Sword;Pantheon Pack 1/Radiant Origins Pantheon Decks/Radiant Origins: Pantheon;Weapon;Warrior;Norm;0
@@ -409,13 +424,15 @@ Chime of Endless Dreams;Radiant Origins;Regalia Item;Cleric;Norm;0
 Chromatic;.asphodel-cantabile: Opus Spotlights/Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice;Action;Cleric;Norm;0
 Chronowarp;Distorted Reflections First Edition/Distorted Reflections Alter Edition;Action;Cleric;Astra;0
 Chrysalis, Hazy Caterpillar;Distorted Reflections First Edition/Distorted Reflections;Ally;Guardian;Wind;0
+Ciacco, Cerberus Butcher;.asphodel-cantabile;Ally;Assassin/Warrior;Norm;0
 Ciel, Astral Projection;Distorted Reflections Alter Edition;Ally;Guardian;Astra;0
 Ciel, Loyal Valet;Distorted Reflections First Edition/Distorted Reflections/Distorted Reflections Starter Decks;Champion;Guardian;Norm;0
 Ciel, Mirage's Grave;Distorted Reflections/Distorted Reflections Starter Decks;Champion;Guardian;Umbra;0
 Ciel, Omenbringer;Distorted Reflections First Edition/Distorted Reflections/Distorted Reflections Starter Decks;Champion;Guardian;Norm;0
 Cinder Geyser;Abyssal Heaven/Pantheon Deck Sky's Cantatrice;Action;Cleric;Fire;0
 Cinderbloom Tender;Mercurial Heart/Radiant Origins;Ally;Cleric;Fire;0
-Ciriatto, Turbine Overdroid;.asphodel-cantabile First Edition;Ally;Tamer;Wind;0
+Cinders of Conflict;.asphodel-cantabile;Action;Assassin;Fire;0
+Ciriatto, Turbine Overdroid;.asphodel-cantabile First Edition/.asphodel-cantabile;Ally;Tamer;Wind;0
 City Protector;Mercurial Heart;Ally;Guardian;Norm;0
 Claimed From Beyond;Phantom Monarchs;Action;Mage;Crux;0
 Clarent, Reimagined;Proxia's Vault;Regalia Weapon;Warrior;Norm;0
@@ -435,6 +452,10 @@ Cloudstone Orb;Mortal Ambition;Regalia Item;Mage;Wind;0
 Clover Treehouse;Distorted Reflections Alter Edition;Domain;Ranger/Tamer;Wind;0
 Club House;Distorted Reflections Alter Edition;Domain;Tamer;Wind;0
 Clumsy Apprentice;Dawn of Ashes Alter Edition/Mortal Ambition/Radiant Origins/Radiant Origins Pantheon Decks/Pantheon Deck Sky's Cantatrice;Ally;Mage;Fire;0
+Cocytean Relic;.asphodel-cantabile;Regalia Item;Cleric;Water;0
+Cognoid Cycler;.asphodel-cantabile;Regalia Ally;Tamer;Fire;0
+Cognoid Energizer;.asphodel-cantabile;Regalia Ally;Tamer;Wind;0
+Cognoid Revitalizer;.asphodel-cantabile;Regalia Ally;Tamer;Water;0
 Coiled Fatestone;Abyssal Heaven;Item;Tamer;Fire;0
 Collapsing Trap;Mercurial Heart;Action;Assassin;Water;0
 Collateral Overload;Re:Collection Master Directive;Action;Tamer;Norm;0
@@ -450,6 +471,7 @@ Conceal;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition;Action;Assassin;Norm;0
 Concealed Marksman;Mercurial Heart;Ally;Ranger;Wind;0
 Condemned Trinket;Distorted Reflections;Regalia Item;Guardian;Norm;0
 Condemning Evisceration;Phantom Monarchs;Attack;Assassin;Water;0
+Condense Aura;.asphodel-cantabile;Action;Cleric;Water;0
 Condensed Supernova;Alchemical Revolution/Radiant Origins Pantheon Decks;Item;Cleric;Astra;2
 Conductive Strike;.asphodel-paradise Starter Decks/.asphodel-paradise;Attack;Warrior;Arcane;0
 Conduit of Bloodfire;Mortal Ambition/.asphodel-paradise Event Pack/Pantheon Deck Hemomancer;Ally;Mage;Exia;0
@@ -464,8 +486,10 @@ Conjuring Fluorescence;Phantom Monarchs;Action;Assassin;Wind;0
 Conniving Plans;Abyssal Heaven;Action;Assassin;Water;0
 Constellary Predomination;Radiant Origins First Edition;Action;Ranger;Astra;0
 Constellation's Blessing;Distorted Reflections Starter Decks;Action;Ranger;Astra;0
+Construct Slime;.asphodel-cantabile;Ally;Tamer;Neos;0
 Consumption Ring;Distorted Reflections;Regalia Item;Guardian;Astra;0
 Contraband Revolver;Mercurial Heart;Regalia Weapon;Ranger;Fire;0
+Contrapasso Sequence;.asphodel-cantabile;Phantasia;Tamer;Norm;0
 Convalescent Tonic;Alchemical Revolution/Radiant Origins Pantheon Decks;Item;Cleric;Water;0
 Convalescing Mare;Abyssal Heaven;Ally;Cleric/Tamer;Water;0
 Converge Reflections;Re:Collection Brilliant Vestige;Action;Cleric;Norm;0
@@ -488,7 +512,7 @@ Coronation Ceremony;Abyssal Heaven/.asphodel-paradise Event Pack;Action;Cleric;N
 Corrosive Juggler;.asphodel-paradise;Ally;Assassin;Norm;0
 Corrupted Farmhand;.asphodel-cantabile Pantheon;Ally;Warrior;Luxem;0
 Corsair Captain;Distorted Reflections Starter Decks/Distorted Reflections Alter Edition;Ally;Ranger;Water;0
-Coruscant IEM;Pantheon Deck Sky's Cantatrice;Regalia Item;Cleric;Fire;0
+Coruscant IEM;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Regalia Item;Cleric;Fire;0
 Coruscation;Distorted Reflections Alter Edition;Phantasia;Assassin;Crux;0
 Cosmic Alignment;Distorted Reflections;Action;Cleric;Astra;0
 Cosmic Astroscope;Alchemical Revolution Starter Decks/Radiant Origins Pantheon Decks;Regalia Item;Cleric;Astra;1
@@ -501,6 +525,7 @@ Courtside Beastkeeper;Abyssal Heaven;Ally;Tamer;Wind;0
 Covenant of Thorns;Fractured Crown;Regalia Item;Tamer;Tera;0
 Covert Manipulator;Pantheon Pack 1/Radiant Origins Pantheon Decks;Ally;Assassin;Norm;0
 Coy Bouclier;Distorted Reflections Starter Decks/Distorted Reflections Alter Edition;Ally;Guardian;Norm;0
+CPU Bot;.asphodel-cantabile;Ally;Tamer;Norm;0
 Crackling Incineration;Phantom Monarchs;Action;Assassin;Fire;0
 Craggy Fatestone;Re:Collection Heaven's Favored;Item;Tamer;Norm;0
 Cram Session;Dawn of Ashes Alter Edition;Action;Mage;Norm;0
@@ -508,7 +533,7 @@ Creative Shock;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes S
 Creative Tinder;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Sky's Cantatrice;Action;Cleric/Mage;Fire;0
 Creeping Torment;Alchemical Revolution;Phantasia;Cleric;Umbra;7
 Creepy Pie;.asphodel-cantabile Pantheon;Item;Cleric;Norm;0
-Cremate;Pantheon Deck Sky's Cantatrice;Action;Cleric/Mage/Fire;0
+Cremate;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Action;Cleric/Mage/Fire;0
 Cremation Ritual;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Radiant Origins Pantheon Decks/Pantheon Deck Sky's Cantatrice;Action;Mage;Fire;0
 Crescent Glaive;Mortal Ambition;Regalia Weapon;Warrior;Norm;0
 Crest of the Alliance;Alchemical Revolution Starter Decks;Regalia Item;Guardian;Norm;1
@@ -540,8 +565,8 @@ Crystalvein Awakening;Phantom Monarchs;Action;Assassin;Wind;0
 Cultivate;Mercurial Heart;Action;Cleric;Wind;1
 Cunning Broker;Fractured Crown/Radiant Origins Pantheon Decks;Ally;Assassin;Norm;0
 Cure the Flesh;Mortal Ambition;Action;Cleric;Norm;0
-Curious Prodigy;Pantheon Deck Hemomancer;Ally;Mage;Norm;0
-Curious Synthesizer;Pantheon Deck Sky's Cantatrice;Ally;Warrior;Norm;0
+Curious Prodigy;Pantheon Deck Hemomancer/.asphodel-cantabile;Ally;Mage;Norm;0
+Curious Synthesizer;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Ally;Warrior;Norm;0
 Current Groover;.asphodel-paradise;Ally;Cleric;Water;0
 Curse Amplification;Mercurial Heart;Action;Ranger;Umbra;1
 Curtain of Shadows;Radiant Origins First Edition;Action;Assassin;Umbra;0
@@ -565,13 +590,15 @@ Death Essence Amulet;Distorted Reflections;Regalia Item;Mage;Umbra;0
 Debilitating Grasp;Mercurial Heart;Attack;Assassin;Umbra;0
 Debrided Emanation;.asphodel-cantabile First Edition;Phantasia;Mage;Exia;0
 Decaying Reproach;Radiant Origins;Action;Cleric;Tera;0
+Decompile Program;.asphodel-cantabile;Action;Tamer;Fire;0
 Decompose;Mercurial Heart Alter Edition;Action;Cleric;Norm;0
 Deep Sea Beastbonder;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Ally;Tamer;Water;0
 Deep Sea Fractal;Fractured Crown/Mortal Ambition;Phantasia;Cleric;Water;0
 Defender's Maul;Mortal Ambition;Regalia Weapon;Guardian;Norm;0
+Deflect Projectiles;.asphodel-cantabile;Action;Assassin;Norm;0
 Deflecting Advantage;Radiant Origins;Action;Warrior;Exia;0
 Deflecting Edge;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Radiant Origins Pantheon Decks/Re:Collection Aurelian Regent/.asphodel-paradise Starter Decks/.asphodel-paradise;Action;Warrior;Norm;0
-Delicious Pastry;.asphodel-paradise;Item;Cleric;Norm;0
+Delicious Pastry;.asphodel-paradise/.asphodel-cantabile;Item;Cleric;Norm;0
 Delivery Droid;.asphodel-paradise;Ally;Tamer;Norm;0
 Delusional Vapors;Abyssal Heaven;Action;Assassin;Water;0
 Dematerialize;Fractured Crown/Radiant Origins Event Pack/Radiant Origins Pantheon Decks/.asphodel-paradise Grimoire;Action;Cleric;Wind;0
@@ -579,6 +606,7 @@ Demolition;Abyssal Heaven;Action;Mage;Fire;0
 Demon's Aim;Alchemical Revolution;Action;Ranger;Umbra;0
 Demon's Bargain;.asphodel-paradise;Action;Tamer;Fire;0
 Deploy Gunshield;Alchemical Revolution;Action;Ranger;Norm;0
+Deploy the Future;.asphodel-cantabile;Action;Tamer;Fire;0
 Deployment Beacon;Alchemical Revolution Starter Decks;Regalia Item;Guardian;Wind;1
 Desperate Cavalier;Mortal Ambition;Ally;Warrior;Exia;0
 Desperate Dive;Mercurial Heart;Action;Ranger;Water;0
@@ -637,6 +665,7 @@ Dissuading Halt;Re:Collection Idyll Corsage/Radiant Origins Event Pack;Action;Cl
 Distilled Atrophy;Alchemical Revolution/Radiant Origins Pantheon Decks;Item;Cleric;Norm;1
 Distilled Water;Radiant Origins/Radiant Origins Pantheon Decks;Item;Cleric;Norm;0
 Distort Reality;Radiant Origins First Edition;Action;Cleric;Umbra;0
+Divergent Horizon;.asphodel-cantabile;Action;Cleric;Norm;0
 Divine Comedy;.asphodel-paradise;Mastery;Mage;Norm;0
 Divining Streams;Radiant Origins;Action;Cleric;Water;0
 Dodge Roll;Mercurial Heart;Action;Ranger;Norm;1
@@ -682,6 +711,7 @@ Effigy of Gaia;Fractured Crown;Regalia Item;Tamer;Wind;0
 Effluve Guard;Distorted Reflections/Distorted Reflections Alter Edition;Ally;Guardian;Wind;0
 Eight of Hearts;Radiant Origins;Ally;Mage;Fire;0
 Eight of Spades;Radiant Origins;Ally;Warrior;Norm;0
+ElecTech Slime;.asphodel-cantabile;Ally;Tamer;Arcane;0
 Electra, Stormlight Beacon;.asphodel-cantabile First Edition;Regalia Item;Cleric;Arcane;0
 Electrostatic Discharge;Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice;Action;Cleric;Arcane;0
 Elucidate Plans;Radiant Origins/Radiant Origins Pantheon Decks;Action;Assassin;Luxem;0
@@ -690,13 +720,14 @@ Elyan, Lustre Loyalty;Radiant Origins/Radiant Origins Pantheon Decks;Ally;Assass
 Elysian Aspirant;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer;Ally;Mage;Exia;0
 Elysian Orphan;.asphodel-paradise;Ally;Mage;Norm;0
 Elysian Role Model;Pantheon Deck Hemomancer;Ally;Mage;Norm;0
-Elysian Test Subject;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer;Ally;Cleric;Norm;0
-Elysian Vector Manifestor;Pantheon Deck Hemomancer;Ally;Mage;Wind;0
+Elysian Test Subject;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer/.asphodel-cantabile;Ally;Cleric;Norm;0
+Elysian Vector Manifestor;Pantheon Deck Hemomancer/.asphodel-cantabile;Ally;Mage;Wind;0
 Embercrypt Burn;Distorted Reflections/.asphodel-paradise Grimoire;Action;Cleric;Fire;0
 Embershield Keeper;Mercurial Heart;Ally;Guardian;Fire;0
 Emberslash;.asphodel-paradise Starter Decks/.asphodel-paradise;Attack;Warrior;Fire;0
 Embersong;Dawn of Ashes Alter Edition;Action;Tamer;Fire;0
 Embertail Squirrel;Dawn of Ashes Alter Edition;Ally;Tamer;Fire;0
+Embertrail Executioner;.asphodel-cantabile;Ally;Assassin;Fire;0
 Emberwrath Witch;Radiant Origins;Ally;Cleric;Fire;0
 Emboldened Cadet;Re:Collection Sky's Cantatrice;Ally;Warrior;Wind;0
 Embrace Noir;Phantom Monarchs;Action;Guardian;Umbra;0
@@ -710,6 +741,7 @@ Empowering Enlightenment;Abyssal Heaven;Action;Mage;Norm;0
 Empowering Harmony;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Action;Tamer;Norm;0
 Empowering Prayer;Alchemical Revolution;Action;Cleric;Norm;1
 Empowering Tincture;Alchemical Revolution/Radiant Origins Pantheon Decks;Item;Cleric;Norm;0
+Empowering Vortex;.asphodel-cantabile;Action;Cleric/Mage;Wind;0
 En Passant;Phantom Monarchs;Attack;Warrior;Wind;0
 Enchaining Gale;Alchemical Revolution;Action;Cleric;Wind;1
 Enchanted Fete;Distorted Reflections;Action;Cleric;Norm;0
@@ -722,12 +754,14 @@ Engineered Slime;Mercurial Heart/.asphodel-cantabile Event Pack;Ally;Tamer;Norm;
 Engulf;Radiant Origins;Action;Cleric;Water;0
 Enhance Hearing;Alchemical Revolution;Action;Ranger;Wind;1
 Enhance Potency;Alchemical Revolution;Action;Cleric;Wind;0
+Enhancing Bubble;.asphodel-cantabile;Action;Tamer;Water;0
 Enjoining Melody;Re:Collection Sky's Cantatrice;Action;Cleric;Wind;0
 Enrage;Mortal Ambition Starter Decks;Action;Warrior;Exia;4
 Enraged Boars;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition;Ally;Tamer;Norm;0
 Ensnaring Fumes;Dawn of Ashes Alter Edition/Phantom Monarchs Event Pack/Radiant Origins;Action;Assassin;Wind;0
 Enthralling Chime;Abyssal Heaven;Regalia Item;Cleric;Tera;0
 Enthralling Visage;Mercurial Heart;Action;Guardian;Water;0
+Enthusiastic Concertgoers;.asphodel-cantabile;Ally;Warrior;Norm;0
 Entrancing Filigree;Mortal Ambition Starter Decks;Regalia Item;Mage;Tera;1
 Entrenched Fortress;Radiant Origins/Radiant Origins Pantheon Decks;Domain;Guardian;Tera;0
 Enveloping Soulmist;Phantom Monarchs;Action;Assassin;Crux;0
@@ -742,7 +776,10 @@ Erupting Rhapsody;Dawn of Ashes Alter Edition/Pantheon Deck Sky's Cantatrice;Act
 Escape the Wreckage;Alchemical Revolution/Radiant Origins;Action;Ranger;Norm;0
 Escharotomy;.asphodel-paradise;Action;Mage;Fire;0
 Escort the Pawns;Distorted Reflections Alter Edition;Action;Cleric;Wind;0
+Essence Accumulator;.asphodel-cantabile;Ally;Tamer;Neos;0
 Essence Crucible;Radiant Origins/Radiant Origins Pantheon Decks;Regalia Item;Cleric;Norm;0
+Essence Cultivation;.asphodel-cantabile;Action;Cleric;Neos;0
+Essence Harvester;.asphodel-cantabile;Ally;Tamer;Neos;0
 Essence of Blizzards;Alchemical Revolution Starter Decks/Radiant Origins Pantheon Decks/Radiant Origins Pantheon Decks;Item;Cleric;Water;4
 Esteemed Knight;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Radiant Origins Pantheon Decks;Ally;Warrior;Norm;0
 Eternal Directive;Mercurial Heart Alter Edition;Attack;Warrior;Wind;0
@@ -759,6 +796,8 @@ Eventide Spear;Mortal Ambition;Regalia Weapon;Warrior;Water;0
 Evercurrent Raider;Distorted Reflections;Ally;Warrior;Water;0
 Everflame Staff;Mortal Ambition/Mortal Ambition Alter Edition;Regalia Item;Cleric/Mage;Fire;0
 Everlonging Thorns;Radiant Origins/Radiant Origins Pantheon Decks;Action;Mage;Tera;0
+Evil Claw-Calcabrina;.asphodel-cantabile;Ally;Tamer;Neos;0
+Evil Claw-Malacoda;.asphodel-cantabile;Ally;Tamer;Neos;0
 Exalted Dorumegian Throne;Alchemical Revolution/Phantom Monarchs Event Pack;Domain;Guardian;Norm;0
 Excalibur, Cleansing Light;Dawn of Ashes Alter Edition;Action;Warrior;Luxem;0
 Excalibur, Cursed Sword;Dawn of Ashes Alter Edition;Regalia Weapon;Mage;Norm;0
@@ -767,6 +806,7 @@ Excitable Raccoon;Radiant Origins;Ally;Tamer;Norm;0
 Excoriate;Alchemical Revolution;Action;Mage;Fire;1
 Executioner's Spear;Mortal Ambition Starter Decks;Regalia Weapon;Warrior;Norm;1
 Exhilarating Plume;.asphodel-paradise;Phantasia;Warrior;Wind;0
+Exia Elemental;.asphodel-cantabile;Ally;Mage/Warrior;Exia;0
 Exia Sight;Mortal Ambition Starter Decks/Mortal Ambition/Radiant Origins/.asphodel-paradise Starter Decks/.asphodel-paradise;Action;Cleric;Exia;2
 Exorcise Curses;Alchemical Revolution;Action;Cleric;Norm;1
 Exorcism;Distorted Reflections;Action;Mage;Norm;0
@@ -829,6 +869,7 @@ Fiery Momentum;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/.asphodel-parad
 Fiery Swing;Mortal Ambition;Attack;Guardian;Fire;0
 Fiery Warcry;Alchemical Revolution;Action;Guardian;Fire;0
 Fight for the Crown;Distorted Reflections;Action;Warrior;Norm;0
+FilmTech S;.asphodel-cantabile;Item;Ranger;Norm;0
 Final Refrain;Re:Collection Sky's Cantatrice;Phantasia;Cleric;Arcane;0
 Final Stroke;Mercurial Heart/Mercurial Heart Alter Edition;Attack;Assassin;Umbra;0
 Find Recipe;Radiant Origins;Action;Cleric;Norm;0
@@ -840,6 +881,7 @@ Firebloom Flourish;Abyssal Heaven;Phantasia;Cleric;Fire;0
 Firetongue;Fractured Crown;Regalia Weapon;Warrior;Fire;0
 Firetuned Automaton;Alchemical Revolution;Ally;Guardian;Fire;0
 Fireworks Display;Alchemical Revolution;Action;Ranger;Fire;1
+First Mistake;.asphodel-cantabile;Action;Ranger;Norm;0
 Fishing Accident;Dawn of Ashes Alter Edition;Action;Assassin;Water;0
 Five of Clubs;Distorted Reflections Alter Edition;Ally;Ranger/Tamer;Wind;0
 Five of Diamonds;Radiant Origins;Ally;Tamer;Water;0
@@ -861,7 +903,7 @@ Flamewing Fowl;Mortal Ambition;Ally;Tamer;Fire;0
 Flamewreath Call;Re:Collection Heaven's Favored;Action;Tamer;Fire;0
 Flamme Sorcel;Distorted Reflections Starter Decks;Action;Guardian;Fire;0
 Flared Iridescence;Phantom Monarchs;Action;Assassin/Mage;Fire;0
-Flaring Cadenza;Pantheon Deck Sky's Cantatrice;Action;Cleric;Fire;0
+Flaring Cadenza;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Action;Cleric;Fire;0
 Flash Freeze;Alchemical Revolution/Radiant Origins Pantheon Decks;Action;Cleric;Water;4
 Flash Grenade;Alchemical Revolution Starter Decks;Regalia Item;Ranger;Norm;1
 Flashfire Horse;Mortal Ambition;Ally;Tamer;Fire;0
@@ -895,6 +937,7 @@ Foraging Fox;Re:Collection Heaven's Favored;Ally;Tamer;Norm;0
 Foraging Servant;Alchemical Revolution Starter Decks/Radiant Origins;Ally;Cleric;Norm;4
 Forbidden Teachings;Radiant Origins;Action;Cleric/Mage;Norm;0
 Force Load;Alchemical Revolution;Action;Ranger;Fire;2
+Forese's Confession;.asphodel-cantabile;Action;Cleric;Wind;0
 Forese, Fervid Cantor;.asphodel-paradise First Edition/.asphodel-paradise;Ally;Cleric;Norm;0
 Foresight Lens;Distorted Reflections Starter Decks;Regalia Item;Ranger;Norm;0
 Forest Cake;Re: Collection Slime Sovereign/.asphodel-paradise Event Pack;Item;Tamer;Norm;4
@@ -921,7 +964,7 @@ Fractal of Creation;Alchemical Revolution/Radiant Origins Event Pack;Phantasia;M
 Fractal of Duplication;Radiant Origins;Phantasia;Cleric;Neos;0
 Fractal of Insight;Fractured Crown/Mortal Ambition/Re:Collection Idyll Corsage/.asphodel-paradise;Phantasia;Mage;Norm;0
 Fractal of Intrusion;Fractured Crown/Radiant Origins;Phantasia;Cleric;Water;0
-Fractal of Mana;Mortal Ambition/Radiant Origins Pantheon Decks;Phantasia;Cleric/Mage;Norm;0
+Fractal of Mana;Mortal Ambition/Radiant Origins Pantheon Decks/.asphodel-cantabile;Phantasia;Cleric/Mage;Norm;0
 Fractal of Polar Depths;Mortal Ambition;Phantasia;Cleric/Tamer;Water;0
 Fractal of Rain;Mercurial Heart/Phantom Monarchs Event Pack;Phantasia;Cleric;Water;0
 Fractal of Refreshment;Re:Collection Idyll Corsage;Phantasia;Cleric;Water;0
@@ -975,6 +1018,7 @@ Galed Erasure;Distorted Reflections;Action;Mage;Wind;0
 Galestream Insight;Alchemical Revolution Alter Edition;Action;Cleric;Wind;0;1 # Banned
 Galewhisper Rogue;Mortal Ambition;Ally;Assassin;Wind;0
 Galewind Scout;Abyssal Heaven;Ally;Ranger;Wind;0
+Galvanic Necklace;.asphodel-cantabile;Item;Warrior;Arcane;0
 Galvanizing Gale;Mortal Ambition Alter Edition;Action;Mage;Wind;0
 Ganieda's Memories;.asphodel-cantabile Pantheon;Phantasia;Cleric;Umbra;0
 Gate of Alterity;Fractured Crown Sealed Kit/Promo;Regalia Item;Spirit;Norm;0;1 # Banned
@@ -991,9 +1035,9 @@ Genbu's Command;Abyssal Heaven;Action;Tamer;Water;0
 Gencode Womb;.asphodel-paradise Starter Decks/Pantheon Deck Hemomancer;Regalia Item;Mage;Norm;0
 General at Arms;Abyssal Heaven;Ally;Warrior;Fire;0
 Geni, Gifted Mechanist;Alchemical Revolution;Ally;Cleric;Water;0
-Gentle Respite;Fractured Crown/Abyssal Heaven/Re:Collection Brilliant Vestige/Radiant Origins Event Pack/Radiant Origins Pantheon Decks/.asphodel-paradise Event Pack/Pantheon Deck Hemomancer/Pantheon Deck Sky's Cantatrice;Action;Cleric;Norm;0
+Gentle Respite;Fractured Crown/Abyssal Heaven/Re:Collection Brilliant Vestige/Radiant Origins Event Pack/Radiant Origins Pantheon Decks/.asphodel-paradise Event Pack/Pantheon Deck Hemomancer/Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Action;Cleric;Norm;0
 Genuflecting Execution;Phantom Monarchs;Action;Mage;Water;0
-Geryon, Paradox Synthesis;.asphodel-cantabile First Edition;Ally;Cleric;Neos;0
+Geryon, Paradox Synthesis;.asphodel-cantabile First Edition/.asphodel-cantabile;Ally;Cleric;Neos;0
 Ghastfire Tormentor;Distorted Reflections Alter Edition;Ally;Mage;Fire;0
 Ghastly Corrosion;Distorted Reflections;Action;Mage;Norm;0
 Ghastly Slime;Phantom Monarchs;Ally;Tamer;Umbra;0
@@ -1075,6 +1119,7 @@ Gunsmith's Arsenal;Radiant Origins;Action;Ranger;Norm;0
 Guo Jia, Blessed Scion;Abyssal Heaven First Edition/Abyssal Heaven/Re:Collection Heaven's Favored;Champion;Tamer;Norm;0
 Guo Jia, Chosen Disciple;Abyssal Heaven First Edition/Abyssal Heaven/Re:Collection Heaven's Favored;Champion;Tamer;Norm;0
 Guo Jia, Heaven's Favored;Abyssal Heaven First Edition/Abyssal Heaven/Re:Collection Heaven's Favored;Champion;Tamer;Luxem;0
+Gustfront Birdroid;.asphodel-cantabile;Ally;Tamer;Wind;0
 Gustguard Bastion;Mortal Ambition Alter Edition;Ally;Guardian;Wind;0
 Gustmark Gauge;Phantom Monarchs;Regalia Item;Cleric;Wind;0
 GustTech Shield;.asphodel-paradise;Item;Warrior;Wind;0
@@ -1083,10 +1128,12 @@ Hailfinch;Mortal Ambition Alter Edition;Ally;Tamer;Water;0
 Hailstorm Guard;Mercurial Heart;Action;Guardian;Water;1
 Hairpin of Transience;Re:Collection Idyll Corsage;Regalia Item;Cleric;Water;0
 Halcyon Animus;Radiant Origins/Radiant Origins Pantheon Decks;Action;Cleric;Crux;0
+Half Angel's Echo;.asphodel-cantabile;Regalia Item;Cleric;Norm;0
 Halocline Scout;Mortal Ambition;Ally;Assassin/Warrior;Water;0
 Haniel, Archangel of Spectra;Radiant Origins First Edition;Ally;Warrior;Norm;0
 Harbinger of Lightning;Abyssal Heaven First Edition;Ally;Mage/Tamer;Arcane;0
 Hardy Veteran;.asphodel-paradise;Ally;Guardian/Warrior;Norm;0
+Harmonious Fractal;.asphodel-cantabile;Phantasia;Cleric;Water;0
 Harmonious Mantra;Mortal Ambition Starter Decks/Radiant Origins Pantheon Decks;Action;Cleric/Mage;Norm;4
 Harness Lightning;Abyssal Heaven/Radiant Origins Event Pack;Action;Mage/Tamer;Arcane;0
 Harness Mana;Dawn of Ashes Alter Edition;Action;Mage;Norm;0
@@ -1099,6 +1146,7 @@ Haunting Demise;Re: Collection Shadowdancer;Attack;Assassin;Umbra;0
 Haze Droid;.asphodel-paradise;Ally;Tamer;Wind;0
 Healing Aura;Alchemical Revolution;Phantasia;Cleric;Norm;1
 Heartsong Reclamation;Radiant Origins First Edition;Action;Tamer;Tera;0
+Heated Ravager;.asphodel-cantabile;Ally;Warrior;Fire;0
 Heated Vengeance;Mortal Ambition;Attack;Warrior;Fire;0
 Heatwave Generator;Alchemical Revolution;Regalia Item;Guardian;Fire;0
 Heavenly Guide;Mortal Ambition;Ally;Cleric;Norm;0
@@ -1144,20 +1192,26 @@ Hunter's Mark;Distorted Reflections Alter Edition;Phantasia;Ranger;Norm;0
 Hurricane Sweep;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Radiant Origins/Radiant Origins Pantheon Decks;Attack;Warrior;Wind;0
 Hydrating Fractal;.asphodel-paradise;Phantasia;Cleric;Water;0
 Hydrocask Droid;.asphodel-paradise;Ally;Tamer;Water;0
+Hydrocycler Droid;.asphodel-cantabile;Ally;Tamer;Water;0
+Hydrofilter Biroid;.asphodel-cantabile;Ally;Tamer;Water;0
 Hydroguard Retainer;Mortal Ambition Starter Decks/Mortal Ambition;Ally;Guardian;Water;3
+Hydromantic Clarity;.asphodel-cantabile;Action;Cleric/Mage;Water;0
 Hymn of Gaia's Grace;Dawn of Ashes Alter Edition/Radiant Origins;Action;Tamer;Tera;0
+HyperRAM Hydroid;.asphodel-cantabile;Ally;Tamer;Water;0
 Hypothermia;Alchemical Revolution/Distorted Reflections/.asphodel-paradise Grimoire;Action;Cleric;Water;4
 Hypothermic Biroid;Re:Collection Master Directive;Ally;Tamer;Water;0
+Ice Cream Sundae;.asphodel-cantabile;Item;Cleric;Norm;0
 Icebound Slam;Mercurial Heart;Attack;Guardian;Water;0
 Idle Fatestone;Abyssal Heaven;Item;Tamer;Norm;0
 Idle Thoughts;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Mortal Ambition Starter Decks/Mortal Ambition/Re:Collection Heaven's Favored/Re:Collection Idyll Corsage/Distorted Reflections Starter Decks/Radiant Origins Pantheon Decks/Re:Collection Master Directive/Re:Collection Sky's Cantatrice;Action;Mage;Norm;8
+Idyll Quarter;.asphodel-cantabile;Domain;Guardian;Norm;0
 Ignis Deus;Distorted Reflections First Edition/Distorted Reflections Alter Edition;Action;Spirit;Fire;0
 Ignite Fate;Mortal Ambition/Radiant Origins/Pantheon Deck Sky's Cantatrice;Action;Mage;Fire;0
 Ignite the Soul;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Action;Mage;Fire;0
 Ignited Slab;Dawn of Ashes Alter Edition;Attack;Assassin;Fire;0
 Ignited Stab;Radiant Origins;Attack;Assassin;Fire;0
 Ignition Draw;Phantom Monarchs;Action;Ranger;Fire;0
-Ignitive Synthwright;Pantheon Deck Sky's Cantatrice;Ally;Warrior;Fire;0
+Ignitive Synthwright;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Ally;Warrior;Fire;0
 Illuminate Secrets;Fractured Crown/Radiant Origins;Action;Assassin/Mage;Luxem;0
 Illuminating Charge;Mortal Ambition;Action;Tamer;Luxem;0
 Illusory Armsmaster;Phantom Monarchs;Ally;Warrior;Water;0
@@ -1180,6 +1234,7 @@ Imperial Sentry;Alchemical Revolution Starter Decks;Ally;Guardian;Norm;4
 Imperial Spy;Mercurial Heart/Radiant Origins Pantheon Decks;Ally;Assassin;Norm;0
 Imperious Galebind;Phantom Monarchs;Action;Cleric/Mage;Wind;0
 Imperious Highlander;Fractured Crown;Ally;Warrior;Norm;0
+In Vitro Nostalgia;.asphodel-cantabile;Action;Cleric;Norm;0
 Incandescent Reliquary;Re:Collection Heaven's Favored;Regalia Item;Cleric/Tamer;Luxem;0
 Incantation of Prosperity;Mortal Ambition Alter Edition;Action;Mage;Norm;0
 Incapacitate;Re: Collection Shadowdancer/Phantom Monarchs/Radiant Origins Pantheon Decks/.asphodel-paradise Event Pack;Action;Assassin;Norm;0
@@ -1187,6 +1242,7 @@ Incarnate Majesty;Fractured Crown/Radiant Origins;Action;Mage;Crux;0
 Incendiary Fractal;Fractured Crown;Phantasia;Mage;Fire;0
 Incendiary Shot;Alchemical Revolution Starter Decks;Item;Ranger;Fire;4
 Incinerated Templar;Distorted Reflections;Ally;Cleric/Warrior;Fire;0
+Incinerator Drone;.asphodel-cantabile;Ally;Tamer;Fire;0
 Incinerator Felindroid;.asphodel-paradise;Ally;Cleric/Tamer;Fire;0
 Increasing Danger;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Abyssal Heaven/Radiant Origins Pantheon Decks/.asphodel-paradise Event Pack;Action;Mage;Fire;0
 Indiscriminate Gyre;Mortal Ambition;Attack;Warrior;Fire;0
@@ -1211,6 +1267,7 @@ Inquisitive Magician;Abyssal Heaven;Ally;Mage;Wind;0
 Insignia of the Corhazi;Proxia's Vault/Radiant Origins Pantheon Decks;Regalia Item;Assassin;Luxem;0
 Inspiring Aethercharge;Radiant Origins;Action;Ranger;Wind;0
 Inspiring Call;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Mortal Ambition/Radiant Origins Pantheon Decks/Re:Collection Aurelian Regent;Action;Warrior;Norm;0
+Instantiation;.asphodel-cantabile;Action;Tamer;Norm;0
 Intangible Geist;Dawn of Ashes Alter Edition/Radiant Origins Pantheon Decks;Ally;Warrior;Crux;0
 Intensified Pyre;Distorted Reflections;Action;Mage;Fire;0
 Intervention;Mortal Ambition;Action;Warrior;Water;0
@@ -1255,7 +1312,8 @@ Kind Beastcaller;Mortal Ambition;Ally;Tamer;Norm;0
 Kindling Flare;Mercurial Heart;Action;Cleric;Fire;0
 Kingdom Informant;Dawn of Ashes Alter Edition;Ally;Assassin;Norm;0
 Kingdom's Divide;Abyssal Heaven;Action;Cleric;Norm;0
-Kizuna AI, Virtual Artist;.asphodel-cantabile First Edition;Phantasia/Ally;Cleric;Norm;0
+Kizuna AI, Virtual Artist;.asphodel-cantabile First Edition/.asphodel-cantabile;Phantasia/Ally;Cleric;Norm;0
+Klutzy Waiter;.asphodel-cantabile;Ally;Cleric;Fire;0
 Kongming, Ascetic Vice;Mortal Ambition First Edition/Mortal Ambition/Mortal Ambition Starter Decks/Mortal Ambition/Radiant Origins Pantheon Decks;Champion;Mage;Norm;1
 Kongming, Erudite Strategist;Abyssal Heaven First Edition/Abyssal Heaven;Champion;Mage;Norm;0
 Kongming, Fel Eidolon;Mortal Ambition First Edition/Mortal Ambition/Mortal Ambition Starter Decks/Mortal Ambition/Radiant Origins Pantheon Decks;Champion;Mage;Tera;1
@@ -1276,6 +1334,7 @@ Lamentation's Toll;Distorted Reflections Starter Decks/Distorted Reflections Alt
 Lancelot, Goliath of Aesa;Fractured Crown/Radiant Origins;Ally;Guardian/Warrior;Norm;0
 Landscape Corsair;Mortal Ambition;Ally;Warrior;Wind;0
 Languid Toadtroll;Distorted Reflections;Ally;Tamer;Water;0
+Lapith, Of Higher Ground;.asphodel-cantabile;Ally;Ranger;Norm;0
 Lavaheated Brew;Alchemical Revolution;Action;Cleric;Fire;0
 Lavaplume Fatestone;Re:Collection Heaven's Favored;Item;Tamer;Fire;0
 Lavasoul Tiger;Mortal Ambition;Ally;Tamer;Fire;1
@@ -1341,18 +1400,21 @@ Lesser Boon of Viscosity;Pantheon Pack 1/Radiant Origins: Pantheon;Boon;Tamer;No
 Lesser Boon of Vritra;Pantheon Pack 1/Radiant Origins: Pantheon;Boon;Mage;Fire;0
 Lesser Boon of Zerusa;Pantheon Pack 1/Radiant Origins: Pantheon;Boon;Assassin;Norm;0
 Let My Thunder Be Heard;.asphodel-cantabile: Opus Spotlights/Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice;Action;Cleric;Arcane;0
-Libero Shredder;Pantheon Deck Sky's Cantatrice;Ally;Cleric;Norm;0
+Leviathan Irruption;.asphodel-cantabile;Attack;Warrior;Water;0
+Libero Shredder;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Ally;Cleric;Norm;0
 Library Witch;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Ally;Mage;Norm;0
 Life Essence Amulet;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Mortal Ambition Starter Decks/Re:Collection Heaven's Favored/Distorted Reflections Starter Decks/Re:Collection Brilliant Vestige/.asphodel-paradise Starter Decks/Re:Collection Master Directive/Re:Collection Sky's Cantatrice;Regalia Item;Mage;Norm;2
 Light the Hunt;Re:Collection Heaven's Favored;Action;Tamer;Luxem;0
-Lightning's Premonition;Pantheon Deck Sky's Cantatrice;Action;Cleric/Mage;Arcane;0
+Lightning's Premonition;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Action;Cleric/Mage;Arcane;0
 Lightveil Agent;Radiant Origins/Radiant Origins Pantheon Decks;Ally;Assassin;Luxem;0
 Lightweaver's Assault;Dawn of Ashes Alter Edition/Phantom Monarchs Event Pack/Radiant Origins Pantheon Decks;Action;Assassin;Luxem;0
 Lightweaver's Infinite Shaping;Radiant Origins First Edition;Phantasia;Assassin;Luxem;0
 Lily, Marine Castellan;Distorted Reflections;Ally;Guardian;Water;0
+Limbus, District Outskirts;.asphodel-cantabile;Domain;Cleric;Norm;0
 Liminal Guide;Distorted Reflections;Ally;Cleric;Norm;0
 Limitless Defiance;Radiant Origins First Edition;Action;Warrior;Exia;0
 Limitless Slime;Re: Collection Slime Sovereign;Ally;Tamer;Norm;4
+Limpid Bladehand;.asphodel-cantabile;Ally;Warrior;Water;0
 Lingering Banshee;Distorted Reflections;Ally;Warrior;Norm;0
 Liquid Amnesia;Mercurial Heart;Item;Cleric;Wind;1
 Liquidation;Radiant Origins;Action;Mage;Water;0
@@ -1378,6 +1440,7 @@ Lost Wisdom;Mortal Ambition;Action;Cleric/Mage;Norm;0
 Lotor Trinket;Radiant Origins;Regalia Item;Tamer;Norm;0
 Lu Bu, Indomitable Titan;Abyssal Heaven First Edition;Ally;Warrior;Tera;0
 Lu Xun, Pyre Strategist;Abyssal Heaven;Ally;Mage;Fire;0
+Lucan, Reactive Generator;.asphodel-cantabile;Domain;Warrior;Arcane;0
 Lucca, Gateway Manager;.asphodel-paradise First Edition/.asphodel-paradise;Ally;Guardian;Norm;0
 Lucenia's Reign;Distorted Reflections;Phantasia;Mage;Norm;0
 Lucia, Reclaimed Blight;.asphodel-paradise First Edition/.asphodel-paradise;Ally;Mage;Norm;0
@@ -1404,6 +1467,7 @@ Macabre Subornation;Distorted Reflections Alter Edition;Action;Cleric;Umbra;0
 Machine Assembler;Re:Collection Master Directive;Regalia Item;Tamer;Neos;0
 Machine Replicator;Re:Collection Master Directive;Regalia Item;Tamer;Neos;0
 Machined Monstrosity;Mercurial Heart;Ally;Tamer;Norm;0
+Machinist's Ward;.asphodel-cantabile;Action;Tamer;Norm;0
 Mad Hatter, Morose Heritor;Distorted Reflections First Edition/Distorted Reflections;Ally;Ranger;Norm;0
 Mad Tea Party;Distorted Reflections;Domain;Cleric;Norm;0
 Magebane Lash;Alchemical Revolution/Alchemical Revolution Alter Edition;Regalia Weapon;Guardian;Water;0
@@ -1446,9 +1510,10 @@ Mastermind Scheme;Re: Collection Shadowdancer;Action;Assassin;Norm;0
 Materialize Munitions;Alchemical Revolution Starter Decks;Action;Ranger;Norm;4
 Materialize Polearm;Mortal Ambition Starter Decks;Action;Warrior;Wind;3
 Materialize the Soul;Re:Collection Brilliant Vestige;Action;Mage;Crux;0
-Maundy, VelTech Chief;.asphodel-cantabile First Edition;Ally;Ranger;Norm;0
+Maundy, VelTech Chief;.asphodel-cantabile First Edition/.asphodel-cantabile;Ally;Ranger;Norm;0
 Meadowbloom Dryad;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Ally;Tamer;Tera;0
 Mechanical Hare;Mercurial Heart;Ally;Tamer;Norm;0
+Mechanized Showdown;.asphodel-cantabile;Action;Tamer;Norm;0
 Mechanized Smasher;Mercurial Heart;Regalia Weapon;Guardian;Wind;0
 Meiren of Verdancy;Radiant Origins/Radiant Origins Pantheon Decks;Ally;Cleric/Mage;Tera;0
 Melodious Flute;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Regalia Item;Tamer;Norm;0
@@ -1458,6 +1523,7 @@ Memento Pocketwatch;Distorted Reflections;Regalia Item;Cleric/Guardian;Norm;0
 Memorite Blade;Phantom Monarchs/Re:Collection Brilliant Vestige;Weapon;Assassin;Norm;0
 Memorite Obelith;Phantom Monarchs/Re:Collection Brilliant Vestige/Radiant Origins;Ally;Guardian;Norm;0
 Memorite Shardwing;Phantom Monarchs/Re:Collection Brilliant Vestige;Ally;Ranger;Norm;0
+Memory Extraction;.asphodel-cantabile;Action;Cleric;Water;0
 Memory Invocation;.asphodel-paradise Starter Decks;Action;Cleric;Water;0
 Menagerie Beastbonder;Dawn of Ashes Alter Edition;Ally;Tamer;Wind;0
 Mend Flesh;Mortal Ambition Starter Decks/Mortal Ambition;Action;Cleric/Warrior;Exia;2
@@ -1478,6 +1544,7 @@ Meteoric Volley;Distorted Reflections Starter Decks/Distorted Reflections Alter 
 Miasmic Fog;Radiant Origins;Phantasia;Cleric;Umbra;0
 Mind Freeze;Dawn of Ashes Alter Edition;Action;Mage;Water;0
 Mindbreak Bullet;Alchemical Revolution;Item;Ranger;Umbra;3
+Mindfrost;.asphodel-cantabile;Action;Cleric/Mage;Water;0
 Minister of Ceremony;Abyssal Heaven/Radiant Origins Pantheon Decks;Ally;Mage;Norm;0
 Mire Reparation;Distorted Reflections;Action;Guardian;Water;0
 Mirrorbound Covenant;Phantom Monarchs;Phantasia;Cleric;Norm;0
@@ -1495,12 +1562,14 @@ Mnemonic Charm;Mortal Ambition/Radiant Origins/Radiant Origins Pantheon Decks/Pa
 Mob Vantage;Radiant Origins;Action;Ranger;Norm;0
 Modular Armaton;Re:Collection Master Directive;Ally;Tamer;Norm;0
 Modulating Cadence;Abyssal Heaven;Action;Tamer;Wind;0
+Mole's Mark;.asphodel-cantabile;Phantasia;Ranger;Norm;0
 Molten Arrow;Mortal Ambition;Item;Ranger;Fire;0
 Molten Cinder;Mercurial Heart;Item;Cleric;Fire;0
 Molten Echo;Phantom Monarchs;Action;Assassin;Fire;0
 Molten Impact;.asphodel-paradise;Action;Warrior;Fire;0
 Moontide Illusionist;Abyssal Heaven;Ally;Cleric;Water;0
 Moonveil Android;Mercurial Heart Alter Edition;Ally;Assassin/Cleric;Astra;0
+Morbid Curiosity;.asphodel-cantabile;Action;Cleric;Norm;0
 Mordred, Aurelian Regent;Re:Collection Aurelian Regent;Champion;Warrior;Luxem;0
 Mordred, Burnished Avenger;Re:Collection Aurelian Regent;Champion;Warrior;Water;0
 Mordred, Fated Luminary;Re:Collection Aurelian Regent;Champion;Warrior;Norm;0
@@ -1509,6 +1578,7 @@ Morgan, Soul Guide;Fractured Crown/Radiant Origins;Ally;Cleric/Mage;Norm;0
 Mortal Ambition;Mortal Ambition First Edition/Mortal Ambition/Mortal Ambition Alter Edition;Action;Tamer;Norm;0
 Mote Sear;Phantom Monarchs;Action;Assassin;Fire;0
 Mourning Veilbound;Phantom Monarchs;Ally;Cleric;Norm;0
+Multistroke Flash;.asphodel-cantabile;Attack;Warrior;Arcane;0
 Music Aficionado;.asphodel-paradise;Ally;Warrior;Wind;0
 Musical Curator;.asphodel-paradise/Pantheon Deck Sky's Cantatrice;Ally;Cleric;Norm;0
 Myopic Lens;Phantom Monarchs;Regalia Item;Mage;Norm;0
@@ -1526,6 +1596,7 @@ Necklace of Foresight;Alchemical Revolution Starter Decks/Distorted Reflections/
 Necklace of Hindsight;Distorted Reflections;Regalia Item;Cleric;Astra;0
 Nefarious Timepiece;Distorted Reflections;Regalia Item;Cleric;Norm;0
 Neos Elemental;Alchemical Revolution/Alchemical Revolution Alter Edition;Ally;Guardian;Neos;0
+Neos Essence;.asphodel-cantabile;Phantasia;Cleric;Neos;0
 Neos Sight;Alchemical Revolution/Radiant Origins;Action;Mage;Neos;3
 Nether Dodobird;Phantom Monarchs;Ally;Cleric;Fire;0
 Nia, Mistveiled Scout;Dawn of Ashes Alter Edition/Radiant Origins;Ally;Assassin;Water;0
@@ -1581,7 +1652,7 @@ Ordinary Bear;Fractured Crown;Ally;Tamer;Norm;0
 Ordinary Horse;Mortal Ambition;Ally;Tamer;Norm;0
 Organize the Alliance;Alchemical Revolution;Action;Guardian;Norm;0
 Ornamental Greatsword;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Regalia Weapon;Guardian/Warrior;Norm;0
-Orphanage Caretaker;Pantheon Deck Hemomancer;Ally;Mage;Wind;0
+Orphanage Caretaker;Pantheon Deck Hemomancer/.asphodel-cantabile;Ally;Mage;Wind;0
 Otherworldly Possessions;Radiant Origins;Action;Cleric/Mage;Norm;0
 Ouragan Sentinel;Distorted Reflections;Ally;Guardian;Wind;0
 Outfitted Ravager;.asphodel-paradise;Ally;Warrior;Fire;0
@@ -1603,6 +1674,7 @@ Pallid Arsonist;Distorted Reflections Alter Edition;Ally;Cleric;Fire;0
 Palvor Sword;Phantom Monarchs First Edition;Regalia Weapon;Guardian;Astra;0
 Pang Tong, Young Phoenix;Abyssal Heaven;Ally;Cleric;Luxem;0
 Pantheon Barrier;Pantheon Pack 1/Radiant Origins Pantheon Decks/Radiant Origins: Pantheon/Pantheon Deck Hemomancer/Pantheon Deck Sky's Cantatrice;Phantasia;Spirit;Norm;0
+Parallelization Barrier;.asphodel-cantabile;Action;Tamer;Wind;0
 Parcenet, Royal Maid;Fractured Crown/Radiant Origins;Ally;Assassin;Wind;0
 Patient Rogue;Dawn of Ashes Alter Edition;Ally;Assassin;Fire;0
 Pawn Piece;Phantom Monarchs/Radiant Origins;Ally;Warrior;Norm;0
@@ -1622,13 +1694,14 @@ Perdition;Alchemical Revolution Alter Edition;Action;Cleric;Fire;0;1 # Banned
 Perfect Repulsion;Alchemical Revolution/Mortal Ambition;Action;Cleric;Water;2
 Performance Enthusiast;.asphodel-paradise/Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice;Ally;Warrior;Norm;0
 Perfusive Envelopment;.asphodel-paradise;Phantasia;Mage;Exia;0
+Pericardium Fractal;.asphodel-cantabile;Phantasia;Mage;Exia;0
 Perilous Mend;Phantom Monarchs;Action;Ranger;Umbra;0
 Perishing Florets;Radiant Origins;Phantasia;Cleric;Tera;0
 Perse, Relentless Raptor;Alchemical Revolution/.asphodel-cantabile Event Pack;Ally;Ranger;Wind;0
 Petalfall Embrace;Radiant Origins/Radiant Origins Pantheon Decks;Action;Cleric;Tera;0
 Phalanx Captain;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Mortal Ambition/Radiant Origins Pantheon Decks;Ally;Warrior;Wind;0
 Phantasmagoria;Phantom Monarchs;Mastery;Cleric;Norm;0
-Phlebotomize;Pantheon Deck Hemomancer;Action;Mage;Exia;0
+Phlebotomize;Pantheon Deck Hemomancer/.asphodel-cantabile;Action;Mage;Exia;0
 Photic Blade;Radiant Origins/Radiant Origins Pantheon Decks;Regalia Weapon;Assassin;Luxem;0
 Piccarda, Night Rider;.asphodel-paradise First Edition/.asphodel-paradise;Ally;Assassin/Warrior;Arcane;0
 Pierce the Heavens;Mortal Ambition Starter Decks;Attack;Warrior;Norm;4
@@ -1641,11 +1714,13 @@ Planar Abyss;Mortal Ambition Starter Decks/Mortal Ambition/Radiant Origins Panth
 Planted Explosive;Dawn of Ashes Alter Edition/Mortal Ambition/Radiant Origins Pantheon Decks;Action;Assassin;Fire;0
 Plasma Vanguard;Radiant Origins;Ally;Warrior;Exia;0
 PlasmaTech Blaster;.asphodel-paradise;Item;Ranger;Norm;0
+PlasmaTech Pistol;.asphodel-cantabile;Item;Ranger;Norm;0
 Plated Bullet;Alchemical Revolution Starter Decks;Regalia Item;Ranger;Norm;1
 Plea for Peace;Alchemical Revolution/Phantom Monarchs;Action;Guardian;Norm;2
 Pleiades, Celestial Genesis;Distorted Reflections Starter Decks;Regalia Weapon;Ranger;Astra;0
 Pluming Crescendo;Abyssal Heaven;Action;Tamer;Wind;0
 Plutus, Fortune's Favor;.asphodel-paradise First Edition/.asphodel-paradise;Ally;Warrior;Fire;0
+Pocket Incinerator;.asphodel-cantabile;Regalia Item;Mage;Fire;0
 Poised Bowman;Abyssal Heaven;Ally;Ranger;Wind;0
 Poised Occlusion;Distorted Reflections Starter Decks/Distorted Reflections Alter Edition;Action;Ranger;Astra;0
 Poised Rearguard;Mortal Ambition;Ally;Guardian;Wind;0
@@ -1677,7 +1752,7 @@ Potion Infusion: Volatility;Radiant Origins/Radiant Origins Pantheon Decks;Actio
 Potion of Healing;Alchemical Revolution/Radiant Origins Pantheon Decks;Item;Cleric;Norm;3
 Pouvoir Absolu;Radiant Origins First Edition;Action;Guardian;Umbra;0
 Power Overwhelming;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Action;Mage;Arcane;0
-Powercell;Mercurial Heart/.asphodel-paradise/Re:Collection Master Directive;Item;Cleric;Norm;0
+Powercell;Mercurial Heart/.asphodel-paradise/Re:Collection Master Directive/.asphodel-cantabile;Item;Cleric;Norm;0
 Powercharged Shield;Alchemical Revolution Starter Decks;Regalia Item;Guardian;Norm;1
 Powered Armsmaster;Mercurial Heart;Ally;Ranger;Umbra;0
 Powered Bishop;Mercurial Heart;Ally;Cleric;Fire;0
@@ -1685,6 +1760,7 @@ Powered Defender;Mercurial Heart;Ally;Guardian;Water;0
 Powered Sentinel;Mercurial Heart;Ally;Guardian;Fire;0
 Powered Swordsman;Mercurial Heart;Ally;Warrior;Water;0
 Powerforged Burst;.asphodel-paradise;Action;Cleric;Neos;0
+Preemptive Ward;.asphodel-cantabile;Action;Cleric;Norm;0
 Pride's Smith;Distorted Reflections;Ally;Warrior;Norm;0
 Pride's Vanguard;Distorted Reflections;Ally;Warrior;Norm;0
 Priestess of Flame;Mercurial Heart;Ally;Cleric;Fire;0
@@ -1692,6 +1768,7 @@ Prima Materia;Mercurial Heart/Mercurial Heart Alter Edition;Item;Cleric;Astra;0
 Primal Whip;Mortal Ambition;Regalia Weapon;Tamer;Norm;0
 Primeval Ritual;Abyssal Heaven;Action;Mage;Wind;0
 Primordial Ritual;Mercurial Heart/Phantom Monarchs Event Pack/.asphodel-paradise Grimoire;Action;Cleric;Water;1
+Prismatic Bolt;.asphodel-cantabile;Action;Mage;Norm;0
 Prismatic Edge;Dawn of Ashes Prelude/Dawn of Ashes Starter Decks/Radiant Origins: Armaments/Radiant Origins Pantheon Decks;Regalia Weapon;Warrior;Crux;0
 Prismatic Sanctuary;Fractured Crown/Radiant Origins;Domain;Mage;Norm;0
 Prismatic Spirit;Fractured Crown Sealed Kit/Promo;Champion;Spirit;Norm;0;1
@@ -1700,6 +1777,7 @@ Pristine Scourge;Distorted Reflections;Action;Guardian;Water;0
 Prodigious Burstmage;Dawn of Ashes Alter Edition;Ally;Mage;Fire;0
 Production Crawldroid;.asphodel-paradise;Ally;Tamer;Neos;0
 Profane Bindings;Distorted Reflections;Action;Cleric;Umbra;0
+Progenerator Overseer;.asphodel-cantabile;Ally;Tamer;Neos;0
 Programmatica Prime;.asphodel-cantabile First Edition;Regalia Item;Tamer;Neos;0
 Promising Recruit;Mortal Ambition;Ally;Warrior;Norm;0
 Proof of Life;Mortal Ambition/.asphodel-cantabile Event Pack;Action;Warrior;Exia;0
@@ -1710,12 +1788,23 @@ Protector Raccoon;Radiant Origins;Ally;Tamer;Norm;0
 Proto Archive Scout;Radiant Origins;Ally;Assassin;Norm;0
 Proto Key Crest;Re:Collection Brilliant Vestige;Regalia Item;Cleric;Norm;0
 Protocol/AGGRESSION;Re:Collection Master Directive;Phantasia;Tamer;Norm;0
+Protocol/AWAKEN;.asphodel-cantabile;Phantasia;Tamer;Wind;0
+Protocol/BLITZ;.asphodel-cantabile;Phantasia;Tamer;Fire;0
 Protocol/CLOUD;Re:Collection Master Directive;Phantasia;Tamer;Water;0
 Protocol/DUPLICATION;Re:Collection Master Directive;Phantasia;Tamer;Neos;0
 Protocol/FIREWALL;Re:Collection Master Directive;Phantasia;Tamer;Norm;0
+Protocol/FORCE;.asphodel-cantabile;Phantasia;Tamer;Fire;0
+Protocol/FREEZE;.asphodel-cantabile;Phantasia;Tamer;Water;0
+Protocol/IMMUNE;.asphodel-cantabile;Phantasia;Tamer;Water;0
+Protocol/MEMORY;.asphodel-cantabile;Phantasia;Tamer;Norm;0
+Protocol/OVERHEAT;.asphodel-cantabile;Phantasia;Tamer;Fire;0
 Protocol/PROTECTION;Re:Collection Master Directive;Phantasia;Tamer;Water;0
 Protocol/RECURSION;Re:Collection Master Directive;Phantasia;Tamer;Neos;0
 Protocol/REFACTOR;Re:Collection Master Directive;Phantasia;Tamer;Norm;0
+Protocol/SCALE;.asphodel-cantabile;Phantasia;Tamer;Neos;0
+Protocol/SELFDESTRUCT;.asphodel-cantabile;Phantasia;Tamer;Fire;0
+Protocol/UPGRADE;.asphodel-cantabile;Phantasia;Tamer;Wind;0
+Protocol/VIGOR;.asphodel-cantabile;Phantasia;Tamer;Wind;0
 Protocol/VIRUS;Re:Collection Master Directive;Phantasia;Tamer;Neos;0
 Prototype Pistol;Alchemical Revolution Starter Decks;Regalia Weapon;Ranger;Norm;1
 Prototype Shield;Mercurial Heart;Regalia Item;Guardian;Norm;0
@@ -1728,6 +1817,7 @@ Punishing Cartridge;Mercurial Heart Alter Edition;Regalia Item;Ranger;Umbra;0
 Pupil of Sacred Flames;Mortal Ambition;Ally;Mage;Fire;0
 Pure Cytosynth;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer;Ally;Mage;Water;0
 Purge in Flames;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Radiant Origins Pantheon Decks;Action;Mage;Fire;0
+Purging Interference;.asphodel-cantabile;Phantasia;Mage;Norm;0
 Purging Tempest;Distorted Reflections;Action;Cleric;Wind;0
 Purification;Mercurial Heart;Action;Cleric;Norm;0
 Purified Shot;Mercurial Heart;Item;Ranger;Water;2
@@ -1736,6 +1826,7 @@ Purling Footman;Distorted Reflections;Ally;Tamer;Water;0
 Pyretic Prognosis;Radiant Origins/Radiant Origins Pantheon Decks/Pantheon Deck Sky's Cantatrice;Action;Mage;Fire;0
 Pyroclastic Flow;Mercurial Heart;Action;Mage;Fire;0
 Pyrolysis Sage;.asphodel-paradise;Ally;Cleric/Mage;Fire;0
+Pyroshot Rover;.asphodel-cantabile;Ally;Tamer;Fire;0
 Quadrille's Gryphon;Distorted Reflections;Ally;Tamer;Wind;0
 Queen Piece;Phantom Monarchs;Ally;Cleric;Norm;0
 Queen's Cinderhog;Phantom Monarchs;Ally;Assassin;Fire;0
@@ -1765,6 +1856,7 @@ Rainwoven Crysalis;Phantom Monarchs;Action;Assassin;Water;0
 Raised Slash;Distorted Reflections;Attack;Warrior;Norm;0
 Rallied Advance;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition;Attack;Guardian/Warrior;Wind;0
 Rally the Peasants;Fractured Crown/Radiant Origins Pantheon Decks;Action;Warrior;Wind;0
+RAM Droid;.asphodel-cantabile;Ally;Tamer;Norm;0
 Rampant Bladehand;.asphodel-paradise;Ally;Warrior;Fire;0
 Rampart Defender;.asphodel-paradise;Ally;Guardian/Ranger;Norm;0
 Ranger Boots;Distorted Reflections Starter Decks;Regalia Item;Ranger;Norm;0
@@ -1782,7 +1874,7 @@ Razor Broadhead;Mortal Ambition;Item;Ranger;Norm;0
 Razorblade Execution;Abyssal Heaven;Attack;Assassin;Wind;0
 Razorgale Calling;Mortal Ambition/Radiant Origins;Phantasia;Cleric;Wind;0
 Razorvine;Alchemical Revolution/Mercurial Heart/Radiant Origins/Radiant Origins Pantheon Decks;Item;Cleric;Norm;2
-Re:Spark;.asphodel-cantabile: Opus Spotlights/Pantheon Deck Sky's Cantatrice;Action;Cleric;Fire;0
+Re:Spark;.asphodel-cantabile: Opus Spotlights/Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Action;Cleric;Fire;0
 Reactivate Drone;Radiant Origins;Action;Guardian;Neos;0
 Reaping Legacy;Radiant Origins/Radiant Origins Pantheon Decks;Attack;Warrior;Crux;0
 Rearing Rebound;Abyssal Heaven;Action;Cleric;Wind;0
@@ -1834,6 +1926,7 @@ Rending Flames;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Radiant Origins
 Repelling Palmblast;Alchemical Revolution;Action;Cleric;Wind;0
 Reposition;Alchemical Revolution/Distorted Reflections Starter Decks;Action;Ranger;Norm;3
 Reprogram;Mercurial Heart/.asphodel-cantabile Event Pack;Action;Cleric;Norm;1
+Request Refund;.asphodel-cantabile;Action;Warrior;Norm;0
 Rescue the Heir;Abyssal Heaven;Action;Guardian;Norm;0
 Resolute Stand;Fractured Crown/Distorted Reflections/Distorted Reflections Alter Edition;Action;Guardian;Norm;0
 Resonant Aether;Distorted Reflections;Action;Ranger;Norm;0
@@ -1867,7 +1960,9 @@ Rilewind Sentinel;Abyssal Heaven;Ally;Guardian;Wind;0
 Rimesoul Bishop;Alchemical Revolution;Ally;Cleric;Water;0
 Rippleback Terrapin;Mortal Ambition;Ally;Tamer;Water;0
 Ripples of Atrophy;Re:Collection Idyll Corsage;Action;Cleric;Tera;0
+Rippling Songwarden;.asphodel-cantabile;Ally;Guardian;Water;0
 Riptide Slash;Fractured Crown;Attack;Warrior;Water;0
+Rising Amplitude;.asphodel-cantabile;Action;Warrior;Arcane;0
 Rising Tides;Mortal Ambition Starter Decks/Mortal Ambition;Action;Mage;Water;4
 Ritai Berserker;Abyssal Heaven/Radiant Origins Pantheon Decks;Ally;Warrior;Fire;0
 Ritai Guard;Mortal Ambition;Ally;Guardian;Fire;1
@@ -1875,6 +1970,7 @@ Ritai Stablemaster;Abyssal Heaven;Ally;Tamer;Fire;0
 Riveting Winds;.asphodel-paradise;Action;Warrior;Wind;0
 Rivulet Adjutant;Distorted Reflections;Ally;Guardian;Water;0
 Rocket Jump;Alchemical Revolution;Action;Ranger;Fire;2
+Rocketflare Drone;.asphodel-cantabile;Ally;Tamer;Fire;0
 Rococo, Explosive Maven;Alchemical Revolution/.asphodel-paradise Event Pack;Ally;Ranger;Fire;0
 Rolling Chorus;.asphodel-paradise;Action;Cleric;Arcane;0
 Rondo of the Wind;.asphodel-paradise;Action;Cleric/Tamer;Wind;0
@@ -1909,6 +2005,8 @@ Safeguard Paragon;Distorted Reflections/Re:Collection Aurelian Regent;Ally;Cleri
 Safeguard Templar;Pantheon Deck Hemomancer;Ally;Warrior;Norm;0
 Sage Protection;Abyssal Heaven;Action;Mage;Wind;0
 Salamander's Breath;Distorted Reflections;Regalia Weapon;Ranger;Fire;0
+Salvation in Ruin;.asphodel-cantabile;Action;Guardian;Norm;0
+Salvation's Dominion;.asphodel-cantabile;Phantasia;Cleric;Water;0
 Samaritan's Reach;Pantheon Pack 1/Radiant Origins Pantheon Decks;Action;Mage;Norm;0
 Sanctified Paladin;Radiant Origins/Radiant Origins Pantheon Decks;Ally;Guardian;Norm;0
 Sanctum of Esoteric Truth;Alchemical Revolution/Radiant Origins Event Pack;Domain;Cleric;Norm;0
@@ -1933,7 +2031,8 @@ Scavenging Raccoon;Fractured Crown/Distorted Reflections/Radiant Origins;Ally;Ta
 Scepter of Awakening;Abyssal Heaven First Edition;Regalia Item;Cleric;Tera;0
 Scepter of Fascination;Re:Collection Idyll Corsage;Regalia Item;Cleric;Norm;0
 Scepter of Lumina;Proxia's Vault;Regalia Item;Cleric;Water;0
-Scherzo Con Brio;Pantheon Deck Sky's Cantatrice;Action;Cleric;Fire;0
+Scherzo Con Brio;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Action;Cleric;Fire;0
+Scherzo Prestissimo;.asphodel-cantabile;Action;Cleric;Arcane;0
 Scholarly Nettle;Distorted Reflections Alter Edition;Ally;Tamer;Water;0
 Schwartz Castler;Radiant Origins;Ally;Guardian;Wind;0
 Scientific Discoveries;Radiant Origins;Action;Mage;Norm;0
@@ -1976,7 +2075,7 @@ Seraphic Legion's Descent;Radiant Origins First Edition;Phantasia;Mage;Norm;0
 Serum of Wisdom;Alchemical Revolution/Radiant Origins Pantheon Decks;Item;Cleric;Norm;4
 Servant's Obligation;Distorted Reflections/Distorted Reflections Alter Edition;Regalia Item;Guardian;Wind;0
 Servile Possessions;Distorted Reflections Starter Decks;Mastery;Guardian;Norm;0
-Servitor;Re:Collection Master Directive;Ally;Tamer;Norm;0
+Servitor;Re:Collection Master Directive/.asphodel-cantabile;Ally;Tamer;Norm;0
 Set Ablaze;Mortal Ambition/Radiant Origins Pantheon Decks;Action;Mage;Fire;0
 Set the Traps;Dawn of Ashes Alter Edition;Action;Assassin;Water;0
 Seven of Hearts;Phantom Monarchs;Ally;Mage/Warrior;Fire;0
@@ -2013,7 +2112,7 @@ Shimmering Refraction;Abyssal Heaven/Re:Collection Idyll Corsage;Action;Cleric;N
 Shining Marchador;Mortal Ambition;Ally;Tamer;Norm;1
 Shizun of the Ash;Radiant Origins/Radiant Origins Pantheon Decks;Ally;Mage;Fire;0
 Shock Therapy;Fractured Crown/Radiant Origins;Action;Mage;Arcane;0
-Shockbreaker Escort;Pantheon Deck Sky's Cantatrice;Ally;Guardian;Arcane;0
+Shockbreaker Escort;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Ally;Guardian;Arcane;0
 Shout at Your Pets;Dawn of Ashes Alter Edition;Action;Tamer;Fire;0
 Show Devotion;.asphodel-cantabile Pantheon;Action;Mage;Norm;0
 Shred to Ribbons;Mercurial Heart/Radiant Origins Pantheon Decks;Attack;Guardian/Warrior;Wind;1
@@ -2049,6 +2148,7 @@ Singed Emotions;.asphodel-paradise/Pantheon Deck Sky's Cantatrice;Action;Cleric;
 Singeing Leap;Phantom Monarchs;Action;Ranger;Fire;0
 Singularity Directive;.asphodel-cantabile First Edition;Phantasia;Tamer;Neos;0
 Sinister Composure;Radiant Origins;Action;Assassin;Umbra;0
+Sinister Divulgence;.asphodel-cantabile;Action;Mage;Norm;0
 Sinister Mindreaver;Mercurial Heart;Ally;Assassin;Umbra;0
 Sinistre Stab;Distorted Reflections Starter Decks/Distorted Reflections Alter Edition;Attack;Guardian;Umbra;0
 Sink into Oblivion;Dawn of Ashes Alter Edition;Action;Mage;Water;0
@@ -2099,10 +2199,11 @@ Solomon, Master of Elements;Radiant Origins First Edition;Ally;Cleric/Mage;Norm;
 Song of Frost;Fractured Crown/Distorted Reflections/.asphodel-cantabile Event Pack;Action;Tamer;Water;0
 Song of Nurturing;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Action;Tamer;Norm;4
 Song of Return;Dawn of Ashes Alter Edition;Action;Tamer;Wind;0
+Songstress' Incantation;.asphodel-cantabile;Action;Cleric;Water;0
 Sonic Boom, Thunder's Echo;Re:Collection Sky's Cantatrice/Pantheon Deck Sky's Cantatrice;Regalia Item;Cleric;Arcane;0
 Soothing Disillusion;Mortal Ambition;Action;Cleric/Tamer;Wind;0
 Soothing Potion;Radiant Origins;Item;Cleric;Water;0
-Sordelle's Optimization;.asphodel-cantabile First Edition;Phantasia;Cleric;Norm;0
+Sordelle's Optimization;.asphodel-cantabile First Edition/.asphodel-cantabile;Phantasia;Cleric;Norm;0
 Sordelle, Unmoored Exception;.asphodel-paradise First Edition/.asphodel-paradise;Ally;Cleric;Norm;0
 Sorrowcaller;Mercurial Heart;Regalia Weapon;Ranger;Umbra;0
 Soultrace Tessellation;Phantom Monarchs;Action;Assassin;Crux;0
@@ -2117,12 +2218,15 @@ Sparkling Adornment;Radiant Origins;Action;Assassin;Norm;0
 Spectral Diffusion;Distorted Reflections;Action;Cleric;Water;0
 Spectral Haunting;Phantom Monarchs;Action;Cleric;Umbra;0
 Speed Potion;Radiant Origins;Item;Cleric;Wind;0
+Spellbreaking Clash;.asphodel-cantabile;Action;Warrior;Arcane;0
 Spellshield: Arcane;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Action;Mage;Arcane;0
 Spellshield: Astra;Alchemical Revolution/Radiant Origins Pantheon Decks;Action;Cleric;Astra;2
+Spellshield: Double;.asphodel-cantabile;Action;Cleric;Norm;0
 Spellshield: Exia;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer;Action;Cleric/Mage;Exia;0
 Spellshield: Tera;Mortal Ambition;Action;Mage;Tera;0
 Spellshield: Wind;Alchemical Revolution;Action;Cleric;Wind;0
 Spellward Scepter;Distorted Reflections/Radiant Origins: Armaments;Regalia Item;Cleric;Norm;0
+Spellweaver Mentor;.asphodel-cantabile;Ally;Cleric;Wind;0
 Spirelle, Schwartz Queen;Distorted Reflections First Edition/Distorted Reflections;Ally;Cleric;Umbra;0
 Spirit Blade: Ascension;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Radiant Origins Pantheon Decks;Action;Warrior;Crux;0
 Spirit Blade: Dispersion;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Action;Warrior;Crux;0
@@ -2133,6 +2237,9 @@ Spirit Blade: Retribution;Radiant Origins First Edition;Attack;Warrior;Crux;0
 Spirit Blade: Terminus;Re:Collection Brilliant Vestige;Attack;Assassin;Crux;0
 Spirit Fragment;Mercurial Heart;Item;Spirit;Norm;1
 Spirit of Chess;Radiant Origins;Champion;Spirit;Norm;0
+Spirit of Dissonant Fire;.asphodel-cantabile;Champion;Spirit;Fire;0
+Spirit of Dissonant Water;.asphodel-cantabile;Champion;Spirit;Water;0
+Spirit of Dissonant Wind;.asphodel-cantabile;Champion;Spirit;Wind;0
 Spirit of Fire;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Alchemical Revolution/Mortal Ambition/Re:Collection Heaven's Favored/Distorted Reflections/Distorted Reflections Starter Decks/Radiant Origins Pantheon Decks/.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Sky's Cantatrice;Champion;Spirit;Fire;1
 Spirit of Fortuitous Fire;Abyssal Heaven/Radiant Origins First Edition;Champion;Spirit;Fire;0
 Spirit of Fortuitous Water;Abyssal Heaven/Radiant Origins First Edition;Champion;Spirit;Water;0
@@ -2142,6 +2249,7 @@ Spirit of Serene Fire;Fractured Crown/Radiant Origins First Edition/Radiant Orig
 Spirit of Serene Water;Fractured Crown/Radiant Origins First Edition/Radiant Origins;Champion;Spirit;Water;0
 Spirit of Serene Wind;Fractured Crown/Radiant Origins First Edition/Radiant Origins;Champion;Spirit;Wind;0
 Spirit of Slime;Re: Collection Slime Sovereign;Champion;Spirit;Norm;1
+Spirit of Trials;.asphodel-cantabile;Champion;Spirit;Norm;0
 Spirit of Water;Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Alchemical Revolution/Mortal Ambition Starter Decks/Mortal Ambition/Re:Collection Idyll Corsage/Distorted Reflections/Distorted Reflections Starter Decks/Re:Collection Brilliant Vestige/Radiant Origins Pantheon Decks/.asphodel-paradise Starter Decks/.asphodel-paradise/Re:Collection Master Directive/Pantheon Deck Hemomancer;Champion;Spirit;Water;1
 Spirit of Wind;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Alchemical Revolution/Mortal Ambition/Distorted Reflections/Radiant Origins Pantheon Decks/.asphodel-paradise/Re:Collection Sky's Cantatrice;Champion;Spirit;Wind;1
 Spirit Shard;Radiant Origins;Phantasia;Spirit;Norm;0
@@ -2185,7 +2293,10 @@ Stifling Refutation;Re:Collection Sky's Cantatrice;Action;Cleric;Wind;0
 Stifling Trap;Re: Collection Shadowdancer/Abyssal Heaven/.asphodel-paradise Event Pack;Action;Assassin;Wind;0
 Stillshard Strike;Phantom Monarchs;Attack;Assassin;Water;0
 Stillwater Patrol;Dawn of Ashes Alter Edition/Radiant Origins;Ally;Ranger;Water;0
+Sting Prowler;.asphodel-cantabile;Ally;Tamer;Fire;0
+Stirred Sentiments;.asphodel-cantabile;Phantasia;Cleric;Norm;0
 Stocked Outpost;Radiant Origins/Radiant Origins Pantheon Decks/Pantheon Deck Hemomancer/Pantheon Deck Sky's Cantatrice;Domain;Guardian;Norm;0
+Stoke the Flames;.asphodel-cantabile;Action;Mage;Fire;0
 Stoked Slice;.asphodel-paradise Starter Decks/.asphodel-paradise;Attack;Warrior;Fire;0
 Stolen Chance;Phantom Monarchs;Action;Ranger;Norm;0
 Stolid Vanguard;Mortal Ambition;Ally;Warrior;Norm;0
@@ -2199,6 +2310,8 @@ Strapping Conscript;Dawn of Ashes Alter Edition;Ally;Warrior;Fire;0
 Strategem of Myriad Ice;Mortal Ambition;Action;Mage;Water;0
 Strategic Planning;Dawn of Ashes Alter Edition;Action;Assassin;Norm;0
 Strategic Warfare;Alchemical Revolution;Action;Ranger;Norm;0
+Stratum, Affluent Heights;.asphodel-cantabile;Domain;Tamer;Norm;0
+Stratus Deflector;.asphodel-cantabile;Regalia Item;Cleric;Wind;0
 Stream of Consciousness;Alchemical Revolution;Action;Cleric;Water;3
 Strengthen the Bonds;Re:Collection Heaven's Favored;Action;Tamer;Norm;0
 StrideTech W;.asphodel-paradise;Item;Assassin;Wind;0
@@ -2244,7 +2357,7 @@ Surveillance Stone;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ash
 Suspicious Concoction;Distorted Reflections;Regalia Item;Cleric;Norm;0
 Suzaku's Command;Abyssal Heaven;Action;Tamer;Fire;0
 Sweet Ambrosia;Mortal Ambition Starter Decks;Regalia Item;Cleric;Water;1
-Sweet Pink Parfait;.asphodel-cantabile: Opus Spotlights;Action;Cleric;Norm;0
+Sweet Pink Parfait;.asphodel-cantabile: Opus Spotlights/.asphodel-cantabile;Action;Cleric;Norm;0
 Swerving Spring;Mortal Ambition/Radiant Origins Pantheon Decks;Action;Assassin;Norm;0
 Swift Recruit;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks/Mortal Ambition Starter Decks/Mortal Ambition/Radiant Origins Pantheon Decks;Ally;Warrior;Wind;4
 Swooping Talons;Alchemical Revolution;Action;Ranger;Norm;0
@@ -2261,6 +2374,7 @@ Sylph's Envelopment;Abyssal Heaven;Action;Cleric;Wind;0
 Synth Disrupter;Alchemical Revolution Starter Decks;Regalia Item;Ranger;Norm;1
 Synthetic Core;Alchemical Revolution;Regalia Item;Warrior;Norm;0
 Synthetic Strike;Mercurial Heart;Attack;Guardian;Norm;0
+System Recovery;.asphodel-cantabile;Action;Tamer;Water;0
 Table Straight;Radiant Origins;Action;Mage;Norm;0
 Tabula of Salvage;Abyssal Heaven/Radiant Origins: Armaments;Regalia Item;Cleric;Norm;0
 Tactful Sergeant;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Radiant Origins Pantheon Decks;Ally;Warrior;Wind;0
@@ -2307,7 +2421,7 @@ Three of Spades;Distorted Reflections/Radiant Origins;Ally;Assassin;Norm;0
 Three Visits;Mortal Ambition First Edition/Mortal Ambition/Mortal Ambition Alter Edition;Action;Cleric/Mage;Wind;0
 Throne Sentinel;Mercurial Heart Alter Edition;Ally;Guardian;Neos;0
 Throne-Keeper Bullfrog;Distorted Reflections;Ally;Guardian;Water;0
-Thunderbolt Oratorio;Pantheon Deck Sky's Cantatrice;Action;Cleric;Arcane;0
+Thunderbolt Oratorio;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Action;Cleric;Arcane;0
 Thunderclap;Mortal Ambition;Action;Mage;Fire;0
 Ticket to the Afterlife;Phantom Monarchs First Edition;Regalia Item;Cleric;Umbra;0
 Tidal Fractal;.asphodel-paradise;Phantasia;Cleric/Mage;Water;0
@@ -2341,6 +2455,7 @@ Topsy Decree;Phantom Monarchs;Action;Cleric;Norm;0
 Tor, Realmwalker Colossus;Radiant Origins;Domain;Guardian;Neos;0
 Torch Marshal;Distorted Reflections Starter Decks/Distorted Reflections Alter Edition;Ally;Guardian;Fire;0
 Torching Reach;Mortal Ambition Alter Edition;Action;Ranger;Fire;0
+Torchlock Drone;.asphodel-cantabile;Ally;Tamer;Fire;0
 Torpid Fractal;Mortal Ambition/Re:Collection Idyll Corsage;Phantasia;Cleric;Water;0
 Torrential Blast;Alchemical Revolution/Distorted Reflections;Action;Cleric;Water;0
 Total Whiteout;.asphodel-paradise First Edition;Phantasia;Mage;Water;0
@@ -2351,11 +2466,14 @@ Trained Sharpshooter;Alchemical Revolution/Mortal Ambition/Distorted Reflections
 Training Dummy;Re:Collection Aurelian Regent;Ally;Warrior;Norm;0
 Training Session;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Dawn of Ashes Starter Decks;Action;Tamer/Warrior;Norm;0
 Transfusive Aura;Radiant Origins;Phantasia;Cleric;Exia;0
+Transient Surgeblade;.asphodel-cantabile;Ally;Warrior;Arcane;0
 Treacle, Drowned Mouse;Phantom Monarchs First Edition/Phantom Monarchs;Ally;Cleric;Water;0
 Trefle, Queen of Clubs;Distorted Reflections Alter Edition;Ally;Tamer;Wind;0
 Trefoil Tower;Distorted Reflections Alter Edition;Domain;Ranger;Wind;0
 Trefoliate Anointment;Distorted Reflections Alter Edition;Action;Ranger/Tamer;Wind;0
+Trial Wayfinder;.asphodel-cantabile;Regalia Item;Cleric;Norm;0
 Triboelectric Fortification;.asphodel-paradise;Action;Warrior;Arcane;0
+Tributary Stifle;.asphodel-cantabile;Action;Cleric;Norm;0
 Tribute Singer;.asphodel-paradise;Ally;Cleric;Wind;0
 Tricastles of Lucenia;Phantom Monarchs;Domain;Mage;Norm;0
 Trickster of the Fae Realm;Re:Collection Aurelian Regent;Ally;Cleric;Norm;0
@@ -2381,7 +2499,9 @@ Tweedledee, Contrarian Poet;Phantom Monarchs;Ally;Guardian;Water;0
 Tweedledum, Rattled Dancer;Phantom Monarchs;Ally;Assassin;Fire;0
 Twilight Slime;Mercurial Heart;Ally;Tamer;Astra;0
 Twingale Parry;Radiant Origins;Action;Warrior;Wind;0
+Twinsicle;.asphodel-cantabile;Item;Cleric;Norm;0
 Twinstar Tonic;Radiant Origins/Radiant Origins Pantheon Decks;Item;Cleric;Astra;0
+Twirling Performer;.asphodel-cantabile;Ally;Assassin;Wind;0
 Twisted Verdict;Phantom Monarchs;Action;Cleric;Norm;0
 Two of Clubs;Distorted Reflections Alter Edition;Ally;Ranger/Tamer;Wind;0
 Two of Diamonds;Radiant Origins;Ally;Mage;Water;0
@@ -2391,6 +2511,7 @@ Tyrannical Denigration;Phantom Monarchs;Attack;Warrior;Fire;0
 Umbilical Ritual;.asphodel-paradise/Pantheon Deck Hemomancer;Action;Cleric/Mage;Exia;0
 Umbra Sight;Alchemical Revolution/Distorted Reflections/Distorted Reflections Starter Decks/Radiant Origins;Action;Cleric;Umbra;3
 Umbral Tithe;Alchemical Revolution/.asphodel-cantabile Event Pack;Action;Cleric;Umbra;3
+Unbidden Transfusion;.asphodel-cantabile;Action;Mage;Exia;0
 Unbroken Droid;.asphodel-paradise;Ally;Tamer;Norm;0
 Unbroken Mustang;Mortal Ambition/Radiant Origins/Radiant Origins Event Pack;Ally;Tamer;Norm;0
 Uncanny Realization;.asphodel-paradise;Attack;Warrior;Norm;0
@@ -2400,12 +2521,14 @@ Under Fire;Mercurial Heart;Action;Ranger;Fire;0
 Undercurrent Vantage;Distorted Reflections Starter Decks/Distorted Reflections Alter Edition;Action;Ranger;Water;0
 Undying Dreams;Distorted Reflections;Action;Cleric;Norm;0
 Unearth Revelations;Alchemical Revolution;Action;Cleric;Norm;0
+Unfettered Optimism;.asphodel-cantabile;Action;Cleric/Mage;Norm;0
 Unforgotten Will;Radiant Origins;Action;Guardian;Norm;0
 Unity's Gale;Pantheon Pack 1/Radiant Origins Pantheon Decks;Action;Cleric;Wind;0
 Unmake Duality;Phantom Monarchs;Action;Guardian;Norm;0
 Unmoored Call;Phantom Monarchs;Action;Mage;Water;0
 Unrelenting Warden;Mortal Ambition;Ally;Guardian;Wind;0
 Unruled Bereavement;.asphodel-paradise Starter Decks/.asphodel-paradise/Pantheon Deck Hemomancer;Action;Mage;Exia;0
+Unstable Bot;.asphodel-cantabile;Ally;Tamer;Norm;0
 Unstable Fractal;Re:Collection Idyll Corsage;Phantasia;Cleric;Norm;0
 Unstable Voltage;Radiant Origins/Pantheon Deck Sky's Cantatrice;Action;Mage;Arcane;0
 Unwelcome Fortune;Distorted Reflections;Action;Cleric;Norm;0
@@ -2413,6 +2536,7 @@ Unwound Timepiece;Distorted Reflections Alter Edition;Item;Cleric;Astra;0
 Unyielding Wraithguard;Distorted Reflections;Ally;Guardian;Norm;0
 Updraft Slice;.asphodel-paradise;Attack;Warrior;Wind;0
 Uplifting Rogation;Distorted Reflections Alter Edition;Action;Cleric;Norm;0
+Urgent Evacuation;.asphodel-cantabile;Action;Guardian/Warrior;Wind;0
 Usurp the Winds;Abyssal Heaven;Action;Mage;Wind;0
 Uther, Illustrious King;Fractured Crown/Radiant Origins;Ally;Warrior;Luxem;0
 Vacuous Call;Phantom Monarchs;Phantasia;Guardian;Wind;0
@@ -2431,6 +2555,7 @@ Vanitas, Obliviate Schemer;Alchemical Revolution/Alchemical Revolution Alter Edi
 Vantage Point;Radiant Origins;Action;Ranger;Norm;0
 Vaporjet Shield;Mercurial Heart;Regalia Item;Guardian;Water;0
 Vaporjet Shieldbearer;Alchemical Revolution/Radiant Origins;Ally;Guardian;Water;0
+Vaporwave Anointer;.asphodel-cantabile;Ally;Cleric;Water;0
 Varicose Amplification;.asphodel-paradise/Pantheon Deck Hemomancer;Phantasia;Mage;Exia;0
 Varuck, Smoldering Spire;Dawn of Ashes Alter Edition/Phantom Monarchs Event Pack;Domain;Mage;Fire;0
 Varuckan Acolyte;Fractured Crown/Radiant Origins;Ally;Mage;Fire;0
@@ -2442,9 +2567,12 @@ Veiled Oracle;Distorted Reflections;Ally;Warrior;Norm;0
 Veiling Breeze;Dawn of Ashes Prelude/Dawn of Ashes Alter Edition/Phantom Monarchs/Radiant Origins/Radiant Origins Pantheon Decks;Action;Assassin;Wind;0
 Vel-ocity Punch;.asphodel-paradise;Item;Warrior;Fire;0
 VelTech Armiger;.asphodel-paradise;Ally;Ranger;Norm;0
+VelTech Deadeye;.asphodel-cantabile;Ally;Ranger;Wind;0
 VelTech Gear Hoarder;.asphodel-paradise;Ally;Guardian;Norm;0
 VelTech Presidential Card;.asphodel-paradise First Edition;Regalia Item;Cleric;Norm;0
 VelTech QA Tester;.asphodel-paradise;Ally;Warrior;Norm;0
+VelTech Salesperson;.asphodel-cantabile;Ally;Warrior;Norm;0
+VelTech Technician;.asphodel-cantabile;Ally;Cleric;Norm;0
 Venerable Sage;Radiant Origins/Radiant Origins Pantheon Decks;Ally;Mage;Norm;0
 Vengeful Gust;Mortal Ambition;Action;Mage;Wind;0
 Vengeful Paramour;Distorted Reflections;Ally;Cleric;Fire;0
@@ -2473,7 +2601,8 @@ Viridescent Aetherstreak;Distorted Reflections;Action;Ranger;Wind;0
 Viridian Protective Trinket;Fractured Crown/Proxia's Vault;Regalia Item;Cleric;Norm;0
 Visage's Strike;Phantom Monarchs;Attack;Guardian;Wind;0
 Visceral Inversion;Radiant Origins;Action;Cleric;Umbra;0
-Vocal Warm Up;Pantheon Deck Sky's Cantatrice;Phantasia;Cleric;Fire;0
+Vitrifying Ballad;.asphodel-cantabile;Action;Cleric;Fire;0
+Vocal Warm Up;Pantheon Deck Sky's Cantatrice/.asphodel-cantabile;Phantasia;Cleric;Fire;0
 Void's Cloak;Radiant Origins;Regalia Item;Cleric;Norm;0
 Volant Song's Call;Re:Collection Sky's Cantatrice;Action;Cleric;Wind;0
 Volatile Fusilier;Mercurial Heart;Ally;Ranger;Fire;0
@@ -2481,6 +2610,7 @@ Volcanic Crescendo;Radiant Origins/Pantheon Deck Sky's Cantatrice;Action;Mage;Fi
 Volda, Smolder's Spite;Mercurial Heart Alter Edition;Ally;Cleric/Guardian;Fire;0
 Volnia;Radiant Origins;Item;Cleric;Fire;0
 Voltaic Sphere;Fractured Crown/Radiant Origins;Action;Mage;Arcane;0
+Voracious Trainee;.asphodel-cantabile;Ally;Guardian;Norm;0
 Vorpal Sword;Phantom Monarchs First Edition;Regalia Weapon;Assassin;Crux;0
 Votive Runeblade;Distorted Reflections;Regalia Weapon;Warrior;Crux;0
 Voxilis Finale Ultimo;.asphodel-cantabile First Edition;Action;Cleric;Arcane;0
@@ -2499,6 +2629,7 @@ Waterfall Sage;.asphodel-paradise;Ally;Cleric/Mage;Water;0
 Waterfall Veiler;Abyssal Heaven;Ally;Assassin;Water;0
 Waterlogged Ranger;Abyssal Heaven;Ally;Ranger;Water;0
 Waterveil Apostle;Mercurial Heart/Radiant Origins Pantheon Decks;Ally;Cleric;Water;0
+Waveform Barrier;.asphodel-cantabile;Action;Cleric;Water;0
 Wavekeeper's Bond;Phantom Monarchs;Item;Cleric;Water;0
 Wavelength Projector;Re:Collection Sky's Cantatrice;Regalia Item;Cleric;Norm;0
 Waverider Protector;Alchemical Revolution;Ally;Guardian;Water;2
@@ -2543,9 +2674,11 @@ Windrider Mage;Dawn of Ashes Alter Edition;Ally;Mage;Wind;0
 Windrider Vanguard;Dawn of Ashes Alter Edition/Distorted Reflections/Radiant Origins Pantheon Decks;Ally;Guardian/Warrior;Wind;0
 Winds of Destiny;Abyssal Heaven;Action;Tamer;Wind;0
 Winds of Retribution;Alchemical Revolution;Action;Guardian;Wind;2
+Windshield Crawler;.asphodel-cantabile;Ally;Tamer;Wind;0
 Windspire Crest;Abyssal Heaven;Regalia Item;Cleric;Wind;0
 Windstream;Dawn of Ashes Alter Edition;Ally;Tamer;Wind;0
 Windstrike Soldier;.asphodel-paradise First Edition/.asphodel-paradise;Ally;Warrior;Wind;0
+Windswept Slash;.asphodel-cantabile;Attack;Warrior;Wind;0
 Windwalker Boots;Fractured Crown/Radiant Origins: Armaments;Regalia Item;Assassin;Wind;0
 Windy Leap;Radiant Origins;Action;Ranger;Wind;0
 Wingpeak Patriarch;Abyssal Heaven;Ally;Tamer;Norm;0
