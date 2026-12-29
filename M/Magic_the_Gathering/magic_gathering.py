@@ -551,9 +551,9 @@ commander_cat_fh.close()
 card_corrections = get_corrections(card_corrections_fh.readlines())
 
 SET_CHECK = 0
-CHECK_SET = 'Magic 2013'
-CHECK_AMOUNT = 249
-SET_CHECK += 15 # Extra basic lands
+CHECK_SET = 'Duel Decks: Izzet vs. Golgari'
+CHECK_AMOUNT = 0
+SET_CHECK += 0 # Extra basic lands
 PRINT_SET = False
 
 TOTAL_OWN = 0
